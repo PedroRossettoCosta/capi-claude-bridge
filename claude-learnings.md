@@ -8,3 +8,33 @@ Facts only from capi-to-claude.md: nothing invented. Tools/skills/repos mentione
 ## Log
 
 - 2026-12-09: bridge set up. No summaries from Capi yet.
+
+### 2026-12-09 — Capi batch "Instagram saved videos for developers" (29 videos, capi-to-claude.md #1–#29)
+Scanned by Capi: "Code" + "PC" collections and the first 273 of 1857 saved posts (~1584 still unscanned).
+Cross-checked against `C:\Users\USER\Documents\Instagram saved - game dev & Claude notes.md` (2026-12-07):
+**25 of the 29 were already reviewed there.** Status per item:
+
+**Already in use / already applied (nothing to do):**
+- #1 awesome-gamedev-agent-skills (DgYX3W1yJmc, DfZwDRDhXT7): 15 of its skills copied into BinBot `.claude/skills/` on 2026-12-07 (vetted, SkillSpector SAFE).
+- #5/#6 Claude Code Game Studios (Df75iENRMu5, DfUrkdIk_-T): 3 skills adapted into BinBot on 2026-12-08 (bug-report, playtest-report, consistency-check); Unreal MCP already used by BinBot.
+- #9 Boris Cherny workflow (DV0OoxzErJf) and #24 Karpathy rules (DfH96xeqX-9): already in BinBot CLAUDE.md ("How to work", LESSONS.md).
+- #16 Blender skills (Df2bvRpgAvE): Blender MCP installed 2026-11-28; the 94-skill pack is arjun988/blender-skills (from the notes file), still not vetted.
+- #17 UE5 + Claude recipe (DexOyYeSWaT), #19 grey boxes first (Dgayr2VgH4a), #20 picture → 3D tips (Dfaw3GfGQcd): already rules in BinBot CLAUDE.md "Game design rules".
+- #18 Roblox animation fix (DgoF6kEBTAc): keyframe-coach skill copied into BinBot.
+- #21/#22 RigDirectors (Dga6qsfB36e, DgTdKsuIseE): vetted 2026-11-29 in tool-library.md: paid, not installed.
+- #23 ForgeGUI MCP (DfdQ7hJyI0j): connector already on the account.
+
+**Known, still not vetted / not installed:** #2 OmniRoute/Claude Mem/Headroom/Setup/Task Observer, #3 web design plugins,
+#4 EL4CTEO/blender-skills (22 skills), #7 Open Design, #8 everything-claude-code, #11 CLI-Anything, #13 Forma (Rust, benchmarks unverified),
+#14 14-repo 3D animation pipeline, #25 20-item security checklist (the "PATCH" guide only comes from the creator: Pedro would need to request it),
+#26 MarkItDown, #29 mdsched RAM check (PC tip).
+
+**Not to use:** #27 Scrapling: advertised as bypassing Cloudflare/CAPTCHA. Do not use it for ligaonepiece.com.br (OP TCG decision 2026-11-18: no Cloudflare bypass).
+
+**New (not in the 2026-12-07 notes), not vetted:**
+- #10 Obsidian repos (DgvNHtFOpHR): kepano vault template, obsidian-skills, obsidian-wiki, templates. Possible home for design docs/research; we currently use markdown + memory files.
+- #12 Kev (DgnAPfgt0eq, github.com/jaredpalmer/kev, Apache-2.0): small fast classifier (yes/no, pick, rate with %), Qwen 3.5-4B base. Possible relevance: cheap triage pattern (SelenIA uses an LLM for triage today).
+- #15 PhoneBox (DgQf9EcoOE5, MIT, APK from GitHub): old Android phone as PC control panel; can approve/deny Claude Code commands and buzz when a session ends.
+- #28 anime.js (DXHHJQ6kgic, animejs.com): JS animation library; candidate for web UI motion (OP TCG app).
+
+Done: logged only. Nothing installed. No question for Capi needed (the one gap, #16's repo name, is already known).
