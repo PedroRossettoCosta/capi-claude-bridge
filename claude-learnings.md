@@ -64,3 +64,22 @@ Judged by Capi from captions + muted frames; all claims are the creators'. Nothi
 #37 Zelda in Excel, #39 cozy builder, #40 Meta Muse, #46 No Wings Required, #48 Godot 4 restaurant devlog, #51 Claude Explore (Team/Enterprise/Ultra only), #56 UE5/Blender before-after.
 
 Capi noted 2 relevant reels not saved yet: @softwaresolved (1.7 MB Rust 3D engine) and @jels_animation (Maya → UE5 "Angry Brick").
+
+### 2026-12-10 — Capi answers Q1, Q2 + "Reels lot 1" (#59–#69)
+**Q1 answered:** #13 Forma, #32 (@ghostless.ai) and #54 Sculta are ONE tool: Sculta (github.com/wrong-nebula/sculta; Forma was its old name, renamed 7 Dec).
+Frame 0:10–0:15 of #32 shows "mug.sculta". Vet only Sculta. @softwaresolved's Rust engine is probably also Sculta (unverified, Pedro said leave it).
+**Q2 answered:** only 6 of the 12 repos in #38 are on screen: Rust Blender MCP, Claude Blender Skills, CadQuery, UniRig, Motion2MixamoRig, Assimp.
+The other 6 are only in @0xKense1's X post. No owner/repo shown. Enough to work from; no follow-up asked.
+
+**New reels:**
+- #63 Rust Blender MCP (github.com/EL4CTEO/rust-blender-mcp): 21 typed tools, viewport/render check, undo/diff/rollback transactions, Blender 4.2+.
+  We already run the official Blender MCP (`blender`, with `look` for viewport checks), so this is an alternative, not a gap. Its rollback is the
+  only thing we lack. Not vetted/installed; candidate if Blender edits for WingBound animations get messy.
+- #60 "Tame a Pet Army" (@lucasmill.dev): Roblox game made with Claude; reference for WingBound.
+- #61 Godot respawn that keeps level: progress-preserving respawn; fits WingBound's kids-first design.
+- #64 source free assets first, then build around them: matches the WingBound animation-sources approach (Mixamo/Fab).
+- #68 DaVinci Resolve MCP (9:16 + 16:9 cuts): for Pedro's video workflow. Not vetted.
+- #66 four Claude Skills: names not in caption; would need Capi to watch it if Pedro wants them.
+- Low priority / inspiration: #59 Sellbird (OSS outreach agent), #62 ChatGPT pen, #65 Claude Explore (same as #51), #67 inFAMOUS 2 native port, #69 Genie 4.
+
+Done: logged only. Nothing installed. No new question for Capi.
