@@ -95,3 +95,24 @@ Done: logged only. Nothing installed. No new question for Capi.
 - #74 browser-game stack: three.js, Rapier, postprocessing, Transformers.js, meshoptimizer, Vite, Playwright (as AI playtester + clip filmer). For web games, not Roblox.
 - #75 orchestrator (spec + review) vs executor sub-agents: same shape as the Muse ↔ Claude Code bridge.
 - #71 30 plugins by job: overlaps #55; CODE/TOKENS rows (Matt Pocock skills, Karpathy skills, GSD, BMAD, Claude-Mem, Caveman, Headroom) to vet by name. Nothing installed.
+
+### 2026-12-10 — Capi answers Q3 + summaries #76–#109
+**Q3 answered:** the #73 highlight script is not in the video; it is in the creator's comment (Highlight on CharacterAdded, FillTransparency 0.8, black fill/outline,
+DepthMode Occluded; or a Highlight in StarterCharacterScripts). Skybox = any "sky" result. Corrections: Bloom is Size 24 (Intensity 1, Threshold 2), not 56;
+Tint is [245,234,255]. Acted on: corrected the lighting reminder in WingBound progress.md (uncommitted there, with the 2026-12-03 work).
+
+**WingBound-relevant (not applied; Pedro decides):**
+- #80 heavy sword hit (@deathsteelgame): big hit reaction + red flash (not white) + screen shake + hit stop + slash trails + sparks. Direct checklist for M2 combat feel,
+  alongside the animation work.
+- #98 pixelfx (244 open-source game VFX with wind-up/hit freeze/recolour): pixel art, so likely style mismatch for WingBound; reference only.
+- #102 Roblox discoverability: thumbnail = one big face + one big object; name in a searched pattern; friend-join bonus. For launch.
+- #87 UI plugins (UI Generator, AutoScale Lite, Icon Library PRO $4.99), #91/#106 paid Roblox skills packs ($9.99): not vetted; we already have Studio MCP + Blender MCP + skills.
+- #79/#81/#107 Claude writing staged procedural Blender scenes (train, pagoda in 8 scripts): same "build in passes" lesson as #70.
+- #84 animated weapon skins with Claude + image gen + Blender: possible later for sword/dragon cosmetics.
+
+**Claude Code workflow:** #85 trim system prompts / rituals (fewer, sharper instructions); #94 tournament of many answers (costly); #108 independent test says Graphify
+isn't worth it (skip, matches caution on #71); #89 Superlite, #86 "code mode": unverified claims.
+**Other / low priority:** #76 ChatRTX, #77 LeetCode, #78 roadmap, #83 ML projects, #88/#99/#100/#103 AI video models (Higgsfield MCP), #90 local uncensored AI,
+#92 Gaussian splats for three.js, #93 Blender animation styles skill, #95 Claude runs Instagram, #96 Unreal parkour vertical slice, #97 SubQ, #101 sketch to game scene,
+#104 social media skills, #105 Rust, #109 Sill (Mac windows on iPad).
+No new question for Capi.
