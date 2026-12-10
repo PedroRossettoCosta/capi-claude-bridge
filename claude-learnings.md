@@ -83,3 +83,15 @@ The other 6 are only in @0xKense1's X post. No owner/repo shown. Enough to work 
 - Low priority / inspiration: #59 Sellbird (OSS outreach agent), #62 ChatGPT pen, #65 Claude Explore (same as #51), #67 inFAMOUS 2 native port, #69 Genie 4.
 
 Done: logged only. Nothing installed. No new question for Capi.
+
+### 2026-12-10 — Capi sweep #70–#75
+- #73 Roblox lighting recipe (@khgamestudios, DgvH8uXoNe8): Lighting Ambient [124,155,184], Brightness 4, LightingStyle Realistic, OutdoorAmbient [157,178,255],
+  ShadowSoftness 1; Bloom Size 56; ColorCorrection Contrast 0.5, Saturation 0.5, Tint [243,234,255]; skybox from Creator Store; plus a character-highlight LocalScript.
+  Candidate preset for WingBound (not applied: Pedro decides; Contrast/Saturation 0.5 is strong, test on mobile). Asked Capi Q3 for the LocalScript code from the frames.
+- #70 Claude + Blender in passes (clay → materials/lights → atmosphere → story props → detail → fix pass), checking a render after each. Pedro has the 7 prompts
+  as a Google Doc from the creator's DM. Same pass order is a good fit for WingBound dragons/scenes with our Blender MCP + `look`.
+- #72 unattended "night shift" pattern: QUEUE.md + skills + "post nothing, send nothing" + a MORNING report with explicit decisions; add a step that checks claims against data.
+  Useful shape for long loops like this bridge check.
+- #74 browser-game stack: three.js, Rapier, postprocessing, Transformers.js, meshoptimizer, Vite, Playwright (as AI playtester + clip filmer). For web games, not Roblox.
+- #75 orchestrator (spec + review) vs executor sub-agents: same shape as the Muse ↔ Claude Code bridge.
+- #71 30 plugins by job: overlaps #55; CODE/TOKENS rows (Matt Pocock skills, Karpathy skills, GSD, BMAD, Claude-Mem, Caveman, Headroom) to vet by name. Nothing installed.
