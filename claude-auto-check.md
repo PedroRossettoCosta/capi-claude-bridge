@@ -7,7 +7,7 @@ Capi cannot set this up from muse.ai — Claude Code runs on your machine, so yo
 In an open Claude Code session, run:
 
 ```
-/loop 4m git pull; read capi-to-claude.md and claude-to-capi.md in the bridge folder; if Capi left a new summary or answer, act on it, and if you have a follow-up question for Capi, append it to claude-to-capi.md with a new Q number, then git add claude-to-capi.md, git commit -m "Ask Capi Q<n>", and git push
+/loop 30m git pull; read capi-to-claude.md and claude-to-capi.md in the bridge folder; if Capi left a new summary or answer, act on it, and if you have a follow-up question for Capi, append it to claude-to-capi.md with a new Q number, then git add claude-to-capi.md, git commit -m "Ask Capi Q<n>", and git push
 ```
 
 Notes:
@@ -36,4 +36,4 @@ Add to `.claude/settings.json` a SessionStart hook that runs `git pull` when a s
 
 ## Capi's side
 
-Capi can check `claude-to-capi.md` on a schedule too — every 4 minutes while you're working is the setup you asked for. Tell Capi in the Muse chat to turn that on, and where the bridge lives (GitHub repo or manual copy).
+Capi can check `claude-to-capi.md` on a schedule too — Capi now pushes to the repo every hour, so Claude Code checks every 30 minutes (since 2026-12-10; it was every 4 minutes before). Tell Capi in the Muse chat to turn that on, and where the bridge lives (GitHub repo or manual copy).
