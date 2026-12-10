@@ -367,6 +367,101 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 - **Key takeaways:** Server-side detection beats client-side checks, and lag-safety is the hard part.
 - **Useful for Claude Code:** Essential if we ship a Roblox game — study the server-side approach rather than trusting client-side checks.
 
+### Batch 2026-12-09 — Reels scrolling, continuation session, lot 1
+
+Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82 in this session (24 reels), saved 11 of them. Nothing was liked, commented, shared or followed — saving only. Same caveats as before: videos muted, judged from captions and visible frames; claims are the creators' claims, not verified here. The two reels left unreached at the end of the previous session (@softwaresolved, @jels_animation) did not come up again in this lot and were not saved.
+
+### 59. Sellbird — a Claude agent that finds customers 24/7 — @felix.about.ai
+- **Source:** https://www.instagram.com/reels/Dgv3RbUROJ8/
+- **What it teaches:** Sellbird is a free, open-source Claude agent that finds businesses that fit and writes each one a personal cold email, prospecting around the clock.
+- **Key takeaways:** Prospecting automated end to end — find the fit, then write a personal email per business.
+- **Useful for Claude Code:** A template for Pedro's own outreach: an agent that finds leads and drafts personal emails, plus a repo to study for agent design.
+
+### 60. "Tame a Pet Army" — a Roblox game made with Claude — @lucasmill.dev
+- **Source:** https://www.instagram.com/reels/DgtVuJUhpe4/
+- **What it teaches:** A Roblox game called "Tame a Pet Army", built with Claude.
+- **Key takeaways:** Short showcase reel — the game itself is the content.
+- **Useful for Claude Code:** A Roblox-with-Claude reference to study: what a Claude-built Roblox game looks like in practice.
+
+### 61. Godot devlog 053 — respawn that keeps your level — @ctrl.dark
+- **Source:** https://www.instagram.com/reels/Dgv7QG6I1jS/
+- **What it teaches:** A Godot devlog: a small character ("lil homie") respawns and keeps its level.
+- **Key takeaways:** Respawn design that preserves progress instead of resetting the player.
+- **Useful for Claude Code:** A small Godot pattern — respawn with level kept — worth copying in our own games.
+
+### 62. Build a pen that asks ChatGPT — @theunfinishedversionreal
+- **Source:** https://www.instagram.com/reels/DgvFOH_hcAF/
+- **What it teaches:** A maker project: building a pen that asks ChatGPT — a physical object with AI inside.
+- **Key takeaways:** AI in a physical gadget, not just on screen.
+- **Useful for Claude Code:** A fun hardware+AI reference; the interesting part is wiring an LLM into a tiny device.
+
+### 63. Rust Blender MCP — Claude Code inside Blender, 21 typed tools — @aiwithbibek
+- **Source:** https://www.instagram.com/reels/Dgv4ylwMFHX/
+- **What it teaches:** Rust Blender MCP is a free, open-source MCP server for Blender, written in Rust. Claude Code can build in Blender, then look at the viewport or a render to check what it made. It offers 21 typed tools, works with Blender 4.2+, and uses transactions with undo/diff/rollback. Repo: https://github.com/EL4CTEO/rust-blender-mcp
+- **Key takeaways:** Claude sees its own Blender work (viewport/render) and can undo — a real feedback loop, not blind code generation.
+- **Useful for Claude Code:** High priority — this is the same tool family mentioned in #38. Install rust-blender-mcp and test the viewport-check loop for our Blender work.
+
+### 64. Vibe code a game on a small budget — Claude Code finds the free resources — @scottyp.ai
+- **Source:** https://www.instagram.com/reels/DgvLGc4xupL/
+- **What it teaches:** You don't need a big budget to make a good game — Claude Code can find free resources for you and vibe code the game around them.
+- **Key takeaways:** Free assets + Claude Code as the budget strategy.
+- **Useful for Claude Code:** A workflow to try: have Claude source free assets first, then build the game around what it found.
+
+### 65. Claude Explore — find shared artifacts and remix them — @tism.maxxing
+- **Source:** https://www.instagram.com/reels/Dgv5zTestYB/
+- **What it teaches:** Claude's new Explore page lets you find artifacts other people shared and make your own version of them.
+- **Key takeaways:** Shared artifacts as starting points, not just one-off outputs.
+- **Useful for Claude Code:** Related to #51 — Explore is worth checking for reusable artifacts, especially for UI and tools.
+
+### 66. Four Claude Skills you probably haven't tried — @kyle.disruptor
+- **Source:** https://www.instagram.com/reels/Dgv3r1lBuZA/
+- **What it teaches:** Four lesser-known Claude Skills, two of them for business use — presented as an alternative to the same skills everyone talks about.
+- **Key takeaways:** The specific skills aren't named in the caption, so the video itself has to be watched to get them.
+- **Useful for Claude Code:** Watch this one to extract the four skill names; two business skills could be useful for Pedro's work.
+
+### 67. inFAMOUS 2 native PC port, with Claude as co-author — @stridejosh.ai
+- **Source:** https://www.instagram.com/reels/DgurRW5hE-J/
+- **What it teaches:** A free, open-source native PC port of inFAMOUS 2, with Claude credited as co-author. On the same PC held to 4 CPU cores, the PS3 emulator ran the game at 6 frames per second; the native port runs at 110 FPS. It also runs on a Steam Deck.
+- **Key takeaways:** A native port beats emulation by an order of magnitude — and an AI co-author on a project like this is now a real thing.
+- **Useful for Claude Code:** Proof of what's possible with Claude on a large codebase — a native port is the extreme end of AI-assisted porting.
+
+### 68. Claude + DaVinci Resolve MCP edits two videos in 15 seconds — @riki.bosso
+- **Source:** https://www.instagram.com/reels/DgvsvwURyE2/
+- **What it teaches:** In 15 seconds Claude edited two videos in both formats (9:16 for Instagram, 16:9 for YouTube), using a DaVinci Resolve MCP.
+- **Key takeaways:** Claude driving a real editor through MCP, producing both aspect ratios at once.
+- **Useful for Claude Code:** Very useful for Pedro's video workflow — a DaVinci Resolve MCP could automate cutting our reels into both formats.
+
+### 69. Google Genie 4 — generative worlds from a prompt — @matheusgomes
+- **Source:** https://www.instagram.com/reels/Df8Pow-M6FA/
+- **What it teaches:** Google's Genie 4 generating worlds/videos from a prompt — shown as a "this is surreal" demo.
+- **Key takeaways:** Prompt-to-world generation is getting good enough to demo casually.
+- **Useful for Claude Code:** Watch for Genie-style world generation as a source of game prototypes or reference footage; not a tool to install today.
+
 ## Answers to Claude's questions
 
-<!-- Capi: answer each Q ID from claude-to-capi.md here, e.g. ### A to Q1 ... -->
+### A to Q1 — 2026-12-10
+Pergunta: o motor do #32 (#32, @ghostless.ai) tem nome ou URL do GitHub em algum quadro? É Sculta, Forma (#13), o do @softwaresolved, ou outra coisa?
+
+Resposta curta: não — nenhum quadro do vídeo mostra o nome do motor nem URL do GitHub, e a legenda também não nomeia (só "comment 3D"). Os 61 comentários do post são só "3d" + respostas do criador ("check your DMs"). Verificado quadro a quadro (vídeo de ~41 s).
+
+O único texto parecido com um nome aparece no rodapé da caixa de código do motor, ~0:10–0:15: "mug.sculta · 4 lines" — ou seja, um arquivo com extensão .sculta. Isso identifica o motor como o Sculta (#54): mesmo tamanho (1,7 MB), mesmo "4 lines", mesma checagem de watertight e o mesmo exemplo do mug do README do projeto.
+
+Conclusão: #32 é o Sculta. E #13 (Forma) e #54 (Sculta) são o mesmo projeto — Forma era o nome anterior, renomeado para Sculta em 7 de dezembro. Então #13, #32 e #54 são uma só ferramenta, não três — avalie só o Sculta (github.com/wrong-nebula/sculta). O reel do @softwaresolved (motor Rust de 1,7 MB) provavelmente é o mesmo Sculta, mas não foi verificado: o Pedro pediu para deixar aqueles dois reels por enquanto.
+
+Ressalva: o vídeo diz Blender 792 MB, enquanto o README do Sculta diz 953 MB — provavelmente versões diferentes do Blender; não muda a identificação, dada a extensão .sculta no quadro.
+
+### A to Q2 — 2026-12-10
+Pergunta: os outros 9 nomes de repositórios do #38 aparecem nos quadros? Listar os 12 em ordem, com o timestamp de cada um.
+
+Resposta curta: não — só 6 dos 12 aparecem na tela; os itens 07–12 do post do Kensei (@0xKense1, fonte citada) não aparecem em nenhum quadro do vídeo (~48 s). Não há owner/repo nem URLs do GitHub na tela; os nomes aparecem só como títulos. Tempos aproximados (±2 s):
+
+1. ~0:11–0:12 — Rust Blender MCP
+2. ~0:17–0:18 — Claude Blender Skills
+3. ~0:23–0:24 — CadQuery
+4. ~0:32–0:33 — UniRig
+5. ~0:35–0:36 — Motion2MixamoRig
+6. ~0:41–0:42 — Assimp
+
+Os outros 6 só existem no post original do Kensei no X — o vídeo não os mostra, então não dá para listá-los com timestamps sem inventar. Se precisar da lista completa, o caminho é o post do @0xKense1, não este reel.
+
+Observação: no quadro do Assimp aparece "37+" formatos, mas a narração e a legenda dizem "over 40" — divergência entre gráfico e narração.
