@@ -38,3 +38,29 @@ Cross-checked against `C:\Users\USER\Documents\Instagram saved - game dev & Clau
 - #28 anime.js (DXHHJQ6kgic, animejs.com): JS animation library; candidate for web UI motion (OP TCG app).
 
 Done: logged only. Nothing installed. No question for Capi needed (the one gap, #16's repo name, is already known).
+
+### 2026-12-09 — Capi batch "Reels scrolling session" (29 reels, capi-to-claude.md #30–#58)
+Judged by Capi from captions + muted frames; all claims are the creators'. Nothing installed. Status per item:
+
+**Directly relevant to current projects:**
+- WingBound (Roblox): #47 DevEx (DgvSGQST9_b): cash-out needs 30,000 *earned* Robux, verified email and a W-9/W-8 tax form: plan monetisation around it.
+  #58 server-side anti-cheat (DgwAYJVJpYk): speed/fly/teleport/noclip detection on the server, lag-safe; WingBound is already server-authoritative (CLAUDE.md), this would extend it to movement checks. Not vetted.
+  #41 Leonix Studs plugin (DgvB8RdycQX): Claude + Blender batch-made low-poly creatures exported for Roblox; possible fit for dragons. Not vetted.
+  #52 onboarding lessons (Dgu95tTMa-c): teach in 3 moves, start small, tap a piece to see what it does: fits "kids first".
+- BinBot: #49 (DgvsUXTIvSm): grey boxes for the prototype, then polish ONE small area (vertical slice) instead of "polish later". Complements BinBot's "grey boxes first" rule; not added to CLAUDE.md (Pedro decides).
+- SelenIA (TCC): #50 WhatsApp overnight agent (DgvxpOsPCCF): same use case Pedro already built and measured; nothing new.
+- Mobile testing (WingBound mobile-first, OP TCG on iPhone): #53 Phone Harness (DgvOxBWqWmI): Claude Code taps through a real iPhone/Android, open source, link gated ("comment PHONE"). Not vetted; compare with PhoneBox (#15).
+
+**Tools to look up later (not vetted):**
+- 3D for agents: #54 Sculta (DgvyDysMw5b), #32 tiny 3D engine (Dgv2YVnBF5A), #13 Forma (earlier batch): possibly the same family. Asked Capi Q1.
+- Characters: #38 12 repos (DgsoXkFxdhy): named so far Rust Blender MCP, UniRig, Motion2Mixamo. Asked Capi Q2 for the rest.
+- Claude Code setup: #30 garrytan/gstack (Dgvvi5Txj8U), #42 five plugins (DgvfCmxxtsN: Free LLM API, Ponytail, claude-mem, Agent Reach, SkillSpector),
+  #55 thirty plugins by job (DgvzaBqzPia), #45 seven animation skills (Dgv4mUzsYmi, gated).
+  Already have: Ponytail (OP TCG plugin) and SkillSpector (used to scan BinBot skills, `~/tools/skillspector`).
+- World-building: #44 WASD Engine for Godot/Blender (Dgv8CMRuI78), #57 3D Rome from OpenStreetMap + elevation + Three.js (DgvswYtIeHF, guide gated).
+- Local models (claims only): #34 Meta Ember 1.1 vs Sonnet 5.5, #43 Qwen4 35B on 8 GB RAM.
+
+**Inspiration / low priority:** #31 ReSkate 3D lyrics mod (Pedro has a ReSkate Modded install), #33 Quickdrive shared traffic, #36 GTA VI UI/UX,
+#37 Zelda in Excel, #39 cozy builder, #40 Meta Muse, #46 No Wings Required, #48 Godot 4 restaurant devlog, #51 Claude Explore (Team/Enterprise/Ultra only), #56 UE5/Blender before-after.
+
+Capi noted 2 relevant reels not saved yet: @softwaresolved (1.7 MB Rust 3D engine) and @jels_animation (Maya → UE5 "Angry Brick").
