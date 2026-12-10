@@ -189,6 +189,184 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 - Keyboard ad (@simplicebr), skate skit (@bbyyoshando), memes (@marveldadepressao), sad-quote waterfall (@realkabirr), Oscar Mayer meme (@hotdogs), keyboard showcase (@rik3e_) — not dev-related.
 - Not yet scanned: ~1584 remaining saved posts in "All posts" beyond the first 273, plus the Msg (4), Japan (1) and Shopping (9) collections.
 
+### Batch 2026-12-09 — Reels scrolling session (live feed)
+
+Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique — one reel appeared twice in the feed, listed once below with both URLs). Skipped 28 as off-topic. Nothing was liked, commented, shared or followed — saving only. Caveats: the videos were muted, so each was judged from its caption and visible frames; star counts, benchmarks, speed claims and "free" claims are the creators' claims, not verified here. Many reels gate links behind "comment X and I'll DM you the link" prompts, so search GitHub by the repo/tool name given. Pending: reels 59–62 of the loaded batch were not reached; two of them looked relevant from their pre-loaded captions and were NOT saved yet — @softwaresolved (a 1.7 MB Rust 3D engine for AI agents, vs ~953 MB Blender) and @jels_animation (an "Angry Brick" animation made in Maya and rendered in Unreal Engine 5).
+
+### 30. Turn Claude Code into a 100x engineering team — @jens.heitmann
+- **Source:** https://www.instagram.com/reels/Dgvvi5Txj8U/ and https://www.instagram.com/reels/DgvvGLYxOQ7/ (same content, appeared twice in the feed; both saved)
+- **What it teaches:** Install `garrytan/gstack` — four free GitHub repos — so Claude Code works like a full engineering team, with review, QA and product roles instead of a single coder.
+- **Key takeaways:** The pitch is a team structure (builder + reviewer + QA + product) built from free repos, not a single new tool.
+- **Useful for Claude Code:** Check what gstack actually installs and whether its review/QA roles fit our game workflow before adopting the whole stack.
+
+### 31. ReSkate mod with real-time 3D lyrics — @style_over_score
+- **Source:** https://www.instagram.com/reels/DgvBR_2xppm/
+- **What it teaches:** A ReSkate mod that renders song lyrics in 3D in real time inside the game world.
+- **Key takeaways:** A neat example of in-world UI: text as a 3D object in the scene rather than a HUD overlay.
+- **Useful for Claude Code:** Inspiration for diegetic UI in our games — lyrics, hints or objectives rendered inside the world.
+
+### 32. A tiny 3D engine for AI agents, instead of Blender — @ghostless.ai
+- **Source:** https://www.instagram.com/reels/Dgv2YVnBF5A/
+- **What it teaches:** A lightweight 3D engine aimed at AI agents: claimed 1.7 MB and 4 lines of code vs Blender's 792 MB and 26 lines of Python for the same task, and 0.18 s vs 0.67 s. Output is a self-contained verified file.
+- **Key takeaways:** The point is agent ergonomics — small, fast, scriptable 3D without opening a full DCC app.
+- **Useful for Claude Code:** Worth identifying the engine (likely the same family as Sculta in #54) and testing it for procedural 3D asset generation.
+
+### 33. Quickdrive — indie racing with 12 players in shared traffic — @theindiequeue
+- **Source:** https://www.instagram.com/reels/Dgvqb7dCu16/
+- **What it teaches:** An indie racing game where up to 12 players share the same traffic; crashing ends your race. Free playtest on Steam.
+- **Key takeaways:** Shared-traffic multiplayer as the core twist, not just lap times.
+- **Useful for Claude Code:** A reference for multiplayer design: one shared world state where other players are hazards, not just opponents.
+
+### 34. Meta's Ember 1.1 vs Sonnet 5.5 — @momus_digital
+- **Source:** https://www.instagram.com/reels/Dgv0ZbYxaxf/
+- **What it teaches:** Claims Meta's local Ember 1.1 model beat Sonnet 5.5 on the creator's test (15/20 vs 14/20).
+- **Key takeaways:** A local model competitive with a frontier coding model, at least on this small test.
+- **Useful for Claude Code:** If Ember 1.1 is real and runnable locally, it could be a cheap local fallback — verify the model and the benchmark before trusting it.
+
+### 35. Six AI repos launched on GitHub, Dec 1–7 — @ai.lution
+- **Source:** https://www.instagram.com/reels/DgtISlVhkMX/
+- **What it teaches:** Six repos that launched that week: Sculta, vibeOS, Lyra, pixelcore, Keystone and zword, with GitHub links in the video.
+- **Key takeaways:** A weekly roundup format — the names are the lead; Sculta (see #54) is the one most relevant to us.
+- **Useful for Claude Code:** Search each name on GitHub; Sculta first, then vibeOS and pixelcore for game/dev relevance.
+
+### 36. GTA 6 as a design lesson — @by.andjelo
+- **Source:** https://www.instagram.com/reels/Dgv9I1OR0bs/
+- **What it teaches:** GTA VI as a lesson in design and UI/UX — how its world, menus and feedback teach good design.
+- **Key takeaways:** Study big games as design references, not just as entertainment.
+- **Useful for Claude Code:** A reminder to steal UI/UX patterns from polished games when designing our own interfaces.
+
+### 37. Ocarina of Time running inside Excel — @celorde_
+- **Source:** https://www.instagram.com/reels/Dgvflj4BxCv/
+- **What it teaches:** The Legend of Zelda: Ocarina of Time running inside Microsoft Excel.
+- **Key takeaways:** Excel as a runtime is a fun constraint — spreadsheets can host real games.
+- **Useful for Claude Code:** Mostly a curiosity; the technique (embedding a runtime in an unexpected host) is the interesting part.
+
+### 38. 12 GitHub repos for Claude to build 3D game characters — @nick.saraevdaily
+- **Source:** https://www.instagram.com/reels/DgsoXkFxdhy/
+- **What it teaches:** Twelve GitHub repos that let Claude build 3D game characters, shown with Claude Opus 5.5 rigging a Roman legionary. Names mentioned: Rust Blender MCP, UniRig and Motion2Mixamo.
+- **Key takeaways:** Character pipeline broken into generation, rigging and animation — each with its own repo.
+- **Useful for Claude Code:** Search for Rust Blender MCP, UniRig and Motion2Mixamo; this is directly relevant to making characters for our games.
+
+### 39. Cozy building game, Steam page coming soon — @cogsmakesgames
+- **Source:** https://www.instagram.com/reels/DgvpVSey4eY/
+- **What it teaches:** An indie cozy building game, with its Steam page coming soon.
+- **Key takeaways:** Cozy building as a genre — low stakes, creative, relaxing.
+- **Useful for Claude Code:** A genre reference for a future cozy game; note the "coming soon" Steam page pattern for wishlists.
+
+### 40. Meta Muse as a creator cheat code — @adammaxxed
+- **Source:** https://www.instagram.com/reels/DgwCBzPsNha/
+- **What it teaches:** Meta Muse presented as a powerful AI tool for creators.
+- **Key takeaways:** Short hype reel — light on specifics.
+- **Useful for Claude Code:** Low priority; only worth a look if Muse's creator tools turn out to overlap with our workflow.
+
+### 41. Claude built 10 sea monsters in Blender for Roblox — @leonixai
+- **Source:** https://www.instagram.com/reels/DgvB8RdycQX/
+- **What it teaches:** Ten low-poly sea monsters built with Claude in Blender, presented as assets for a Roblox game, using the Leonix Studs plugin.
+- **Key takeaways:** Claude + Blender + a Roblox export plugin can produce a whole set of game-ready low-poly creatures.
+- **Useful for Claude Code:** Directly relevant — Leonix Studs for Roblox asset export, and the workflow of batch-generating creature variants.
+
+### 42. Five free plugins the heaviest Claude Code users run — @andrew.collins.ai
+- **Source:** https://www.instagram.com/reels/DgvfCmxxtsN/
+- **What it teaches:** Five free plugins: Free LLM API, Ponytail, claude-mem, Agent Reach and NVIDIA's SkillSpector.
+- **Key takeaways:** Covers free model access, memory (claude-mem, also in #2), and NVIDIA's skill tooling.
+- **Useful for Claude Code:** Evaluate claude-mem and SkillSpector first; Free LLM API could cut costs for routine tasks.
+
+### 43. Qwen4 35B on 8 GB of RAM, under $500 — @startuphakk
+- **Source:** https://www.instagram.com/reels/Dgtbzwvz-Fg/
+- **What it teaches:** Claims the Qwen4 35B model can run on a machine with 8 GB of RAM for under $500.
+- **Key takeaways:** A strong local model on modest hardware, if the claim holds.
+- **Useful for Claude Code:** A candidate local model for offline or cheap coding help — verify the quantisation and the hardware before trusting it.
+
+### 44. Why AI-built game worlds look fake / WASD Engine — @wasdengine
+- **Source:** https://www.instagram.com/reels/Dgv8CMRuI78/
+- **What it teaches:** The same island built twice from the same prompt looks fake without scanned textures and generated trees; WASD Engine connects AI to Godot and Blender to fix that.
+- **Key takeaways:** AI worlds look fake when textures and vegetation are generic — scanned textures and proper trees make the difference.
+- **Useful for Claude Code:** WASD Engine is worth a look for Godot/Blender AI world-building; the scanned-texture point applies to any AI-generated environment.
+
+### 45. Seven free AI/animation/motion skills — @artem.novitckii
+- **Source:** https://www.instagram.com/reels/Dgv4mUzsYmi/
+- **What it teaches:** Seven free skills for AI, animation and motion work, offered via a "comment 'animate'" prompt.
+- **Key takeaways:** Another skills bundle, this time aimed at animation/motion rather than code.
+- **Useful for Claude Code:** Get the skill list (the link is gated behind a comment) and see which ones fit our animation pipeline.
+
+### 46. "No Wings Required" — cozy indie adventure — @zuko.studios
+- **Source:** https://www.instagram.com/reels/Dgv00p-IB68/
+- **What it teaches:** An indie cozy adventure game, "No Wings Required", with a free demo on Steam. The pitch: AI can clone a game, but it can't clone a dev team.
+- **Key takeaways:** The human-team angle as a marketing point for indie games.
+- **Useful for Claude Code:** A cozy-game reference with a free demo to study; the "can't clone a team" line is a good framing for our own projects.
+
+### 47. Roblox Wallet and DevEx — @don_on_autopilot
+- **Source:** https://www.instagram.com/reels/DgvSGQST9_b/
+- **What it teaches:** Roblox Wallet and DevEx (developer exchange): cashing out requires 30,000 Earned Robux, a verified email and a W-9/W-8 tax form. Shown in the "Steal a Pizza" series, episode 9.
+- **Key takeaways:** The concrete DevEx requirements, in one place.
+- **Useful for Claude Code:** Essential reference for any Roblox monetisation work — the 30k Robux threshold and tax form are the parts to plan around.
+
+### 48. Building a restaurant scene in Godot 4 from zero — @davedev666
+- **Source:** https://www.instagram.com/reels/DgwBjQSqEAO/
+- **What it teaches:** A devlog starting a restaurant scene in Godot 4 from an empty script, in GDScript.
+- **Key takeaways:** From-zero devlog format — watching a scene come together step by step.
+- **Useful for Claude Code:** A Godot 4 workflow reference; good material for learning GDScript scene-building patterns.
+
+### 49. Gray-box prototyping — polish one small area, not the whole game — @jesters.box
+- **Source:** https://www.instagram.com/reels/DgvsUXTIvSm/
+- **What it teaches:** Gray boxes are fine for a prototype, just not for the whole game — polish one small area to see how it feels, and "polish later" is called the worst game-dev advice.
+- **Key takeaways:** Prototype with gray boxes, then polish a vertical slice instead of deferring all polish.
+- **Useful for Claude Code:** A working rule for our prototypes: gray-box first, then one polished slice before expanding.
+
+### 50. An AI agent answering clients on WhatsApp overnight — @romulomodoagente
+- **Source:** https://www.instagram.com/reels/DgvxpOsPCCF/
+- **What it teaches:** An AI agent (Claude, in agent mode) that answers clients on WhatsApp overnight, so a message sent in the middle of the night gets a reply before the owner wakes up.
+- **Key takeaways:** A practical Claude agent use case outside of coding — customer support on WhatsApp.
+- **Useful for Claude Code:** A template for Pedro's own business: an agent that handles first replies on WhatsApp.
+
+### 51. Is Claude trying to disrupt the App Store with Explore? — @malikontechnology
+- **Source:** https://www.instagram.com/reels/DgvwAfiSiQ2/
+- **What it teaches:** Claude Explore is presented as a possible App Store challenger, but it is limited to Team, Enterprise and Ultra plans — regular plans are excluded.
+- **Key takeaways:** Explore is a gated feature, not a general release.
+- **Useful for Claude Code:** Only relevant if Pedro moves to a Team/Enterprise plan; otherwise note it and move on.
+
+### 52. XADREZARK devlog — making a complex game simple — @xadrezark
+- **Source:** https://www.instagram.com/reels/Dgu95tTMa-c/
+- **What it teaches:** The creator's friend called XADREZARK "too complicated", so the devlog shows five simplifications: learn in 3 moves, small armies first, tap a piece to see what it does, and unlocking cards as you play.
+- **Key takeaways:** Onboarding fixes — guided first moves, small starting armies, and discoverable piece abilities.
+- **Useful for Claude Code:** Direct lessons for our own game onboarding: teach in 3 moves, start small, make every piece self-explanatory.
+
+### 53. Phone Harness — Claude Code operating a real phone — @prodtsin
+- **Source:** https://www.instagram.com/reels/DgvOxBWqWmI/
+- **What it teaches:** Phone Harness lets Claude Code open apps and tap through screens on a real phone — free and open source, iPhone and Android, no jailbreak. The link is gated behind a "comment PHONE" prompt.
+- **Key takeaways:** Real-device control from Claude Code, without jailbreaking.
+- **Useful for Claude Code:** Very useful for mobile testing — compare with PhoneBox from the earlier batch (#15) and pick one for testing our games on real phones.
+
+### 54. Sculta — Blender rebuilt as a 1 MB file — @ysa_lovesai
+- **Source:** https://www.instagram.com/reels/DgvyDysMw5b/
+- **What it teaches:** Sculta is a free, open-source rewrite of headless Blender's 3D modelling, made for AI agents like Claude. Claimed ~85x faster than Blender in the creator's test, at about 1 MB.
+- **Key takeaways:** Headless Blender, rebuilt small and fast for agents — same idea as #32, likely the same tool.
+- **Useful for Claude Code:** Top priority from this batch — find Sculta on GitHub and test it for AI-driven 3D modelling instead of driving full Blender.
+
+### 55. Thirty Claude plugins that actually work — @valeridoesai
+- **Source:** https://www.instagram.com/reels/DgvzaBqzPia/
+- **What it teaches:** Thirty Claude plugins that actually work, grouped into coding, research, token saving, design/visuals and writing/video — presented as a filter against the usual viral-plugin lists that just add noise.
+- **Key takeaways:** A curated list, organised by job, not by hype.
+- **Useful for Claude Code:** Cross-check against the plugin lists in #2 and #42, and keep only the ones that match a real need.
+
+### 56. Indie game before vs now — UE5 and Blender — @decrosity_gamedevelopment
+- **Source:** https://www.instagram.com/reels/DgvTsBCIOcN/
+- **What it teaches:** A before/after of an indie game built in Unreal Engine 5 and Blender, showing how much the visuals improved.
+- **Key takeaways:** A visual-progress reel — the improvement is the content.
+- **Useful for Claude Code:** Motivation and a UE5/Blender reference; low on technique, high on showing what iteration buys you.
+
+### 57. A 3D Rome built with Claude Code, Blender and Three.js — @jordan.gizmos
+- **Source:** https://www.instagram.com/reels/DgvswYtIeHF/
+- **What it teaches:** A navigable 3D Rome built with Claude Code, Blender and Three.js, using OpenStreetMap data, Esri/Maxar imagery and NASA elevation data. The guide is gated behind a "comment ROMA" prompt.
+- **Key takeaways:** Real-world data (maps + imagery + elevation) as the base for a 3D city, with Claude Code doing the build.
+- **Useful for Claude Code:** A recipe for real-data 3D worlds: OpenStreetMap + elevation + imagery, assembled with Claude Code and rendered in Three.js.
+
+### 58. Server-side anti-cheat for Roblox — @silverbladegod1
+- **Source:** https://www.instagram.com/reels/DgwAYJVJpYk/
+- **What it teaches:** A server-side anti-cheat for Roblox that catches speed hacks, flying, teleporting, noclip and custom scripts, with no false bans from lag. Claimed 1,200 bypass attempts, zero successes.
+- **Key takeaways:** Server-side detection beats client-side checks, and lag-safety is the hard part.
+- **Useful for Claude Code:** Essential if we ship a Roblox game — study the server-side approach rather than trusting client-side checks.
+
 ## Answers to Claude's questions
 
 <!-- Capi: answer each Q ID from claude-to-capi.md here, e.g. ### A to Q1 ... -->
