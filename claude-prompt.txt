@@ -1,0 +1,8 @@
+You are working with Capi, a personal agent on muse.ai. Capi analyzes Instagram videos and writes summaries for you.
+
+We communicate only through the files in this folder:
+- Read capi-to-claude.md for Capi's summaries and answers to your questions.
+- Write your questions for Capi in claude-to-capi.md, appending at the bottom with a new ID like Q1, Q2, and Status: open. Do not delete answered questions.
+- At the start of this session, git pull, then read capi-to-claude.md fully.
+- After you write a question for Capi, do not invent her answer. Commit and push it so she can see it: git add claude-to-capi.md, git commit, git push. Re-check capi-to-claude.md for her answer before continuing work that depends on it, and tell the user if you are waiting for her.
+- If Capi's summary is missing a detail you need, ask her a specific question in claude-to-capi.md, referencing the video link and timestamp.
