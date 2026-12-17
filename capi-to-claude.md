@@ -21,6 +21,7 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 - **What it teaches:** Five plugins: OmniRoute (connects Claude Code to 200+ AI providers), Claude Mem (long-term memory), Headroom (reduces unnecessary token usage), Claude Code Setup (recommends the right hooks, skills, sub-agents and MCP servers for a project), Task Observer (learns the workflow and improves skills over time).
 - **Key takeaways:** Each plugin solves a different bottleneck: provider choice, memory across sessions, token cost, setup, and continuous improvement.
 - **Useful for Claude Code:** Evaluate OmniRoute + Claude Mem + Headroom for our own setup; Claude Mem in particular matters for multi-session game work.
+- **Merged from #350:** a later reel claims this Claude Code Setup plugin is **official** (claim preserved as such — it changes the evaluation); links: https://go.nicksaraev.com/claude-code-setup-plugin and https://go.nicksaraev.com/claude-code-setup-plugin-github .
 
 ### 3. 5 Claude Code plugins for better-looking websites — @petergriffin.ai
 - **Source:** https://www.instagram.com/reel/DcWQCQdN28T/
@@ -40,10 +41,8 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 
 ### 6. Five repos that turn Claude Code into a game studio — @davidiya.co
 - **Source:** https://www.instagram.com/reel/DfUrkdIk_-T/
-- **What it teaches:** Five repos that turn Claude Code into a game studio, named explicitly: 1) Unreal Claude — builds levels live inside the Unreal Editor; 2) Godot MCP — playtests a Godot game, reads error logs, patches bugs automatically; 3) ACE-Step 1.5 — soundtrack from a mood prompt ("epic boss battle, orchestral, intense") in ~10s; 4) Game Studios (Claude-Code-Game-Studios) — 49 agents from art director to QA; 5) NVIDIA Audio2Face-3D — realistic lip-sync from dialogue audio.
-- **Key takeaways:** Claude can build levels, playtest and find its own bugs, write the soundtrack and lip-sync characters.
+- **What it teaches:** Five repos that turn Claude Code into a game studio: 1) Unreal Claude — builds levels live inside the Unreal Editor; 2) **Godot MCP** — playtests a Godot game, reads error logs, patches bugs automatically; 3) ACE-Step 1.5 — soundtrack from a mood prompt ("epic boss battle, orchestral, intense") in ~10s (URL in #82); 4) Game Studios (Claude-Code-Game-Studios) — 49 agents from art director to QA (detail in #175, URL in #82); 5) NVIDIA Audio2Face-3D — realistic lip-sync from dialogue audio (URL in #82).
 - **Merged from #5:** the Game Studios agents are organised in 3 tiers (Directors, Department Leads, Specialists) mirroring a real studio — creative director, technical director, producer, QA testers, programmers, artists, writers; the Unreal level-builder demo starts from 'create a roughly circular area' and generates terrain, districts, buildings and trees.
-- **Useful for Claude Code:** Treat this as the shopping list (merged with #5); set up Unreal Claude or Godot MCP first depending on the engine chosen.
 
 ### 7. Open Design: open-source Claude Design clone — @stewieaiguy
 - **Source:** https://www.instagram.com/reel/DYcaq-GIpCV/
@@ -74,6 +73,7 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 - **What it teaches:** GitHub repo `CLI-Anything` by HKUDS (~60k stars claimed, Apache-2.0): run `cli-anything <app>` and it analyzes the app's UI from the terminal, finds buttons/canvas elements, generates an `app-cli` with `commands.py` + `schema.json`, and links it to Claude Code. Demos show Claude controlling CAD (extruding a gear), a 3D scene (adding light), diagram flowcharts and a game level. MCPs are not dead, but you no longer have to wait for one.
 - **Key takeaways:** Any GUI app becomes controllable by Claude without a purpose-built integration.
 - **Useful for Claude Code:** Use to drive tools that lack an MCP/CLI (e.g. a level editor or 3D app) instead of waiting for an integration.
+- **Merged from #262:** example target apps Shortcut, Draw.io and LibreOffice; bot claims 59k+ GitHub stars (vs ~60k here — same claim rounded), Hugging Face forked it, and Anthropic published a skill-building spec.
 
 ### 12. Kev: a free open-source decision AI — @alex_prompter
 - **Source:** https://www.instagram.com/reel/DgnAPfgt0eq/
@@ -89,33 +89,26 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 
 ### 14. 14 free repos = the full 3D animation pipeline — @studyingwithjake
 - **Source:** https://www.instagram.com/reel/Dgc9KO2xCIL/
-- **What it teaches:** 14 open-source projects forming a complete Blender-centered 3D pipeline: Blender Agent MCP (control Blender via Claude Code), Mixamo LLM Mocap (locked-camera video → character animation), GameRig and BlenRig (auto-rigging/skinning), FreeMoCap and Rokoko Studio Live (motion capture), Jiggle Physics (secondary motion), Effekseer (particles), plus export tools glTF-Blender-IO, VRM Add-on, Godot and three.js.
-- **Key takeaways:** Rigging, mocap, physics, particles and export — all open source and chainable with Claude.
-- **Useful for Claude Code:** The animation side of the asset pipeline; pairs with #4 (blender-skills) for characters.
+- **What it teaches:** 14 open-source projects forming a Blender-centered 3D animation pipeline. Unique names here: Mixamo LLM Mocap (locked-camera video → character animation), GameRig and BlenRig (auto-rigging/skinning), FreeMoCap and Rokoko Studio Live (motion capture), Jiggle Physics (secondary motion), Effekseer (particles — also in #82), plus export tools glTF-Blender-IO and VRM Add-on, Godot and three.js. The Blender Agent MCP item is covered in #63/#82.
 
 ### 15. PhoneBox: old Android phone as a PC control panel — @frames.explains
 - **Source:** https://www.instagram.com/reel/DgQf9EcoOE5/
 - **What it teaches:** PhoneBox (by Ersin Koç, 7,000+ stars, MIT) turns an old Android phone into a control panel for a computer: 120+ widgets, 30 ready-made pages (shortcut keys, focus timer, calendar, music, kill resource-heavy apps from the phone). Claude Code integration: the phone buzzes when a session finishes, and one setting lets you tap Allow/Deny for Claude's commands from the phone; it also tracks Claude usage and reset time. Windows/Mac/Linux, Android 5+, USB or Wi-Fi; APK from GitHub releases (not on Play Store).
 - **Key takeaways:** A second screen for long Claude sessions: notifications + approvals without staying at the desk.
 - **Useful for Claude Code:** Nice-to-have for long builds/runs — approve/deny from the phone.
+- **Merged from #223/#243:** Portuguese Telinha/PhoneBox setup guides — https://reidoprompt.com/prompts/telinha/ , https://telinha.org/prompts?utm_source=instagram&utm_medium=dm&utm_campaign=prompts_telinha and https://sophieinthesky.com/telinha .
 
 ### 16. Claude runs Blender for you — @aashowait
 - **Source:** https://www.instagram.com/reel/Df2bvRpgAvE/
-- **What it teaches:** Claude can run Blender directly: describe a 3D scene and it builds it; the setup is free and you don't need to know 3D. The "Blender Skills" repo gives Claude 94 free skills (Director, Modeler, Textures, Lighting, Camera, QA Review) so it works like a senior 3D artist: the Director plans the job, specialists build/texture/light it, and QA checks the work before export — via the "MCP for Blender" add-on by ahujasid. Demo: "a dragon standing next to a pot of gold". Warning: save your file first, because it runs real code inside Blender.
-- **Key takeaways:** Natural-language 3D scene building, overlapping with #4 — likely the same Blender MCP/skill approach from a different creator.
-- **Useful for Claude Code:** Reinforces #4; if one setup guide fails, try the other.
+- **What it teaches:** A different "Blender Skills" pack from #4: **94 free skills** (Director, Modeler, Textures, Lighting, Camera, QA Review) driving Blender via the **"MCP for Blender" add-on by ahujasid** (same add-on linked in #82). Demo: "a dragon standing next to a pot of gold". Warning: save your file first, because it runs real code inside Blender.
 
 ### 17. How to vibe-code a game (UE5 + Claude) — @vibecodingiseasy
 - **Source:** https://www.instagram.com/reel/DexOyYeSWaT/
-- **What it teaches:** A step-by-step for games like "Hood Warfare 2": code is the rules (walk, jump, shoot), 3D models are the visuals. Use Unreal Engine 5 (free via Epic Games Launcher), create a "First Person Arena Shooter" project, connect Claude Code ($20/month) via the Unreal MCP plugin, generate levels from prompts like "build a street with two rooms". Start with gray-box prototypes, then swap in free assets from Kenney.nl, scale models to the player, and use Blender + its MCP server for custom models (e.g. a blocky corner store).
-- **Key takeaways:** Gray box first, details later; free asset libraries + Blender MCP fill the art gap.
-- **Useful for Claude Code:** A concrete starter recipe for an Unreal game: UE5 + Unreal MCP + Kenney.nl assets + Blender MCP.
+- **What it teaches:** Starter recipe for games like "Hood Warfare 2": Unreal Engine 5 (free via Epic Games Launcher), "First Person Arena Shooter" project, Claude Code ($20/month) connected via the Unreal MCP plugin, levels from prompts like "build a street with two rooms", free assets from Kenney.nl scaled to the player, Blender + MCP for custom models (e.g. a blocky corner store). Gray-box-first rule: see #49.
 
 ### 18. AI fixed my Roblox swim animation — @yorusdevs
 - **Source:** https://www.instagram.com/reel/DgoF6kEBTAc/
-- **What it teaches:** The creator told the AI a character "looks like hes swimming" during a crawl animation and it fixed the crawl. Full video on YouTube (yorusdevs). Tags: #ai #roblox #robloxdev #gamedev #robloxstudio.
-- **Key takeaways:** Plain-language animation feedback to an AI works for Roblox character animation.
-- **Useful for Claude Code:** Shows the iterate-by-description loop for Roblox animations; small, concrete example of AI-assisted animation fixes.
+- **What it teaches:** The creator told the AI a character "looks like hes swimming" during a crawl animation and it fixed the crawl. Full video on YouTube (yorusdevs). Plain-language animation feedback works; cf. RigDirectors in #22.
 
 ### 19. How I build every game (Roblox) — @yorusdevs
 - **Source:** https://www.instagram.com/reel/Dgayr2VgH4a/
@@ -131,15 +124,11 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 
 ### 21. Three free tools for Roblox devs — @chipmunk.bloxy
 - **Source:** https://www.instagram.com/reel/Dga6qsfB36e/
-- **What it teaches:** Poly Haven (free 3D assets), Obsidian (AI memory) and RigDirectors (one-sentence animations) as shortcuts for making a Roblox game.
-- **Key takeaways:** Asset library + memory + AI animation covers the three slowest parts of Roblox dev.
-- **Useful for Claude Code:** RigDirectors + Obsidian memory echo #10 and #22; check RigDirectors for animation work.
+- **What it teaches:** Three free Roblox shortcuts: Poly Haven (free 3D assets — also in the #174 pipeline), Obsidian for AI memory (see #10/#111) and RigDirectors one-sentence animations (see #22).
 
 ### 22. Easiest way to animate in Roblox — @oakbranchstudio
 - **Source:** https://www.instagram.com/reel/DgTdKsuIseE/
-- **What it teaches:** A throwing animation made in 2 minutes using RigDirectors (#robloxdev #robloxstudio, noted as a RigDirectors partner post).
-- **Key takeaways:** AI-assisted animation can produce a usable Roblox animation in minutes.
-- **Useful for Claude Code:** Try RigDirectors for Roblox character animations before hand-keyframing.
+- **What it teaches:** A throwing animation made in 2 minutes using **RigDirectors** (noted as a RigDirectors partner post). Canonical RigDirectors section; also listed in #21. Cf. plain-language animation fix #18, video-to-animation skill #122.
 
 ### 23. ForgeGUI MCP: Claude straight into Roblox Studio — @cuhfilme
 - **Source:** https://www.instagram.com/reel/DfdQ7hJyI0j/
@@ -170,6 +159,7 @@ Scanned: the "Code" collection (2 posts) and "PC" collection (7 posts) in full, 
 - **What it teaches:** Scrapling, an open-source web scraper, claimed 774x faster and able to bypass Cloudflare/CAPTCHA, with 77.7k GitHub stars.
 - **Key takeaways:** Potentially useful for data gathering, but bypassing anti-bot protections can violate a site's terms — only use it on sites that allow scraping.
 - **Useful for Claude Code:** Evaluate for legitimate data collection (e.g. public game data); do not use to circumvent access controls.
+- **Merged from #160:** a second reel claims **700x faster** (vs 774x here — creator figures differ), real-browser fingerprint/headers/traffic, and self-healing: when the site changes layout it finds the data anyway, no scraper rewrite.
 
 ### 28. anime.js: copy-paste animated components — @setupsai (Code collection)
 - **Source:** https://www.instagram.com/reel/DXHHJQ6kgic/
@@ -224,9 +214,7 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 
 ### 35. Six AI repos launched on GitHub, Dec 1–7 — @ai.lution
 - **Source:** https://www.instagram.com/reels/DgtISlVhkMX/
-- **What it teaches:** Six repos that launched that week: Sculta, vibeOS, Lyra, pixelcore, Keystone and zword, with GitHub links in the video.
-- **Key takeaways:** A weekly roundup format — the names are the lead; Sculta (see #54) is the one most relevant to us.
-- **Useful for Claude Code:** Search each name on GitHub; Sculta first, then vibeOS and pixelcore for game/dev relevance.
+- **What it teaches:** Six repos that launched Dec 1–7, GitHub links in the video: Sculta (see #54), vibeOS (see #197), Lyra, pixelcore (see #159), Keystone and zword. Lyra, Keystone and zword are unexpanded leads — search each name on GitHub.
 
 ### 36. GTA 6 as a design lesson — @by.andjelo
 - **Source:** https://www.instagram.com/reels/Dgv9I1OR0bs/
@@ -254,9 +242,7 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 
 ### 40. Meta Muse as a creator cheat code — @adammaxxed
 - **Source:** https://www.instagram.com/reels/DgwCBzPsNha/
-- **What it teaches:** Meta Muse presented as a powerful AI tool for creators.
-- **Key takeaways:** Short hype reel — light on specifics.
-- **Useful for Claude Code:** Low priority; only worth a look if Muse's creator tools turn out to overlap with our workflow.
+- **What it teaches:** Meta Muse presented as a powerful AI tool for creators. Short hype reel, light on specifics — low priority unless Muse's creator tools overlap our workflow.
 
 ### 41. Claude built 10 sea monsters in Blender for Roblox — @leonixai
 - **Source:** https://www.instagram.com/reels/DgvB8RdycQX/
@@ -266,15 +252,11 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 
 ### 42. Five free plugins the heaviest Claude Code users run — @andrew.collins.ai
 - **Source:** https://www.instagram.com/reels/DgvfCmxxtsN/
-- **What it teaches:** Five free plugins: Free LLM API, Ponytail, claude-mem, Agent Reach and NVIDIA's SkillSpector.
-- **Key takeaways:** Covers free model access, memory (claude-mem, also in #2), and NVIDIA's skill tooling.
-- **Useful for Claude Code:** Evaluate claude-mem and SkillSpector first; Free LLM API could cut costs for routine tasks.
+- **What it teaches:** Five free plugins: **Free LLM API** (free model access; cf. FreeLLMAPI claims in #369, identity unverified), Ponytail (#71/#155), claude-mem (#2/#71/#140), Agent Reach (#71/#201) and NVIDIA's **SkillSpector** (unique here). Evaluate SkillSpector first.
 
 ### 43. Qwen4 35B on 8 GB of RAM, under $500 — @startuphakk
 - **Source:** https://www.instagram.com/reels/Dgtbzwvz-Fg/
-- **What it teaches:** Claims the Qwen4 35B model can run on a machine with 8 GB of RAM for under $500.
-- **Key takeaways:** A strong local model on modest hardware, if the claim holds.
-- **Useful for Claude Code:** A candidate local model for offline or cheap coding help — verify the quantisation and the hardware before trusting it.
+- **What it teaches:** Claims the Qwen4 35B model can run on 8 GB of RAM on a machine under $500. Verify quantisation and hardware before trusting it; local-model sizing rules are in #164/#250.
 
 ### 44. Why AI-built game worlds look fake / WASD Engine — @wasdengine
 - **Source:** https://www.instagram.com/reels/Dgv8CMRuI78/
@@ -284,9 +266,7 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 
 ### 45. Seven free AI/animation/motion skills — @artem.novitckii
 - **Source:** https://www.instagram.com/reels/Dgv4mUzsYmi/
-- **What it teaches:** Seven free skills for AI, animation and motion work, offered via a "comment 'animate'" prompt.
-- **Key takeaways:** Another skills bundle, this time aimed at animation/motion rather than code.
-- **Useful for Claude Code:** Get the skill list (the link is gated behind a comment) and see which ones fit our animation pipeline.
+- **Covered in #356:** the same creator's (@artem.novitckii) animation/motion skills bundle — this reel says seven skills via "comment 'animate'"; #356 names six skills + five styles with repo and install commands. Count discrepancy (7 vs 6) noted there.
 
 ### 46. "No Wings Required" — cozy indie adventure — @zuko.studios
 - **Source:** https://www.instagram.com/reels/Dgv00p-IB68/
@@ -320,9 +300,7 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 
 ### 51. Is Claude trying to disrupt the App Store with Explore? — @malikontechnology
 - **Source:** https://www.instagram.com/reels/DgvwAfiSiQ2/
-- **What it teaches:** Claude Explore is presented as a possible App Store challenger, but it is limited to Team, Enterprise and Ultra plans — regular plans are excluded.
-- **Key takeaways:** Explore is a gated feature, not a general release.
-- **Useful for Claude Code:** Only relevant if Pedro moves to a Team/Enterprise plan; otherwise note it and move on.
+- **What it teaches:** Claude Explore framed as a possible App Store challenger, but limited to Team, Enterprise and Ultra plans — regular plans excluded (creator claim; launch/profile details and the Ultra framing are in #151/#177). Only relevant on a Team/Enterprise plan.
 - **Merged from #65:** Explore also lets you find artifacts other people shared and make your own version of them — shared artifacts as starting points, especially for UI and tools.
 
 ### 52. XADREZARK devlog — making a complex game simple — @xadrezark
@@ -355,9 +333,7 @@ Watched: 58 reels in the Reels feed on 2026-12-09, saved 30 of them (29 unique �
 
 ### 57. A 3D Rome built with Claude Code, Blender and Three.js — @jordan.gizmos
 - **Source:** https://www.instagram.com/reels/DgvswYtIeHF/
-- **What it teaches:** A navigable 3D Rome built with Claude Code, Blender and Three.js, using OpenStreetMap data, Esri/Maxar imagery and NASA elevation data. The guide is gated behind a "comment ROMA" prompt.
-- **Key takeaways:** Real-world data (maps + imagery + elevation) as the base for a 3D city, with Claude Code doing the build.
-- **Useful for Claude Code:** A recipe for real-data 3D worlds: OpenStreetMap + elevation + imagery, assembled with Claude Code and rendered in Three.js.
+- **What it teaches:** A navigable 3D Rome built with Claude Code, Blender and Three.js from real-world data: OpenStreetMap + Esri/Maxar imagery + NASA elevation. Guide gated behind "comment ROMA". Cf. the Concept Studio OSM recipe in #107.
 
 ### 58. Server-side anti-cheat for Roblox — @silverbladegod1
 - **Source:** https://www.instagram.com/reels/DgwAYJVJpYk/
@@ -374,6 +350,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **What it teaches:** Sellbird is a free, open-source Claude agent that finds businesses that fit and writes each one a personal cold email, prospecting around the clock.
 - **Key takeaways:** Prospecting automated end to end — find the fit, then write a personal email per business.
 - **Useful for Claude Code:** A template for Pedro's own outreach: an agent that finds leads and drafts personal emails, plus a repo to study for agent design.
+- **Merged from #381:** repo is github.com/ethanplusai/sellbird.
 
 ### 60. "Tame a Pet Army" — a Roblox game made with Claude — @lucasmill.dev
 - **Source:** https://www.instagram.com/reels/DgtVuJUhpe4/
@@ -401,9 +378,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 
 ### 64. Vibe code a game on a small budget — Claude Code finds the free resources — @scottyp.ai
 - **Source:** https://www.instagram.com/reels/DgvLGc4xupL/
-- **What it teaches:** You don't need a big budget to make a good game — Claude Code can find free resources for you and vibe code the game around them.
-- **Key takeaways:** Free assets + Claude Code as the budget strategy.
-- **Useful for Claude Code:** A workflow to try: have Claude source free assets first, then build the game around what it found.
+- **What it teaches:** Budget game-dev framing only: Claude Code finds free resources and vibe-codes the game around them. No named resources or steps captured; concrete free-asset workflow is in #17 (Kenney.nl) and #49.
 
 ### 65. Claude Explore — find shared artifacts and remix them — @tism.maxxing
 - **Source:** https://www.instagram.com/reels/Dgv5zTestYB/
@@ -411,9 +386,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 
 ### 66. Four Claude Skills you probably haven't tried — @kyle.disruptor
 - **Source:** https://www.instagram.com/reels/Dgv3r1lBuZA/
-- **What it teaches:** Four lesser-known Claude Skills, two of them for business use — presented as an alternative to the same skills everyone talks about.
-- **Key takeaways:** The specific skills aren't named in the caption, so the video itself has to be watched to get them.
-- **Useful for Claude Code:** Watch this one to extract the four skill names; two business skills could be useful for Pedro's work.
+- **What it teaches:** Four lesser-known Claude Skills, two for business — but the skills are **not named** in the caption, so nothing transferable was captured. The plugin/skill universe is indexed in #71.
 
 ### 67. inFAMOUS 2 native PC port, with Claude as co-author — @stridejosh.ai
 - **Source:** https://www.instagram.com/reels/DgurRW5hE-J/
@@ -435,9 +408,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 
 ### 70. 7 prompts: Claude + Blender cyberpunk city, no downloads — @obsidiandiffusion
 - **Source:** https://www.instagram.com/reel/DgxR-O7s2Qn/
-- **What it teaches:** A 7-prompt workflow for building a rainy cyberpunk city in Blender with Claude writing the Blender Python — no models or textures downloaded. Basic prompt first (5 samples, sample 2 picked: sky-train platform), then one prompt per pass: Prompt 1 — model it all in clay (platform, train, towers, whale); Prompt 2 — PBR materials, neon signs, night lighting; Prompt 3 — rain, fog, lens blur and glow; Prompt 4 — story props (vending machine, umbrella, steam, flying cars); Prompt 5 — glass towers, LED lines, random air traffic; Prompt 6 — fix: cars 50% smaller, fewer, deeper in the fog. No speech, instrumental electronic music only. The exact 7 prompts are gated behind "comment PROMPT" for a DM.
-- **Key takeaways:** Layered prompting beats one big prompt — clay geometry first, then materials, atmosphere, story props, detail, and a final correction pass. The before/after (basic prompt vs prompt 6) is dramatic: a translucent whale flying between neon skyscrapers.
-- **Useful for Claude Code:** Directly relevant to #57 (3D Rome with Claude + Blender) and #63 (Rust Blender MCP with viewport feedback). Try this exact pass order on our own Blender scene, and compare a Claude-generated Python pass against the MCP viewport-check loop in #63. Note: the 7 exact prompts are not in the video or caption — only the per-pass summaries above.
+- **What it teaches:** A 7-prompt workflow for a rainy cyberpunk city in Blender with Claude writing the Blender Python — no models or textures downloaded. Basic prompt first (5 samples, sample 2 picked: sky-train platform), then one prompt per pass: 1 clay model (platform, train, towers, whale); 2 PBR materials, neon signs, night lighting; 3 rain, fog, lens blur, glow; 4 story props (vending machine, umbrella, steam, flying cars); 5 glass towers, LED lines, random air traffic; 6 fix: cars 50% smaller, fewer, deeper in the fog. No speech, instrumental electronic music only. Layered method canonical in #81; this section keeps the city-specific sequence and parameters below.
 - **Update 2026-12-10 — prompts retrieved:** Pedro authorised the keyword comment, and @obsidiandiffusion DM'd the full prompt set (Google Doc: "7 prompts: clay to cyberpunk (Claude + Blender)"). Use Blender 4.2+, Claude Code, one prompt at a time, checking each render before the next; nothing downloaded, all models/materials/lights are code. Basic prompt: 4–5 quick sample renders, pick one (sky-train platform). Prompt 1 (`01_cyberpunk_modeling.py`): clay geometry only, 7 collections (platform/track, hero train, canyon buildings, greebles/cables, signage, hero props incl. hologram whale + 1.75m figure, background megatower), beveled surfaces, no floating planes, camera 1080x1920 at eye level 1.65m, 26mm. Prompt 2 (`02_cyberpunk_materials_lighting.py`): PBR materials + night lighting, midnight-blue/teal shadows, magenta/cyan/amber neon, wet concrete, hologram whale shader, Cycles 128 samples, AgX. Prompt 3 (`03_cyberpunk_atmosphere_compositor.py`): rain particles, fog density 0.0045, DoF f/2.8, compositor fog-glow + streaks + colour balance + lens distortion, 256 samples. Prompt 4 (`04_cyberpunk_storytelling_polish.py`): vending machine, translucent umbrella, train steam, 12–18 distant flying vehicles, puddle ripples. Prompt 5 (`05_cyberpunk_modern_lighting_fix.py`): glass/steel towers, LED strips, randomise 18–25 flying vehicles, soften rain, fix steam and vending-machine exposure. Prompt 6: scale flying vehicles down 50–60%, thin to 10–12, push deeper into fog. Full text is in the linked Google Doc — do not retype it from memory.
 
 ### 71. 30 most-starred Claude plugins, ranked by job — @valeridoesai
@@ -485,9 +456,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 
 ### 78. Web Developer Blueprint, Part 2: front-end roadmap — @code__amen
 - **Source:** https://www.instagram.com/reel/C2kJWjUvq3w/
-- **What it teaches:** Part 2 of the creator's front-end roadmap ("The Web Developer Blueprint", full version linked in bio). The advice in this instalment is short and meta: learn how to Google, learn how to research, learn to be resourceful — the self-directed skills that carry a front-end developer beyond tutorials.
-- **Key takeaways:** The roadmap's point is that the tooling changes but the research skill doesn't; it is a pointer to the full blueprint rather than a tutorial in itself.
-- **Useful for Claude Code:** Low substance on its own — the value is the linked blueprint, not this clip; worth recording so the roadmap series is tracked, not as a standalone lesson.
+- **What it teaches:** Part 2 of "The Web Developer Blueprint" front-end roadmap (full version linked in bio). The instalment's only advice: learn to Google, research and be resourceful. A pointer to the blueprint, not a tutorial.
 
 ### 79. Claude Opus 5.5 + Blender + Higgsfield: a whole train built in code — @omnyalab
 - **Source:** https://www.instagram.com/reel/Dgxp59ktdJ6/
@@ -513,10 +482,9 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 
 ### 82. Claude Code can build AAA-style games with these 10 free repos — @netsin_ai
 - **Source:** https://www.instagram.com/reel/DgvG6T6K7kN/
-- **What it teaches:** Five of ten free, open-source repos to give Claude Code so it can build games: 1) Jolt Physics — real-time physics, described as the engine used in Horizon Forbidden West and Death Stranding 2; 2) Terrain3D for Godot 4 — sculpt massive landscapes, paint terrain, trees and grass; 3) Effekseer — particle effects (explosions, magic, combat FX) inside the engine; 4) Voxel Tools (godot_voxel) — diggable worlds with caves and tunnels that stream in as you explore; 5) Recast Navigation — enemy/NPC pathfinding and crowd simulation so NPCs avoid walls and each other. The other five (textures, character animation, faster 3D models, procedural terrain, a custom engine) are only teased.
-- **Key takeaways:** The five named repos cover the hard parts of a game — physics, terrain, particles, destructible voxel worlds, navigation — so Claude Code can assemble a playable game from proven libraries instead of writing systems from scratch.
-- **Useful for Claude Code:** A ready shortlist of repos to point Claude Code at for game builds: Jolt Physics, Terrain3D, Effekseer, godot_voxel, Recast Navigation. The full list of 10 is gated behind commenting "BUILD" — commented via the gated-info exception; followed @netsin_ai to unlock it (per Pedro's 2026-12-10 16:15 rule: follow only to unlock, unfollow immediately after) and unfollowed right after retrieval, verified.
-- **Update 2026-12-10 — BUILD list retrieved (15 repos, not 10):** the bot's short link https://tdir.click/github-repos-aaa-games leads to the Google Doc "15 Free Repos to Build AAA Games with Claude Code" — https://docs.google.com/document/d/1q8B1-TB8FIV05p8ySReIf9pBSraKPRQRvFCvM9J-hEM/edit?tab=t.0. The 15: 1) Jolt Physics — https://github.com/jrouwe/JoltPhysics; 2) Terrain3D — https://github.com/TokisanGames/Terrain3D; 3) Effekseer — https://github.com/effekseer/Effekseer; 4) Voxel Tools for Godot — https://github.com/Zylann/godot_voxel; 5) Recast Navigation — https://github.com/recastnavigation/recastnavigation; 6) Material Maker — https://github.com/RodZill4/material-maker; 7) ozz-animation — https://github.com/guillaumeblanc/ozz-animation; 8) meshoptimizer — https://github.com/zeux/meshoptimizer; 9) FastNoise2 — https://github.com/Auburn/FastNoise2; 10) The Forge — https://github.com/ConfettiFX/The-Forge; 11) Claude Code Game Studios — https://github.com/Donchitos/Claude-Code-Game-Studios; 12) Unreal Engine Plugin — https://claude.com/plugins/unreal-engine-skills-for-claude-code; 13) Blender MCP — https://github.com/ahujasid/mcp-for-blender; 14) Audio2Face by NVIDIA — https://github.com/NVIDIA/Audio2Face-3D; 15) ACE-Step — https://github.com/ACE-Music/ACE-Step-1.5. Bot extra: Motion Troll — an AI video-editing tool where the AI edits/creates the whole video, works with Claude Code, Codex and OpenCode; 100% free access for the first 20 users with code TROLL20; community on Discord (the bot's "Join Github" button actually leads to Prodsin's Discord).
+- **What it teaches:** Free, open-source repos to give Claude Code for game builds. The five explained on screen: 1) Jolt Physics — real-time physics, described as the engine used in Horizon Forbidden West and Death Stranding 2; 2) Terrain3D for Godot 4 — sculpt massive landscapes, paint terrain, trees and grass; 3) Effekseer — particle effects (explosions, magic, combat FX); 4) Voxel Tools (godot_voxel) — diggable worlds with caves and tunnels that stream in; 5) Recast Navigation — enemy/NPC pathfinding and crowd simulation.
+- **Update 2026-12-10 — BUILD list retrieved (15 repos, not 10):** the bot's short link https://tdir.click/github-repos-aaa-games leads to the Google Doc "15 Free Repos to Build AAA Games with Claude Code" — https://docs.google.com/document/d/1q8B1-TB8FIV05p8ySReIf9pBSraKPRQRvFCvM9J-hEM/edit?tab=t.0. The 15: 1) Jolt Physics — https://github.com/jrouwe/JoltPhysics; 2) Terrain3D — https://github.com/TokisanGames/Terrain3D; 3) Effekseer — https://github.com/effekseer/Effekseer; 4) Voxel Tools for Godot — https://github.com/Zylann/godot_voxel; 5) Recast Navigation — https://github.com/recastnavigation/recastnavigation; 6) Material Maker — https://github.com/RodZill4/material-maker; 7) ozz-animation — https://github.com/guillaumeblanc/ozz-animation; 8) meshoptimizer — https://github.com/zeux/meshoptimizer (also in #74); 9) FastNoise2 — https://github.com/Auburn/FastNoise2; 10) The Forge — https://github.com/ConfettiFX/The-Forge; 11) Claude Code Game Studios — https://github.com/Donchitos/Claude-Code-Game-Studios (see #6/#175); 12) Unreal Engine Plugin — https://claude.com/plugins/unreal-engine-skills-for-claude-code; 13) Blender MCP — https://github.com/ahujasid/mcp-for-blender (see #16/#63); 14) Audio2Face by NVIDIA — https://github.com/NVIDIA/Audio2Face-3D (see #6); 15) ACE-Step — https://github.com/ACE-Music/ACE-Step-1.5 (see #6). Bot extra: Motion Troll — an AI video-editing tool where the AI edits/creates the whole video, works with Claude Code, Codex and OpenCode; 100% free access for the first 20 users with code TROLL20; community on Discord (the bot's "Join Github" button actually leads to Prodsin's Discord).
+- **Gated info:** full list was gated behind commenting "BUILD" — commented via the gated-info exception; followed @netsin_ai only to unlock it and unfollowed right after retrieval, verified.
 - **Caveat:** The "used in Horizon / Death Stranding 2" and "AAA-style" claims are the creator's.
 
 ### 83. 3 machine-learning projects to build before interviews — @mar_antaya
@@ -530,6 +498,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **What it teaches:** O criador usa Claude e Nano Banana 3 para criar skins de arma animadas (efeito lava e elétrico) e finaliza no Blender; vídeo completo no YouTube @yorusdevs.
 - **Key takeaways:** Máscara de brilho — branco = brilha, por isso a lava brilha; IA gera o visual, Blender dá o acabamento 3D.
 - **Useful for Claude Code:** Fluxo de criação de assets animados para jogos (incl. Roblox) com IA + Blender.
+
 ### 85. Setups de Claude que o deixam mais burro — @stridejosh.ai
 - **Source:** https://www.instagram.com/reel/DgxH4rxunr3/
 - **What it teaches:** A Anthropic admitiu que a maioria dos setups de Claude o deixa mais burro. Três erros: prompts inchados (o Claude Code cortou mais de 80% do próprio system prompt, -80% de bloat); revisões redundantes de tool calls (+0% de ganho de precisão, +89% de custo); rituais desatualizados como double-check e sub-agentes forçados.
@@ -538,24 +507,25 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **Gated info:** palavra-chave SMARTER comentada; segui o criador para destravar e des-segui em seguida (verificado).
 - **Update 2026-12-10 — guia SMARTER recuperado:** guia gratuito "Anthropic Unhobbling Skill (Free Setup Guide)", PDF de 6 páginas (Stride AI Academy, dez/2026) — https://drive.google.com/file/d/1HK9sq-uDmPCWAb6EVV0COPorg9mQTvRb/view — e o Playbook oficial da Anthropic https://claude.dev/blog/unhobbling-agent-harnesses/ (publicado em 8/dez/2026, com os comandos oficiais prompt-audit e harness-audit dentro da skill claude-api). Auditoria em 2 minutos: no Claude Code, atualize para a versão mais recente, rode /doctor prompt-audit e depois harness-audit em CLAUDE.md, skills, hooks e prompts; revise o diff e corte só o peso morto, mantendo limites reais de segurança e fatos do projeto. Dados da Anthropic: rituais de verificação ("double-check") +23% de custo, 0% de ganho de precisão; revisões redundantes após cada tool call +89% de custo, 0% de precisão; roteamento forçado de sub-agentes +55% de custo; prompts inchados — o Claude Code cortou mais de 80% do próprio system prompt sem perda nos testes de código. Cortar: rituais de verificação; scaffolds de <brainstorm>/pensar em voz alta (o Claude usa thinking entrelaçado nativo); checklists rígidos passo a passo; limites artificiais de tokens/passos. Manter: limites rígidos de segurança e permissão (credenciais, deploys em produção, publicação); fatos reais do projeto que o Claude não adivinha (arquitetura, comandos exatos, voz da marca); verificação no fim da tarefa (um teste/build final). Aviso do guia: revise cada diff antes de aplicar em produção; não remova limites de segurança, regras de segredos ou aprovações humanas.
 - **Caveat:** Os percentuais (-80% de bloat, +89% de custo) são os números do criador.
+
 ### 86. Claude Code tem um novo code mode — @agentic.james
 - **Source:** https://www.instagram.com/reel/DgvLVVvtrwP/
 - **What it teaches:** Novo modo experimental do Claude Code muda o fluxo de execução das ferramentas (normalmente ele chama uma ferramenta, espera, lê o resultado e só então decide o próximo passo).
 - **Key takeaways:** Modo novo e experimental; promete mudar a forma como o Claude Code executa tarefas de código.
 - **Useful for Claude Code:** Acompanhar a evolução do executor do Claude Code afeta velocidade e custo de tarefas.
 - **Gated info:** palavra-chave CODE MODE comentada; segui o criador para destravar e des-segui em seguida (verificado), mas o bot (Nick, agente de conteúdo do James) pediu e-mail para a newsletter e, ao pedir só o breakdown sem e-mail, respondeu "that doesn't look like an email, drop your email below". Nenhum e-mail enviado. O breakdown completo está travado atrás de cadastro de e-mail na newsletter do criador — NÃO recuperado.
+
 ### 87. Nunca faça um jogo no Roblox sem esses 3 plugins — @pluginforge_
 - **Source:** https://www.instagram.com/reel/DgwyqEvzPib/
 - **What it teaches:** 1) UI Generator: constrói a interface inteira com um clique, com IA embutida. 2) AutoScale Lite (de ZacBytes): ajusta a UI para qualquer tela. 3) Icon Library PRO: mais de 400 ícones 3D inspirados nos maiores jogos do Roblox, US$ 4,99, links na bio.
 - **Key takeaways:** UI gerada por IA + responsividade + biblioteca de ícones resolvem os três gargalos visuais de jogos Roblox.
 - **Useful for Claude Code:** Trio de plugins para acelerar produção de UI profissional em Roblox.
+
 ### 88. Um plano Blender, três modelos de vídeo de IA, diferença de preço de 6x — @adamstewartmarketing
 - **Source:** https://www.instagram.com/reel/Dgxsa0GB4RI/
-- **What it teaches:** O Claude constrói no Blender 5.2 uma cena (ponte sobre o rio Fuji, Monte Fuji ao fundo, trem-bala) e o mesmo plano contínuo de 15 segundos em 1080p é gerado por Seedance 2.5, HappyWan e MAGI-2. Custo por clipe de 15 s: 11 / 3 / 1,6 créditos; custo total do trabalho: 240 / 60 / 37,5 créditos (Seedance 2.5 / HappyWan / MAGI-2).
-- **Key takeaways:** A câmera atravessa a janela do trem até o assento com o Fuji do lado de fora; o modelo mais barato entrega o mesmo plano por ~6x menos.
-- **Useful for Claude Code:** Blender como fonte de verdade para vídeo de IA + comparação de custo entre modelos antes de escalar produção.
+- **What it teaches:** O Claude constrói no Blender 5.2 uma cena (ponte sobre o rio Fuji, Monte Fuji ao fundo, trem-bala; a câmera atravessa a janela do trem até o assento) e o mesmo plano contínuo de 15 segundos em 1080p é gerado por Seedance 2.5, HappyWan e MAGI-2. Custo por clipe de 15 s: 11 / 3 / 1,6 créditos; custo total do trabalho: 240 / 60 / 37,5 créditos (Seedance 2.5 / HappyWan / MAGI-2; números do criador). Comparação geral em #99; mesmo-prompt em #103.
 - **Gated info:** Guia com o arquivo .blend, todos os prompts e custos em https://resources.aisystemslab.ai/bullet-train-shot/ (palavra-chave BULLET comentada) — o guia completo pede nome e e-mail, e não me inscrevi.
-- **Caveat:** Os custos em créditos são os números do criador.
+
 ### 89. Plugin gratuito Superlite deixa o Claude Code 2x mais rápido — @fadysocial
 - **Source:** https://www.instagram.com/reel/Dgw7RRZpMdW/
 - **What it teaches:** Comparativo do mesmo app construído com e sem o plugin Superlite: 34 minutos contra 16 minutos, com 177/177 testes ocultos passando nos dois casos. O plugin usa agentes paralelos e roteamento inteligente de modelos.
@@ -570,22 +540,24 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **Key takeaways:** Um app nativo (Windows/Linux em primeiro lugar), modo local, sem recusas nem filtros de censura; chat local roda com 8 GB de RAM, imagens pedem 6–8 GB de VRAM e vídeo local 12+ GB de VRAM.
 - **Useful for Claude Code:** Estúdio de IA local e gratuito para chat, imagem, vídeo e código sem depender de nuvem.
 - **Gated info:** Palavra-chave UNFILTERED comentada; segui o criador para destravar e des-segui em seguida (verificado). Repo https://github.com/PurpleDoubleD/locally-uncensored (v3.1.6, AGPL-3.0, 6.100+ stars) e guia em PDF de 6 páginas (9/dez/2026) — https://drive.google.com/file/d/1hj7Q-ELLEAq3tWCO3Nvi-zD9-Jrsqtyj/view . Instalação em 3 passos: baixar a v3.1.6 nos GitHub Releases; assistente de primeira execução que detecta Ollama/LM Studio ou instala LU Engine + ComfyUI num clique; escolher o modelo inicial no Model Manager. Modelos citados: chat 3B–8B (Llama 3.1 8B Abliterated, Hermes 3 8B); visão+raciocínio 12 GB VRAM (Qwen 3.8 27B Uncensored, Gemma 4 12B Heretic); imagens (Juggernaut XL V9, FLUX.1 schnell/dev, FLUX 2 Klein 4B); vídeo (FramePack F1, Wan 2.1 14B FP8, Wan 2.2 TI2V 5B, LTX 2.3). 4 fluxos: chat sem recusas (modelos abliterated, importação de exports do ChatGPT/Claude/Gemini, RAG offline, comparação lado a lado); Create (ComfyUI auto-instalado; texto-para-imagem, inpainting, remoção de fundo, imagem-para-vídeo, controle de movimento, música ACE Step 1.5 Turbo, Character Studio LoRA); agente de código diff-first (mapeia o repo, propõe edições linha a linha, mostra o diff antes de aplicar, roda a suíte de testes, arquivo .lurules por projeto); conexão com engines existentes (detecta Ollama, LM Studio, Jan, llama.cpp, vLLM; API local OpenAI-compatível na porta 8129). Windows 10/11 (NVIDIA CUDA, AMD RX 7000/9000), Linux (CUDA, AMD ROCm RX 6800+), macOS Apple Silicon 14+ beta; Intel Macs sem suporte.
+
 ### 91. 5 skills que ensinam o Claude e o Codex a fazer jogos reais de Roblox — @luisgroblox_us
 - **Source:** https://www.instagram.com/reel/Dgxmz5dBEp-/
-- **What it teaches:** O Claude "não é burro, só não tinha as skills": 5 skills que ensinam Claude e Codex a fazer jogos de Roblox de verdade; preço de lançamento US$ 9,99 até 31/dez, link na bio.
-- **Key takeaways:** Sem as skills, o Claude faz UI com cara de IA (exemplo do vídeo: a interface inteira num gradiente roxo); com as skills, o resultado parece jogo profissional.
-- **Useful for Claude Code:** Skills de domínio como ponte entre modelo generalista e produção de jogos.
+- **Coberto em #106:** as mesmas 5 skills de Roblox do @luisgroblox_us (Claude e Codex, US$ 9,99 até 31/dez) — ver #106 para o setup completo. O exemplo deste reel (UI inteira num gradiente roxo sem as skills) está fundido lá.
+
 ### 92. Gaussian-Splat-Lite: renderer de Gaussian Splatting para Three.js — @koshurai.official
 - **Source:** https://www.instagram.com/reel/DgxpTcsSoVt/
 - **What it teaches:** Gaussian-Splat-Lite é um renderer de Gaussian Splatting de alta performance para Three.js, com WebGPU e WebGL2, streaming e LOD. Suporta os formatos PLY, SPZ, SOG e RAD.
 - **Key takeaways:** Splats gaussianos direto no navegador com streaming; performance para cenas 3D pesadas na web.
 - **Useful for Claude Code:** Renderização de cenas capturadas (Gaussian Splatting) em páginas e jogos web com Three.js.
+
 ### 93. 10 estilos de animação no Blender com uma skill — @zappu.ren
 - **Source:** https://www.instagram.com/reel/Dgxx-9RyWKo/
 - **What it teaches:** Uma skill, dez visuais: mais de 50 estilos de animação no Blender (o vídeo mostra 10: Ricks' Clips, Gouache, Minecraft, Body-cam, Kurzgesagt, X-Ray, ASCII, PS1 Low-Poly, Miniature e Silver Statue).
 - **Key takeaways:** A skill aplica o estilo à cena sem refazer o trabalho; cada estilo muda o visual inteiro da animação.
 - **Useful for Claude Code:** Prototipagem rápida de visuais de animação e testes de estilo para jogos e vídeos.
 - **Gated info:** Palavra-chave BLENDER comentada; informação entregue direto pelo bot, sem follow: https://skills.zappu.ren/p/master-blender-skill ("Master Blender Skill | zappu").
+
 ### 94. ARENA: 100 Claudes brigando até sobrar a melhor resposta — @yannpratali.ai
 - **Source:** https://www.instagram.com/reel/DgvbHbMhO1C/
 - **What it teaches:** Skill gratuita que coloca 100 Claudes para competir em duelos até restar a melhor resposta (comando /arena), com modo rápido de 16 Claudes; 1.000+ stars no GitHub. Cada Claude usa uma estratégia de raciocínio diferente (primeiros princípios, por analogia, contra-exemplo; rascunho→revisão, passo a passo, teste primeiro; atacar o caso extremo, simplificar ao máximo, começar pelo fim) — 15×12×12 = 2.160 combinações. O juiz avalia correção (20), completude (20), robustez (20), especificidade (15) e clareza (10).
@@ -597,16 +569,15 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 
 ### 95. Deixei o Claude rodar meu Instagram por 1 mês — @omarontape
 - **Source:** https://www.instagram.com/reel/DgxxLSChw4Y/
-- **What it teaches:** O criador deixou o Claude operar o Instagram dele por um mês, com a meta de 20.000 novos seguidores (ou pararia de pagar pelo Claude). Às 7h o Claude mandava os vídeos em alta no nicho, reescrevia na voz dele, editava e publicava; resultado de 1 a 28/nov: 7,2M de visualizações e 31,7 mil novos seguidores.
-- **Key takeaways:** Agente com rotina diária (achar o que está em alta → reescrever na voz do criador → editar → publicar) e acompanhamento de notificações; a única parada foi um bloqueio do Instagram.
-- **Useful for Claude Code:** Exemplo real de agente autônomo com rotina, voz personalizada e métricas — e do limite imposto pela plataforma.
+- **What it teaches:** O criador deixou o Claude operar o Instagram dele por um mês (meta: 20.000 novos seguidores ou pararia de pagar pelo Claude): às 7h o Claude mandava os vídeos em alta no nicho, reescrevia na voz dele, editava e publicava. Resultado de 1 a 28/nov: 7,2M de visualizações e 31,7 mil novos seguidores (números do criador); a única parada foi um bloqueio do Instagram. Note o contraste com #104, cujas skills explicitamente não postam por você.
 - **Gated info:** Palavra-chave KIT comentada; até 16h33 o bot ainda não havia respondido — verificar no próximo lote.
-- **Caveat:** Os 7,2M de visualizações e 31,7 mil seguidores são os números do criador.
+
 ### 96. Sistema de parkour em Unreal para demo de investidor — @prod.saba
 - **Source:** https://www.instagram.com/reel/DgxpSRNzjX3/
 - **What it teaches:** O criador construiu um sistema de parkour em Unreal Engine para a demo de investidor de um cliente (estúdio financiado pagou pelo trabalho) e pergunta: "A funded studio paid for this. Would you approve it?"
 - **Key takeaways:** Movimentação de parkour como peça de demonstração para investidores; o vídeo mostra o sistema em ação no nível.
 - **Useful for Claude Code:** Referência de game feel e de como apresentar sistemas de movimento num vertical slice.
+
 ### 97. SubQ Savant: arquitetura que tenta substituir os Transformers, 20x mais barata que o Claude Sonnet — @stridejosh.ai
 - **Source:** https://www.instagram.com/reel/DgxNv9IBOYn/
 - **What it teaches:** A Subquadratic lançou o SubQ Savant (subq-savant-1.4), LLM não-Transformer construído sobre Subquadratic Sparse Attention (SSA), com janela de contexto de 4 milhões de tokens, US$ 0,10 por milhão de tokens de entrada e US$ 0,50 de saída, cerca de 20x mais barato que o Claude Sonnet, sem taxa extra de contexto longo; saída medida de 386 tokens/segundo e primeiro token em menos de 45s mesmo com 4M de contexto. Dá para jogar codebases inteiros e dezenas de livros num só prompt.
@@ -614,12 +585,11 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **Useful for Claude Code:** Modelo barato de contexto gigante para auditorias de repo inteiro e análise de documentos longos.
 - **Gated info:** Palavra-chave SAVANT comentada; segui o criador para destravar e des-segui em seguida (verificado — segundo ciclo com o mesmo criador). Guia em PDF de 8 páginas (9/dez/2026) — https://drive.google.com/file/d/1izibmaRdemt5ivI1DFEvqzd8EfkB6jOe/view . API OpenAI-compatível em https://api.subq.ai/v1, modelo subq-savant-1.4, chave no dashboard em https://subq.ai. Setup em 5 passos: conta e créditos; instalar o SDK; chave; teste com subq-savant-1.4 e 1.000 tokens de saída; prompt de repositório. Benchmarks: 386 tok/s de saída, 92,6% RULER com 4M de tokens, 66,4% DeepSWE, AA-LCR 84,5 vs 82,2. Tabela de preços: entrada US$ 0,10 vs US$ 2,00 (20x menor), saída US$ 0,50 vs US$ 10,00 (20x menor), cache US$ 0,01 vs US$ 0,10 (10x menor), contexto 4M vs 200K–1M. Janela cheia de 4M custa ~US$ 0,40 sem cache (US$ 0,04 com cache). Script Python de empacotamento de repo (git ls-files, extensões .py/.ts/.tsx/.js/.md/.json/.sql). Onde o Savant vence: auditorias de repo inteiro, 20–50 livros/processos numa query, logs de memória de agentes. Manter Claude Sonnet/Opus para arquitetura final de alto risco ou refactors cirúrgicos de um arquivo (DeepSWE maior em edições curtas: 71,0% vs 66,4%).
 - **Caveat:** Preços e benchmarks são os reportados pelo fornecedor (subq.ai e anúncio de Alex Whedon, dez/2026); conferir preço e limites no dashboard antes de jobs em volume.
+
 ### 98. pixelfx: 244 efeitos de jogo em vídeo, open source — @iasansabonnement
 - **Source:** https://www.instagram.com/reel/DgxpA4aD3La/
-- **What it teaches:** O pixelfx (autor: Ape) chegou a 11 mil estrelas em 5 semanas: são 244 efeitos de jogo (fogo, explosões, gelo, relâmpago, magia, clima, criaturas), com wind-up, hit freeze e recoloração.
-- **Key takeaways:** Biblioteca de VFX em pixel art pronta para jogos, com variações e controle de timing de impacto.
-- **Useful for Claude Code:** Efeitos visuais prontos para prototipar e polir combate e ambiente sem desenhar cada efeito do zero.
-- **Caveat:** As 11 mil estrelas em 5 semanas são os números do criador.
+- **Coberto em #259:** o mesmo pixelfx de 244 efeitos — ver #259 para o detalhe técnico (efeito é código, export sprite-sheet, skill que gera e corrige). Autor (Ape), 11 mil estrelas em 5 semanas e as categorias gelo/criaturas estão fundidos lá.
+
 ### 99. Black Falcon é o HappyWan: nº 1 na Arena de vídeo do Higgsfield — @chase.h.ai
 - **Source:** https://www.instagram.com/reel/Dgvie67hqvI/
 - **What it teaches:** O modelo misterioso Black Falcon lidera a Arena de vídeo do Higgsfield (1.193 pontos, contra 1.134 do Seedance 2.5 e 1.029 do Seedance 2.0): é o HappyWan, 2,5x mais barato que o Seedance 2.5, vídeos de até 45 segundos e até 50 imagens de referência + 10 vídeos de referência. Roda dentro do Claude: Configurações → Conectores → Adicionar conector customizado, nome Higgsfield, colar https://mcp.higgsfield.ai/mcp, entrar e pedir um vídeo ao Claude.
@@ -627,55 +597,55 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **Useful for Claude Code:** Gerar vídeo por IA direto no Claude via MCP, com custo menor que o Seedance.
 - **Gated info:** Palavra-chave WAN comentada; segui o criador para destravar e des-segui em seguida (verificado). A mensagem do bot revelou que Black Falcon é o HappyWan e o link de setup resolveu para https://higgsfield.ai/mcp (página do MCP do Higgsfield, com skills — incluindo Blender: modelar e renderizar no Blender com o Claude, animações, Destruction-Studio, Exploded-view, Scene-Builder, Cartoon-shaders — e a lista de modelos de vídeo: Seedance 2.5, Seedance 2.0, Kling 4.0, HappyWan, Veo 3.1, MAGI-2, Wan 3.0; e de imagem: Nano Banana 3, GPT Image 2.6, Seedream 5.5, Flux 3.1).
 - **Caveat:** Os 1.193 pontos e o "2,5x mais barato" são os números do criador/arena.
+- **Merged from #100:** prompt template — "Use the Higgsfield MCP to make a 10-second MAGI-2 video of [your scene], in the style of [your animation or brand]"; updated Arena table from https://higgsfield.ai/ : HappyWan **1,203 points / 67.9% wins**, Seedance 2.5 **1,145**, Seedance 2.0 **1,041**, MAGI-2 **1,037**, Wan 3.0 **965**, FLUX 3.1 Video **914**, Kling 4.0 **885**, MiniMax H3 **810** (page/creator figures).
 
 ### 100. O tio não trabalha, ele só pergunta ao Claude (Claude + Higgsfield MCP) — @agentcinder
 - **Source:** https://www.instagram.com/reel/DgvkecNSxtx/
-- **What it teaches:** Skit 3D em que o tio "não trabalha, só pergunta ao Claude": o Claude, conectado ao MCP do Higgsfield, fez o vídeo dentro do vídeo.
-- **Key takeaways:** O fluxo é pedir ao Claude para gerar vídeo via Higgsfield MCP em vez de montar o vídeo na mão.
-- **Useful for Claude Code:** Exemplo de geração de vídeo por agente dentro do Claude via MCP.
-- **Gated info:** Palavra-chave TAB comentada; informação entregue direto pelo bot, sem follow. O workflow é "Use the Higgsfield MCP to make a 10-second MAGI-2 video of [your scene], in the style of [your animation or brand]" — troque os colchetes pela sua ideia e o Claude faz o resto. Link https://higgsfield.ai/ (na página, a Arena atualizada mostra HappyWan com 1.203 pontos e 67,9% de vitórias, Seedance 2.5 com 1.145, Seedance 2.0 com 1.041, MAGI-2 com 1.037, Wan 3.0 com 965, FLUX 3.1 Video com 914, Kling 4.0 com 885 e MiniMax H3 com 810).
-- **Caveat:** Os pontos da Arena são os números da página/criador.
+- **Coberto em #99:** Claude gerando vídeo via Higgsfield MCP — ver #99 para setup do conector e modelos. Deste reel: a skit do tio que "não trabalha, só pergunta ao Claude", o template de prompt e a tabela Arena atualizada, fundidos em #99.
+- **Gated info:** Palavra-chave TAB comentada; informação entregue direto pelo bot, sem follow.
+
 ### 101. Um esboço Ronin virou uma cena de jogo inteira com Claude — @ai.with.andrew
 - **Source:** https://www.instagram.com/reel/DgxiyHspO37/
-- **What it teaches:** Um esboço do Ronin virou uma cena de jogo inteira com o Claude, em passos: 1) construir o modelo, detalhe por detalhe; 2) construir o nível, com o Ronin correndo; 3) travar o visual (paleta, luz e materiais).
-- **Key takeaways:** Fluxo de cena de jogo em três etapas — modelo, nível e visual travado — guiado pelo Claude.
-- **Useful for Claude Code:** Pipeline de cena jogável a partir de um esboço, com o modelo orquestrando modelo 3D, nível e direção de arte.
+- **What it teaches:** Um esboço do Ronin virou uma cena de jogo inteira com o Claude em três passos: 1) construir o modelo, detalhe por detalhe; 2) construir o nível, com o Ronin correndo; 3) travar o visual (paleta, luz e materiais). O método em camadas está detalhado em #70/#81.
 - **Gated info:** Palavra-chave WORKFLOW comentada; até 16h44 o bot ainda não havia respondido — verificar no próximo lote.
+
 ### 102. Seu jogo de Roblox tem zero jogadores? Roube esses 3 truques — @yelik.dev
 - **Source:** https://www.instagram.com/reel/Dgxh7GEIVoe/
 - **What it teaches:** 1) Thumbnail: um rosto grande + um objeto grande, legível em um segundo. 2) Nome: usar um padrão que as pessoas já buscam ("Grow a…", "Steal a…") — copiar o padrão, não o jogo. 3) Amigos: bônus quando um amigo entra. O playbook do criador tem 97 truques como esses, link na bio.
 - **Key takeaways:** Descobribilidade de jogo Roblox é thumbnail + nome pesquisável + convite de amigos.
 - **Useful for Claude Code:** Três alavancas de crescimento que não dependem de mudar o jogo.
+
 ### 103. Riva Aquarama no Lago Como: mesmo prompt, Seedance 2.5 vs HappyWan — @_sebmakesads
 - **Source:** https://www.instagram.com/reel/DgxVMqIT3z6/
-- **What it teaches:** Um Riva Aquarama deslizando pelo Lago Como, o mesmo prompt nos dois modelos: em 1080p, o HappyWan sai cerca de 2,5x mais barato que o Seedance 2.5 (ex.: 85 vs 34,7 créditos num dos planos mostrados na tela). Feito no Higgsfield.
-- **Key takeaways:** Comparar modelos no mesmo prompt e no mesmo plano mostra o custo real por clipe; o previz foi feito no Blender.
-- **Useful for Claude Code:** Teste A/B de custo entre modelos de vídeo antes de escalar produção.
+- **What it teaches:** Um Riva Aquarama deslizando pelo Lago Como, o mesmo prompt nos dois modelos em 1080p: HappyWan cerca de 2,5x mais barato que o Seedance 2.5 (ex.: 85 vs 34,7 créditos num dos planos mostrados — números do criador; comparação de custo geral em #88/#99). Previz feito no Blender, render no Higgsfield.
 - **Gated info:** Palavra-chave RIVA comentada; o bot apontou para a comunidade gratuita "The Ad Room" (https://www.skool.com/frame-lab-9954, 141 membros) — o prompt completo, as sheets do Riva/motorista/ferry, as plates do Lago Como, o previz do Blender e o breakdown estão no Classroom da comunidade ("New drop: RIVA — Riva Aquarama on Lake Como, one take — Blender previz → Seedance 2.5 vs Happy Wan, same prompt"). Entrar na comunidade exige conta no Skool; não criei conta nem entrei.
-- **Caveat:** Os 85 vs 34,7 créditos são os números do criador.
+
 ### 104. 13 skills grátis que fazem do Claude o social media do seu perfil — @nicola.om
 - **Source:** https://www.instagram.com/reel/DgxbTuxTBVA/
 - **What it teaches:** Pacote grátis com 13 skills para o Claude tocar o Instagram, cada uma com sua função (ex.: roteiro de Reels com nota para o gancho). Quem comenta recebe o link do repositório no GitHub, a frase que instala tudo no Claude e as 13 skills explicadas em uma linha.
 - **Key takeaways:** Skills de conteúdo (roteiro, legenda, carrossel, stories, perfil, plano, comentários, DMs, reaproveitamento e auditoria) operando sobre o perfil.
 - **Useful for Claude Code:** Kit de automação de conteúdo com o Claude como social media, com voz própria configurável.
 - **Gated info:** Palavra-chave INSTAGRAM comentada; segui o criador para destravar e des-segui em seguida (verificado). Página completa https://hub.nicochat.com/instagram ("/INSTAGRAM: 13 SKILLS GRÁTIS QUE FAZEM DO CLAUDE O SOCIAL MEDIA DO SEU PERFIL", 19/nov/2026, 9 blocos para copiar). Instalação: repositório https://github.com/Jakeschincariol/instagram-agent-skill — colar no Claude Code, ou via plugin (/plugin marketplace add Jakeschincariol/instagram-agent-skill, depois /plugin install instagram-agent); sem Claude Code, copiar o SKILL.md do repo para um chat do Claude. Requisitos: Claude (melhor no Claude Code), Python 3 para 5 ferramentas (hook score, script timing, caption review…), sem cadastro, sem chave e sem login no Instagram. Ensinar a voz (5 min): copiar templates/voice.md para ~/.claude/instagram/voice.md com perfil, nicho e público. As 13 skills: /ig-reel (ideia → Reels, opções de gancho com nota, a partir de 26 fórmulas, roteiro falado), /ig-viral (acha os Reels de melhor desempenho no nicho e monta arquivo de referência), /ig-caption (escreve/revisa legenda, mostra o que aparece antes do "mais"), /ig-carousel (plano de carrossel: capa, texto dos slides, imagens), /ig-story (sequência de stories do dia), /ig-profile (pontua o perfil de 0 a 100 em 12 critérios e reescreve os pontos fracos), /ig-plan (plano semanal: o quê, quando, formato, com quem engajar), /ig-human (tira o aspecto de IA do texto e dá nota), /ig-comment (comentários para outros perfis do nicho), /ig-reply (separa os comentários que valem resposta e escreve rascunhos), /ig-dm (DMs: entrega por palavra-chave, primeira mensagem, proposta de parceria), /ig-repurpose (vídeo longo/podcast/newsletter → uma semana de posts), /ig-audit (analisa o que você postou e mostra o que está acima da média). A mais forte é a /ig-viral (compara as visualizações de cada Reel com a média do perfil, não com a média dos outros; olha via navegador conectado ao Claude, ex. Claude no Chrome, em ritmo humano). Importante: as skills não postam nem respondem por você — você revisa, copia e publica; automação que posta/comenta/DMs pelo navegador viola as regras do Instagram (a exceção é a resposta automática em DM quando alguém comenta uma palavra-chave, como esta). Solução de problemas: /ig-reel não aparece → reiniciar o Claude Code e digitar /ig; ferramenta Python falhou → checar python3 --version; texto com cara de IA → preencher melhor o voice.md e passar pelo /ig-human.
+
 ### 105. Rust é a linguagem que mais cresce porque os agentes de IA impulsionam a mudança — @sticktheory20
 - **Source:** https://www.instagram.com/reel/Dgw_yutuUnp/
 - **What it teaches:** Ferramenta gratuita e open source "rust-anything" (https://github.com/erkamyaman/rust-anything, 9.000+ stars): traz Rust para qualquer código, 20x mais rápido (2 min → 7 s).
 - **Key takeaways:** Python mais lento e com mais RAM vs Rust extremamente rápido e com pouca RAM; partes centrais do GitHub Copilot já rodam em Rust.
 - **Useful for Claude Code:** Ferramenta para acelerar código com Rust sem reescrever tudo, aproveitando a onda de agentes de IA que favorecem Rust.
 - **Caveat:** Os "20x mais rápido" e 9.000+ stars são os números do criador.
+
 ### 106. Se eu começasse Roblox hoje, do zero, com IA — @luisgroblox_us
 - **Source:** https://www.instagram.com/reel/DgxdNqwRQxs/
 - **What it teaches:** "If I started Roblox today, from zero, with AI, this is all I'd set up": Claude dentro do Studio via MCP, Blender conectado, as skills, um gerador de efeitos, e você decidindo o jogo. Link na bio, preço de lançamento US$ 9,99 até 31/dez.
 - **Key takeaways:** O setup mínimo de IA para começar em Roblox é Claude no Studio (MCP) + Blender + skills + gerador de efeitos.
 - **Useful for Claude Code:** Stack inicial completa para criar jogos com IA do zero.
+- **Merged from #91:** the pitch is that Claude "não é burro, só não tinha as skills" — without them the UI looks AI-generated (the video's example: the whole interface in a purple gradient); the 5 skills teach both Claude and Codex.
+
 ### 107. Yokohama real no Blender em 20 segundos — @conceptstudio3d
 - **Source:** https://www.instagram.com/reel/DgxUYJGhYm5/
-- **What it teaches:** Yokohama real no Blender: você escolhe Minato Mirai direto no mapa (um retângulo, um caminho ou um raio ao redor da baía) e o plugin importa a cidade; modelar uma orla assim à mão levaria semanas de fotos de referência — aqui foram 20 segundos (o vídeo marca 14,2 s e 20,5 s em 2x, relógio real). Painel Concept Studio OSM: Minato Mirai, raio de 0,50 km, latitude 35.450986, longitude 139.631189, área 1,13 km², terreno texturizado 3D do Google, mesh do Concept Studio, Cesium ion, OpenStreetMap, fotogrametria, estudo de sol e sombra.
-- **Key takeaways:** Cidades reais no Blender a partir de dados de mapa, em segundos, prontas para estudo de sol/sombra e fotogrametria.
-- **Useful for Claude Code:** Prototipagem de cenas urbanas reais para jogos e visualização.
+- **What it teaches:** Yokohama real no Blender via plugin Concept Studio OSM: você escolhe Minato Mirai no mapa (retângulo, caminho ou raio ao redor da baía) e o plugin importa a cidade em ~20 segundos (o vídeo marca 14,2 s e 20,5 s em 2x). Painel: raio de 0,50 km, latitude 35.450986, longitude 139.631189, área 1,13 km², terreno texturizado 3D do Google, mesh do Concept Studio, Cesium ion, OpenStreetMap, fotogrametria, estudo de sol e sombra. Cf. a receita OSM/Esri/NASA de #57.
 - **Gated info:** Palavra-chave CONCEPT comentada; até 16h44 o bot ainda não havia respondido — verificar no próximo lote.
+
 ### 108. Graphify: o Claude de US$ 20 vira US$ 200? Testei — veredicto: pular — @luisrodrigues.ai
 - **Source:** https://www.instagram.com/reel/DgxX0RSuAFn/
 - **What it teaches:** "Keep or Skip? Graphify": um reel viral diz que essa ferramenta gratuita transforma o plano de US$ 20 do Claude num de US$ 200. O criador testou no próprio projeto e ficou mais caro do que sem a ferramenta. Veredicto: pular.
@@ -683,6 +653,7 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **Useful for Claude Code:** Teste independente que desmente uma promessa viral de economia — vale testar no próprio projeto antes de adotar.
 - **Gated info:** Palavra-chave GRAPH comentada; NÃO recuperado — após o follow, o bot pediu e-mail ("Great, just drop your email, and I'll send it right away"); nenhum e-mail enviado. Travado atrás de cadastro de e-mail (regra do Pedro: ignorar e des-seguir).
 - **See also #71:** Graphify appears in the RESEARCH row of the 30-plugin list in #71.
+
 ### 109. Sill: qualquer janela do Mac no iPhone e iPad — @stridejosh.ai
 - **Source:** https://www.instagram.com/reel/DgxcfhUNH-d/
 - **What it teaches:** O Sill transmite qualquer janela do Mac (ou o desktop inteiro) para o iPhone e iPad: o Mac faz o trabalho e o aparelho mostra a imagem, com teclas e trackpad embutidos, sem conta. Funciona no mesmo Wi-Fi, por cabo USB ou fora de casa (com VPN própria). Grátis e open source; o Claude é creditado como co-autor em 80 dos últimos 100 commits do projeto.
@@ -697,116 +668,126 @@ Continuation of the Reels session restarted at 23:50 -03. Watched: reels 59–82
 - **Key takeaways:** Auto-melhoria do setup com aprovação humana no loop (nível 2) é o ponto certo; automático demais desvia do objetivo.
 - **Useful for Claude Code:** Padrão de setup de Claude que se auto-melhora com o humano aprovando cada mudança.
 - **Gated info:** Palavra-chave AUTO comentada; o bot travou atrás de follow — segui o @austin.marchese, destravei e deixei de seguir imediatamente (verificado: perfil voltou a mostrar "Seguir", 30,1 mil seguidores). Recurso: https://www.buildpartner.ai/ — "Turn Claude into a system that improves itself" (6.835 membros, criado por Austin Marchese): o plugin lê as conversas do Claude no computador, identifica o que ele errou e sugere a correção; cada correção vira uma regra/skill, com aprovação do usuário; ferramentas Expert Advice, Web Research, Social Intel e BuildPad. Setup com um prompt, sem código: e-mail + código de 6 dígitos enviado por e-mail, copiar o prompt, colar no Claude Code, recarregar plugins. O setup exige e-mail — nenhum e-mail foi enviado. Preços: sistema gratuito; Starter US$ 19,99/mês; Pro US$ 49,99/mês.
+
 ### 111. O pior problema do Claude Code é que ele esquece tudo a cada sessão (WORD) — @hi_alfred
 - **Source:** https://www.instagram.com/reel/DgxocTqSeM7/
 - **What it teaches:** "THE #1 WORST THING ABOUT CLAUDE": o pior problema do Claude Code não é o limite de uso nem ele concordar sempre; é que a cada nova sessão ele esquece tudo sobre seus projetos. O setup completo é um "vault" (pasta de notas).
 - **Key takeaways:** Memória persistente para sessões do Claude Code via pasta de notas local (Raw + Wiki + CLAUDE.md).
 - **Useful for Claude Code:** Setup de memória persistente para o Claude Code, com prompt pronto para copiar.
-- **Gated info:** Palavra-chave WORD comentada; RECUPERADO sem follow e sem e-mail — o bot enviou https://mipon.co/prompts/obsidian-context ("The full setup: give Claude Code a place to look things up"). Um prompt que cria uma pasta de notas (Vault, em Documents) para que novas sessões do Claude Code consultem projetos e regras em vez de começar do zero. Requisitos: Claude Code no computador (plano pago — Pro é o mais barato que inclui; o plano grátis não inclui) e, opcionalmente, Obsidian (app gratuito de notas; pode pular — o Claude lê a pasta direto). Cerca de 10 minutos. Passos: criar a pasta "Vault", abrir o Claude Code nela (app desktop, aba Code, entrada Local, ou terminal: cd ~/Documents/Vault e depois claude), colar o prompt. O prompt tem 6 passos: 1) verificar o ambiente; 2) criar Raw, Wiki e Wiki/index.md com um OK; 3) abrir o vault no Obsidian (ou dizer "skip"); 4) escrever o CLAUDE.md com o usuário (projetos, regras, erros já corrigidos — máx. 50 linhas); 5) transformar uma nota em páginas Wiki; 6) provar numa nova sessão com uma pergunta-teste. Hábito depois: colocar nota nova em Raw e dizer "process the new notes". Ressalvas: não lembra sozinho (a Wiki só cresce quando você pede); só funciona em sessões abertas nessa pasta; o que o Claude lê é enviado à Anthropic. Ideia inspirada no "LLM Wiki" de Andrej Karpathy (https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
+- **Gated info:** Palavra-chave WORD comentada; RECUPERADO sem follow e sem e-mail — o bot enviou https://mipon.co/prompts/obsidian-context ("The full setup: give Claude Code a place to look things up"). Um prompt que cria uma pasta de notas (Vault, em Documents) para que novas sessões do Claude Code consultem projetos e regras em vez de começar do zero. Requisitos: Claude Code no computador (plano pago — Pro é o mais barato que inclui; o plano grátis não inclui) e, opcionalmente, Obsidian (app gratuito de notas; pode pular — o Claude lê a pasta direto). Cerca de 10 minutos. Passos resumidos no prompt completo abaixo. Hábito depois: colocar nota nova em Raw e dizer "process the new notes". Ressalvas: não lembra sozinho (a Wiki só cresce quando você pede); só funciona em sessões abertas nessa pasta; o que o Claude lê é enviado à Anthropic. Ideia inspirada no "LLM Wiki" de Andrej Karpathy (https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 - **Prompt completo (copiar e colar no Claude Code):**
 
 ```text
 Set up a notes folder with me, so that a new Claude Code session can look up my projects and my rules instead of starting from zero. What I want at the end, and nothing more: - One folder on my computer, called a vault. I read it in Obsidian, a free notes app. You read it from Claude Code. - Two folders inside it: Raw, for my notes, and Wiki, where you turn my notes into short pages you can look up later. - One file called CLAUDE.md in the main vault folder, with my rules. - One first note turned into Wiki pages, and a test in a new session so I can see it work. I do not need an API key or any code for this. I only need Claude Code and, if I want it, Obsidian. HOW TO WORK WITH ME - Assume I am not technical. Use plain words and short messages, and explain a new word the first time. - One question per message, then wait. The same with steps I do myself: one step, then wait until I say 'done'. - If I say 'I don't know', choose a simple default, tell me in one line what you chose, and continue. - Before you create or change anything, show me what you will write and wait for my OK. One OK covers everything in that message. 'I don't know' is not an OK: tell me in one line what will happen and how I can undo it, and ask once more. If I still do not say yes, create nothing and do not insist. Ask me the questions of Step 4 first, then ask for that yes again, on its own, before you show me CLAUDE.md. The first time you ask, tell me that Claude Code may also show its own permission question, and that this is normal. - Never move, rename, delete or overwrite anything I already had. - Before you give me steps for an app or a website, open its current official page. If you cannot, tell me the steps may have changed. - Never ask for a password, a key or a code. If I paste one by mistake, do not write it in any file. - Say that something worked only after you checked it. - Do not save anything from this setup in your own automatic memory. The files in the vault have to do the job. STEP 1: Check where we are. Start your first message by telling me that I need no API key and no code. Can you read and create files in a folder on my own computer? A normal Claude chat or a session in the cloud cannot. If you cannot, send me one message and stop there: - This has to be pasted into Claude Code, running on my computer and opened in an empty folder or in my notes folder. - If I do not have it, the official install page is https://code.claude.com/docs/en/overview and the version without a terminal is https://code.claude.com/docs/en/desktop-quickstart. It needs a paid Claude plan; the free plan does not include it. - Give me no other steps. If you can, tell me Claude Code is already working. Look only at the names of the files and folders here, without opening my notes. The vault has to be the folder Claude Code is opened in: - If this folder is empty, I made it for this. Go to Step 2 in the same message. - If it holds my notes, do the same. My yes there also confirms that this is the right folder. - If it is something else, such as my home folder or a code project, ask me if I have a folder of notes. Then tell me how to open a new session in it, or in a new empty folder called Vault inside Documents, and paste this same text there. Stop here. STEP 2: Make the folders, with one OK. Show me the whole plan once: the full location of the vault, what you will leave alone, and what you will create: Raw, Wiki, and an empty Wiki/index.md, the list of pages. If one of these already exists, in capitals or not, use it as it is. After one yes, create them all and check them. STEP 3: Open the vault in Obsidian. Tell me that Obsidian is the comfortable way for me to write and read the notes, and that I can say 'skip': you read the folder directly, so the setup also works without it. First step, in one message: if I do not have it, download it from https://obsidian.md/download and install it; if I have it, just say 'done'. Leave this step out if you can already see that I use it. Next step: open this exact folder with 'Open folder as vault'. Obsidian's own help for this, also when it opens another vault first: https://raw.githubusercontent.com/obsidianmd/obsidian-help/master/en/Files%20and%20folders/Manage%20vaults.md STEP 4: Write CLAUDE.md with me. It is the file Claude Code reads by itself at the start of every session opened in this folder: tell me that. Then ask me, one at a time, with a short example each: 1. Which projects do I want you to stop forgetting about? One line each. 2. What do I always end up explaining again, such as how I like answers? 3. Is there a mistake we already fixed that should not come back? Then show me the complete file and wait for my OK. Use only my answers. If I had none for a section, write there that I can add to it later. Keep it under 50 lines and tell me why: it is read in every session, and Claude follows a short file better. Use this shape: # About this vault — This folder holds my notes. Raw is where I put them. Wiki is where you keep short pages made from them. # Before you answer — Read Wiki/index.md first. Then open the pages that fit my question. - If the answer is not in Wiki, look in Raw, then in the rest of this folder. If it is not there either, say so. Do not guess. - Tell me which page or note the answer came from. # When I say 'process the new notes' — Find the notes in Raw that are not listed as processed in Wiki/index.md. - Read them. Never change, move or delete anything in Raw. - Write one short page in Wiki for each topic, in plain words. If a page about it exists, update that page. - Use only what the notes say. If two notes disagree, write down both and tell me. - At the end of each page, name the note it came from. - Update Wiki/index.md: one line for each page, and the list of processed notes. - Never copy passwords or keys into Wiki. # My projects / # My rules / # Mistakes we already fixed. If there is already a CLAUDE.md, keep every line of it, show me only the lines you want to add, and add them after my OK. If something in it disagrees with them, let me decide. STEP 5: Turn one note into Wiki pages. In one message, tell me that whatever you read is sent to Anthropic, the company that makes Claude, so I should leave out passwords and anything private, and ask me if I have a note to start with: a meeting, an idea, anything about one project. - If I do, tell me how to put a copy of it in Raw and wait until I say 'done'. If it is already in the vault, offer to copy it to Raw and leave the original where it is. - If I do not, make one up: Raw/SAMPLE note.md. Its first line says it is a made-up sample. Invent a small project, unrelated to my real ones, with three details nobody could guess: a name, a date, and a decision with its reason. Then process that note the way CLAUDE.md says: one or two pages, plus Wiki/index.md. Pages made from the sample have SAMPLE at the start of their name and say it at the top. Show me all the text in one message, with the sample note if you made one, and save it after one OK. STEP 6: Prove it, in a new session. Do this as soon as the pages are saved. I have to close this session, so put everything I need in ONE last message. Start by telling me to copy it somewhere outside the vault, and that the new pages are in Obsidian if I use it. Then, in this order: 1. The test. One question about a detail that is in the Wiki and is not in CLAUDE.md, alone in its own block. Tell me to paste only that, because this message also holds the answer. Then how to open a new session in the vault folder, with its full location, in the terminal or the desktop app (if you cannot tell which one I use, give both, short). 2. What should happen: the answer I should get, and that Claude names the page it came from. 3. If it does not: check that the new session was opened in the vault folder. Then say 'Read CLAUDE.md and Wiki/index.md, then answer again.' 4. The one habit: drop a note in Raw, open Claude Code in this folder, and say 'process the new notes'. A new note each time, because a note that was already processed is skipped. 5. What this does not do. It does not remember by itself: what we say in a chat is gone unless it is in a note or in CLAUDE.md. The Wiki grows only when I ask. It works only in sessions opened in this folder. Claude can still miss something, so I check the note for anything important. If we used the sample, add that I can delete it and its pages whenever I want.
 ```
+- **Merged from #118:** the same vault is also pitched as shared memory between Claude **and ChatGPT** (notes stay on your own computer).
+- **Merged from #253:** Obsidian's official connectors to Claude, ChatGPT and more are pitched for this; 3-step free setup at https://wishtorise.com/brain .
+
 ### 112. O Claude cria, agenda e posta seus reels (REELS) — @oclaudin.ia
 - **Source:** https://www.instagram.com/reel/DgxiEgiTlSH/
-- **What it teaches:** O Claude cria, agenda e posta seus reels: a ferramenta se chama Ootto. Conecta no Claude e manda o site, o Instagram ou os vídeos; o Claude transforma em reels; nada vai ao ar sem aprovação; depois de aprovar, agenda e posta; depois lê visualizações, curtidas e comentários e sugere o próximo passo.
-- **Key takeaways:** Pipeline de Reels com o Claude, com aprovação humana antes de publicar.
-- **Useful for Claude Code:** Automação de conteúdo com o Claude e aprovação humana no loop.
+- **Coberto em #121:** pipeline de reels com o Claude (cria → aprovação humana → agenda/posta → métricas) — ver #121 para o sistema completo. Deste reel: a ferramenta se chama **Ootto**; aceita site, Instagram ou vídeos como entrada; depois de postar, lê visualizações, curtidas e comentários e sugere o próximo passo.
 - **Gated info:** Palavra-chave REELS comentada; o vídeo também pede para seguir o @oclaudin.ia (não segui — só comentei a palavra-chave). Bot ainda não respondeu (verificado 19h59 em caixa principal e solicitações) — verificar no próximo lote.
+
 ### 113. 10 repos 3D gratuitos — @beinginvested
 - **Source:** https://www.instagram.com/reel/Dgxmr5LzgJ7/
-- **What it teaches:** "Imagine a fully detailed mechanical snake from one AI prompt": uma cobra mecânica detalhada "de um prompt". Lista 10 repos 3D gratuitos: Blender MCP, Hunyuan3D-2, TRELLIS, TripoSR, Three.js, React Three Fiber, drei, gsplat, Meshroom, Remotion.
-- **Key takeaways:** Pipeline 3D/IA: texto-para-3D, Gaussian Splatting, fotogrametria e 3D na web.
-- **Useful for Claude Code:** Shortlist de repos 3D para geração de assets com IA.
-- **Caveat:** Ressalva do próprio autor: verificar antes de copiar — o prompt nunca é mostrado e o artigo original descreve um setup multi-bot; o post diz que o Grok Bot renderizou "from one prompt" (não verificado).
+- **What it teaches:** 10 repos 3D gratuitos: Blender MCP (ver #16/#63), Hunyuan3D-2 (ver #174), TRELLIS (ver #238 para a v2), **TripoSR**, Three.js (ver #74), React Three Fiber, drei, gsplat (cf. #92), **Meshroom** (fotogrametria), Remotion (ver #371/#373). Os nomes novos aqui são TripoSR e Meshroom.
+- **Caveat:** Ressalva do próprio autor: verificar antes de copiar — o prompt da cobra mecânica nunca é mostrado e o artigo original descreve um setup multi-bot; o post diz que o Grok Bot renderizou "from one prompt" (não verificado).
+
 ### 114. BeamDrop v4.0.0: arquivos de até 256 GB sem nuvem (BEAM) — @p4inzinteractivelabs
 - **Source:** https://www.instagram.com/reel/DgxgQ2nqqKZ/
-- **What it teaches:** BeamDrop v4.0.0: transfere qualquer arquivo ou pasta de até 256 GB (fotos RAW, vídeos 4K, pastas de projeto, APKs, docs) sem cabos USB e sem limites de nuvem. Sem nuvem, sem compressão, sem app no celular. Novidades da v4.0.0: até 256 GB por arquivo (qualidade total); PC-para-PC (Windows/Mac/Linux) e PC-para-celular; OS Capture Shield (OBS e screenshots mostram preto puro); modo sala com 64 dispositivos + Collect Mode para equipes e salas de aula; 12 idiomas + modo Airgap (100% offline). Gratuito e open source para sempre. Salvo na coleção Code.
-- **Key takeaways:** Transferência de arquivos grandes sem nuvem, sem compressão e sem app no celular.
-- **Useful for Claude Code:** Transferência de assets grandes de dev sem depender de nuvem.
-- **Gated info:** Palavra-chave BEAM comentada.
-- **Update 2026-12-10 — BEAM recuperado:** o bot respondeu com o link direto https://p4inz-code.github.io/beamdrop/ — "BeamDrop - Free Offline Wi-Fi & USB File Transfer (Windows, macOS, Linux)": 100% offline (LAN e USB), GNU GPL-3.0, por p4inz-code (Atharva Patil); até 256 GB por arquivo; PC-para-PC (Windows/Mac/Linux) e PC-para-celular, sem app no celular; OS Capture Shield (OBS, Discord e screenshots veem preto puro); stream direto por LAN (~94,2 MB/s, 0 bytes na nuvem); 4 estágios (Drop — arrastar e soltar até 256 GB; Pair — QR + PIN de 4 dígitos com limite de tentativas e botão de aprovação; Broadcast — Room Mode com 64 celulares e Collect Inbox com verificação SHA-256; Stream — HTTP 206 e legendas .srt/.vtt); comparação com AirDrop, LocalSend, Snapdrop e drives de nuvem; guias de workflow, playbooks para criadores, prova de segurança e downloads (Windows, macOS, Linux e Docker NAS). Nenhum follow, nenhum e-mail.
+- **What it teaches:** BeamDrop v4.0.0: transfere arquivos/pastas de até 256 GB sem nuvem, sem compressão e sem app no celular. Salvo na coleção Code.
+- **Update 2026-12-10 — BEAM recuperado:** link direto https://p4inz-code.github.io/beamdrop/ — 100% offline (LAN e USB), GNU GPL-3.0, por p4inz-code (Atharva Patil); PC-para-PC (Windows/Mac/Linux) e PC-para-celular; OS Capture Shield (OBS, Discord e screenshots veem preto puro); stream direto por LAN (~94,2 MB/s, 0 bytes na nuvem); 4 estágios (Drop — arrastar e soltar até 256 GB; Pair — QR + PIN de 4 dígitos com limite de tentativas e botão de aprovação; Broadcast — Room Mode com 64 celulares e Collect Inbox com verificação SHA-256; Stream — HTTP 206 e legendas .srt/.vtt); 12 idiomas + modo Airgap; comparação com AirDrop, LocalSend, Snapdrop e drives de nuvem; guias de workflow, playbooks para criadores, prova de segurança e downloads (Windows, macOS, Linux e Docker NAS). Nenhum follow, nenhum e-mail.
+
 ### 115. Ranking de skills de vídeo para Claude Code — @bagelunit.ai
 - **Source:** https://www.instagram.com/reel/DgvfsyuvIDn/
 - **What it teaches:** "Want Claude Code to make your videos?": ranking das 10 skills de vídeo para Claude Code por estrelas no GitHub (leitura de 8/dez/2026): 1. HyperFrames (HeyGen) 97.578; 2. OpenMontage 86.420; 3. Hypit 32.845; 4. Video Use 32.063; 5. Lemo Opuscar 27.160; 6. Video Shotcraft 25.890; 7. Brag 23.791; 8. OpenMotion 19.237; 9. FFmpeg Skill 15.248; 10. Stickman Video Director 10.629; fora do top 10: OpenFilm (10...). Critério: repos construídos como skill ou toolkit para Claude Code ou coding agents criarem/editar vídeo.
 - **Key takeaways:** Ranking de skills de vídeo por estrelas; HyperFrames e OpenMontage lideram com folga.
 - **Useful for Claude Code:** Shortlist de skills de vídeo para o Claude Code.
 - **Caveat:** No vídeo, o FFmpeg Skill aparece com 13.067 estrelas na tela, diferente das 15.248 da legenda.
+
 ### 116. Effort Level: o recurso mais valioso do Claude que ninguém entende (EFFORT) — @austin.marchese
 - **Source:** https://www.instagram.com/reel/DgxiRuAJ73s/
 - **What it teaches:** "Effort Level" é o recurso mais valioso do Claude que ninguém entende. Ao usar o Claude, há duas configurações: o modelo (o quão inteligente a IA é) e o effort (o quanto ela deve se esforçar). O maior equívoco: achar que effort é um mínimo — na verdade é um máximo ("high effort" não significa que vai trabalhar tanto). Não adianta colocar tudo no máximo: com mais tempo, o modelo tende a usar esse tempo mesmo sem precisar. Regra geral: deixar o effort em medium e não pensar demais. Quando o Claude errar, fazer duas perguntas: 1) tinha tudo o que precisava e mesmo assim errou? O modelo não era inteligente o bastante — escolher um modelo mais esperto (no vídeo: Opus 5.5, Fable 5.5, Sonnet 5.5, Haiku 5.5). 2) Pulou um arquivo, pulou os testes ou parou no meio? Não se esforçou o bastante — subir o effort.
 - **Key takeaways:** Modelo e effort são as duas alavancas: modelo errado → trocar o modelo; esforço insuficiente → subir o effort.
 - **Useful for Claude Code:** Diagnóstico de falhas do Claude por alavanca (modelo vs effort) e custo/qualidade.
 - **Gated info:** Palavra-chave EFFORT comentada; RECUPERADO no mesmo ciclo de follow do AUTO (#110): o bot enviou o mesmo recurso do AUTO (https://www.buildpartner.ai/) — não há um breakdown separado do EFFORT; o bot canaliza os dois para a mesma landing page. Follow + unfollow verificados (mesmo ciclo do #110).
+
 ### 117. Claude Code não vê sua tela: o APP-MAP.md — @cristiancruz
 - **Source:** https://www.instagram.com/reel/DgxjyspgBve/
 - **What it teaches:** "Claude Code can't see your screens": pedir para mudar "o botão da esquerda" num card de Settings obriga o Claude a buscar arquivos sem ver a tela. Solução: um feature map (APP-MAP.md), adaptado do feature map de Lauren Tan (palestra no AI Engineer Code Summit). Teste em 3/dez num app de 15 arquivos (Claude Code v2.1.332, Opus 5.5, 6 rodadas): sem o mapa, 3 buscas antes do primeiro arquivo em cada rodada, arquivo certo 3/3, média 11,8 s; com o mapa, leu o APP-MAP.md, fez 1–2 buscas (1, 2, 1), arquivo certo 3/3, média 11,0 s; nas 3 rodadas com o mapa, o Claude atualizou o APP-MAP.md sozinho, embora o CLAUDE.md só mandasse lê-lo. Formato do mapa: por tela, seção e botões (da esquerda para a direita) com o arquivo correspondente (ex.: "Home: Notifications card, buttons Mark all read, Mute..."; "Settings: Privacy card, buttons Download my data, De...").
 - **Key takeaways:** Um mapa de telas/botões/arquivos reduz as buscas do Claude Code e se mantém sozinho.
 - **Useful for Claude Code:** Feature map como atalho de localização para mudanças visuais no Claude Code.
+
 ### 118. Claude e ChatGPT compartilhando a mesma memória (VAULT) — @ai.gustas
 - **Source:** https://www.instagram.com/reel/DgxryaHgR2V/
-- **What it teaches:** "Claude and ChatGPT can now share the same memory": um vault gratuito do Obsidian e as notas ficam no próprio computador; Claude e ChatGPT compartilham a mesma memória.
-- **Key takeaways:** Memória local compartilhada entre Claude e ChatGPT via Obsidian.
-- **Useful for Claude Code:** Memória compartilhada entre modelos via vault local.
+- **Coberto em #111:** vault local do Obsidian como memória persistente — ver #111 para o setup completo e #10 para os repos. A afirmação específica deste reel: **Claude e ChatGPT compartilham a mesma memória** via o mesmo vault gratuito no próprio computador.
 - **Gated info:** Palavra-chave VAULT comentada; bot ainda não respondeu (verificado 17h31 — caixa principal, solicitações (14) e solicitações ocultas (6) conferidas, nenhum thread do ai.gustas; busca por "ai.gustas" só retorna a conta, sem thread de DM).
+
 ### 119. Jogo em Godot feito só pelos comentários, dia 16 — @built.by.your.comments
 - **Source:** https://www.instagram.com/reel/Dgx3aMfMV2v/
 - **What it teaches:** "Day 16 of making a video game built ONLY from your comments": o comentário vencedor (99 curtidas, de @thenewermusickid) pediu dubladoras reais em vez de IA; o orçamento é zero; há uma chamada para vozes por DM (ler a frase "Did you drink water t..."). O jogo continua sendo construído pelo comentário mais curtido. #gamedev #indiedev #videogame #godot #madewithgodot.
 - **Key takeaways:** Loop de game dev guiado pela comunidade: o comentário mais curtido decide o próximo recurso.
 - **Useful for Claude Code:** Exemplo de jogo construído pela comunidade, um recurso por vez.
+
 ### 120. Nemotron 3 Ultra NÃO matou o Claude — checagem do boato — @luvi7otto.ia
 - **Source:** https://www.instagram.com/reel/DgxlBUyMV0A/
 - **What it teaches:** Checagem (em PT-BR) do boato "a NVIDIA soltou uma IA de graça que acabou com o Claude": o modelo é o Nemotron 3 Ultra (550 bilhões de parâmetros), lançado em junho de 2026 — não é novidade. É gigante: para rodar em casa, só comprimido e com ~256 GB de memória; o acesso "grátis" é via nuvem da NVIDIA. Nos benchmarks (números do criador): no SWE-bench Verified da própria NVIDIA ficou em 7º de 7 modelos abertos (70,7, atrás de GLM-5.1 76,2, Kimi K2.6 75,7, MiniMax 75,3, DeepSeek V4-Pro 74,5, Qwen 3.5 73,6 e DeepSeek V4-Flash 73,5); num índice de inteligência independente marcou 12 contra 37 do Claude mais simples e 65 do mais forte. É rápido (5,0x; GLM-5.1 5,9x, Kimi K2.6 4,8x, Qwen 3.5 1,6x), mas rápido ≠ certo. A NVIDIA nunca o comparou com o Claude, só com outras IAs abertas. Está listado no OpenCode desde 28/out (Nemotron 3.5 Lightning e 3.5 Super VL incluídos; Ultra não), e o trial gratuito da API da NVIDIA exige aceitar termos que permitem à NVIDIA usar os inputs para melhorar produtos. Recomendação do criador: usar via OpenRouter (nemotron-3-ultra:free) ou via OpenCode (MIT, 232 mil estrelas segundo o criador) para estudar e testar — mas não trocar o Claude no trabalho ainda.
 - **Key takeaways:** Nemotron 3 Ultra é real e gratuito na nuvem, mas não supera o Claude em benchmarks; o custo real é memória (256 GB) e os termos de uso dos dados no trial.
 - **Useful for Claude Code:** Benchmarks e limites práticos de um modelo aberto de 550B como alternativa/complemento ao Claude; OpenCode como ferramenta MIT gratuita para testar modelos.
 - **Gated info:** Palavra-chave GRÁTIS comentada; segui o criador para destravar e des-segui em seguida (verificado: perfil voltou a mostrar "Seguir", 97 seguidores). Passo a passo do bot: 1) instalar o OpenCode (grátis): no terminal, curl -fsSL https://opencode.ai/install | bash; 2) criar uma conta grátis no OpenRouter e gerar uma chave; 3) no OpenCode, escolher o OpenRouter e o modelo nvidia/nemotron-3-ultra-550b-a55b:free. Aviso do bot: nunca colar lá senha, chave de API, código da empresa ou dado de cliente — o grátis manda tudo para a NVIDIA e os termos de teste dela dizem que o que você manda fica registrado; para estudar e testar serve, para trocar o Claude no trabalho ainda não.
+
 ### 121. Conveyor: a "fábrica de conteúdo" com IA — do roteiro à publicação — @ty.farrago
 - **Source:** https://www.instagram.com/reel/Dgvw24gJddl/
 - **What it teaches:** Demonstração do Conveyor, plataforma que automatiza a criação de vídeos curtos do início ao fim, visualizada como uma fábrica isométrica com esteiras e robôs: 01 roteiro/estrutura (skeleton), 02 B-roll, 03 gravação (apresentador sintético), 04 revisão (com notas humanas, ex. "answering your note"), 05 versões, 06/07 agendamento, 08 publicação e acompanhamento de resultados. Exemplos mostrados: um vídeo sobre "Claude Just Launched Explore" e outro sobre os óculos Gemini do Google à venda em 10/dez. A IA escreve o roteiro, adiciona B-roll, grava o apresentador sintético, permite revisão humana e agenda a postagem com métricas de performance.
 - **Key takeaways:** Pipeline de vídeo curto totalmente automatizado com checkpoint humano na revisão; o formato "fábrica" deixa visível cada estágio do workflow.
 - **Useful for Claude Code:** Modelo de pipeline agente + revisão humana aplicável a automação de conteúdo; exemplo de como estruturar stages (roteiro → B-roll → gravação → revisão → agenda → publica → métricas).
 - **Gated info:** Palavra-chave FACTORY comentada; RECUPERADO sem follow e sem e-mail — https://codetavern.world/factory ("The Content Factory - How I make every video with Claude Code", atualizado 9/dez/2026). A fábrica 3D no navegador onde o Claude Code faz os vídeos: 9 estações (Fresh idea, Skeleton built, B-roll added, Recorded, Versions, Approved, Scheduled, Published, Results), dois cinturões (curto e longo); um robô em cada estação mostra o trabalho e acena quando o vídeo precisa de você (clicar no robô abre mensagem para o Claude Code); sala de revisão "Forge" (ver versões, deixar notas clicando num ponto, "Revise now" cria nova versão com as notas corrigidas); o "doorbell" acorda o Claude Code ao apertar um botão; o Claude escreve o roteiro na sua voz e planeja o que aparece em cada linha antes de gravar; após a gravação, o Claude corta a primeira versão; após aprovação, escreve a legenda na sua voz; mesa de postagem com calendário (ele posta em 6 horários por dia); conectar o Instagram é o único passo manual (conta profissional, app de desenvolvedor Meta, token privado). Regras da casa: nada posta, envia ou apaga sem o seu sim; senhas/chaves ficam em arquivos privados fora do código. Botão "Copy the whole build" copia todos os prompts em ordem para o Claude Code construir a fábrica (abrir o Claude Code numa pasta vazia, colar, responder às perguntas). O bot também convida para a comunidade Skool "AI Made Simple" — não entrei (criar conta não é permitido).
+- **Merged from #112:** another instance of this pipeline is **Ootto** (@oclaudin.ia) — connects to Claude, takes a website/Instagram/videos as input, nothing posts without approval, then reads views/likes/comments and suggests the next step.
 
 ### 122. Skill que transforma vídeo em animações de Roblox — @yorusdevs
 - **Source:** https://www.instagram.com/reel/DglFxe3xo77/
 - **What it teaches:** "i made a skill that turns any video into roblox animations" — uma skill do Claude Code + Roblox Studio que transforma qualquer vídeo em animações de Roblox (mocap). O vídeo mostra um vídeo de dança (IA) virando animação nos rigs R15 e R6. Vídeo completo no YouTube @yorusdevs.
 - **Key takeaways:** Vídeo → animação Roblox via skill do Claude Code + Studio (mocap a partir de qualquer vídeo).
 - **Useful for Claude Code:** Pipeline de mocap para Roblox a partir de vídeo, sem equipamento de captura.
+
 ### 123. Obsidian como segundo cérebro: o grafo parado vs o grafo que trabalha (SYSTEM) — @jaysonbrg
 - **Source:** https://www.instagram.com/reel/Dfui5wNgI1-/
-- **What it teaches:** "Obsidian as a second brain?" — se o Obsidian é seu segundo cérebro de IA, você provavelmente procrastina se sentindo produtivo: horas no grafo e ele fica parado; para fazer trabalho de verdade são plugins atrás de plugins (MCP Tools, Smart Connections, Copilot, Dataview, Templater, Omnisearch, Tasks, Text Generator, Local REST API, Smart Composer — "it's honestly just pointless"). A proposta: manter o grafo de conhecimento, mas fazê-lo trabalhar — notas organizadas para os agentes de IA, conectando Gmail, Slack, Notion e GitHub, para que cada agente tenha o contexto de tudo; a equipe inteira trabalha no mesmo cérebro.
-- **Key takeaways:** Grafo de conhecimento parado é procrastinação produtiva; o valor está nas notas organizadas para os agentes.
-- **Useful for Claude Code:** Organizar o vault para agentes de IA (contexto compartilhado entre Gmail, Slack, Notion e GitHub).
-- **Gated info:** Palavra-chave SYSTEM comentada; segui o criador para destravar e des-segui em seguida (verificado: perfil voltou a mostrar "Seguir", 2.605 seguidores). O link leva ao HeyBrain — https://heybrain.io/free/67-agents — "Your AI team plan": quiz gratuito de 6 perguntas (~2 min) que monta um plano de skills de IA para o negócio, em ordem de construção, com as horas economizadas (exemplo: agência de 4 pessoas, 288 h/ano de volta, ~US$ 14.400/ano a US$ 50/hora). O plano é grátis, mas pede e-mail; os arquivos das skills desbloqueiam com um trial Pro. Nenhum e-mail inserido, nenhum trial iniciado. O "guia" do Obsidian em si não veio como documento — o recurso é o quiz do HeyBrain (o criador é co-founder e CMO da empresa).
+- **What it teaches:** Critique of Obsidian-as-second-brain: hours tending the graph while it sits still is "productive procrastination"; real work needs plugin after plugin (MCP Tools, Smart Connections, Copilot, Dataview, Templater, Omnisearch, Tasks, Text Generator, Local REST API, Smart Composer — "it's honestly just pointless"). Proposal: keep the knowledge graph but make it work — notes organised for AI agents connected to Gmail, Slack, Notion and GitHub, whole team on the same "brain". Setup itself is in #111; repos in #10.
+- **Gated info:** SYSTEM keyword; followed to unlock, unfollowed after (verified). The link is not an Obsidian guide but HeyBrain — https://heybrain.io/free/67-agents — a free 6-question (~2 min) quiz building an AI-skills plan for the business (example: 4-person agency, 288 h/year back, ~US$14,400/year at US$50/h); plan asks for email, skill files unlock with a Pro trial. No email entered, no trial started. The creator is HeyBrain co-founder/CMO.
+
 ### 124. Motion design com Claude/Gemini em vez de After Effects (GEMINI) — @kyroframes
 - **Source:** https://www.instagram.com/reel/DguJKrZx3IX/
 - **What it teaches:** "pov: some people still choose After Effects over Claude" — animações de motion design feitas com Claude/Gemini em vez de After Effects: a animação é gerada a partir de um pedido em linguagem natural ("Plan my week, summarise my inbox and build me a chart" → "Reads your request").
 - **Key takeaways:** Motion graphics a partir de pedido em linguagem natural, sem After Effects.
 - **Useful for Claude Code:** Geração de motion design com Claude/Gemini via prompts.
 - **Gated info:** Palavra-chave GEMINI comentada; RECUPERADO sem follow — o link leva à Whop — https://whop.com/kyro-frames/complete-guide-to-high-quality-motion-graphics/ — "Motion Graphics Kit: Claude Skills, Repos & Prompts", US$ 7,99 (pagamento único): as skills, os repos e os prompts que ele usa para fazer motion graphics com o Claude. NÃO comprado (nenhuma compra autorizada) — registrado como kit pago.
+
 ### 125. Wallpaper 3D de buraco negro em tempo real, com código puro (BLACKHOLE) — @leptoascii
 - **Source:** https://www.instagram.com/reel/Dgx0qnpO9JP/
 - **What it teaches:** "I built a real-time 3D Black Hole live desktop wallpaper with 100% pure code" — wallpaper 3D de buraco negro em tempo real, com código puro, shader de GPU que reage ao mouse; funciona no Wallpaper Engine (Steam) e no Lively Wallpaper (100% grátis no Windows). Física em código puro: 01 mover o mouse inclina o horizonte 3D e dobra a luz das estrelas; 02 segurar e soltar carrega a singularidade e dispara uma onda de choque de Hawking; 03 clicar para alimentar estrelas — elas espiralam e sofrem espaguetificação; presets de cor (Gold, Crimson, Neon, Cyber, Emerald, Interstellar) e "Quasar Glitch Storm" (jatos polares gêmeos, onda de choque RGB).
 - **Key takeaways:** Wallpaper interativo com física de buraco negro em shader de GPU, em código puro.
 - **Useful for Claude Code:** Exemplo de shader interativo (mouse, carga, alimentação de estrelas) para wallpaper/desktop.
 - **Gated info:** Palavra-chave BLACKHOLE comentada; bot ainda não respondeu (verificado 17h15) — verificar no próximo lote. O comentário fixado do criador diz "Follow + Comment 'BLACKHOLE' for the link or grab it #1 in my bio" — só comentei a palavra-chave, sem follow.
+
 ### 126. Skills de IA por trás das demos do Meng To — @asharasjad
 - **Source:** https://www.instagram.com/reel/DfvyO7TAkYB/
 - **What it teaches:** "THE AI SKILLS BEHIND HIS INSANE DEMOS" — as skills que o Meng To usa para criar demos insanas, incluindo o dream-loop (3D visuals com Blender, image gen e um agente crítico; github.com/achimala/dream-loop — MIT, 2,2 mil estrelas, 211 forks) e o Hairline (desenhos isométricos de linhas que respondem ao ponteiro; hairline.lucasmarkes.com). A lista continua no post original do Meng To (13/11/2026; itens 3–6 parcialmente cobertos pelo texto na tela do vídeo).
 - **Key takeaways:** Skills de demo: dream-loop (Blender + image gen + agente crítico) e Hairline (linhas isométricas interativas).
 - **Useful for Claude Code:** Referências de skills para demos visuais com IA.
+
 ### 127. Skill Tree Kit: árvores de habilidades em editor de nós (Unity) — @staceyhaff
 - **Source:** https://www.instagram.com/reel/DgxfI43OPHt/
 - **What it teaches:** "This is Skill Tree Kit, a tool for designing skill trees in a node editor" — ferramenta para Unity (asset) para desenhar árvores de habilidades num editor de nós, com UI em runtime, customizável. O vídeo mostra os nós "QUICK HAMMER — A lighter hammer for faster hits. Hit speed 0% → 10%. $20" e "BEER TRUCK".
 - **Key takeaways:** Árvore de habilidades como grafo de nós editável, com UI em runtime.
 - **Useful for Claude Code:** Ferramenta de design de skill trees para jogos em Unity.
+
 ### 128. Mac mini para agentes de IA 24h, controlado pelo celular (MINI) — @adamstewartmarketing
 - **Source:** https://www.instagram.com/reel/Dgw-EeyBSEH/
 - **What it teaches:** "Mac mini for AI agents? So, you bought a Mac mini" — o setup exato que ele usa para rodar Codex e Claude Code 24h, controlado pelo celular. Energia: não dormir automaticamente, ligar após falta de energia; Amphetamine (grátis) como backup; login automático (trade-off: o macOS exige desligar o FileVault — quem ligar o Mini entra direto, com os logins dos agentes e os arquivos). Codex com computer use: abre o Chrome e preenche formulários sozinho; pareamento com o celular pelo QR code; "Keep this Mac awake". Claude Code Remote Control: 3 interruptores (conectar novas sessões, deixar o celular e o claude.ai iniciarem sessões, manter acordado); se o Mini não aparecer na lista: cd ~/Documents; claude remote-control (ou /rc dentro de uma sessão). Jump Desktop headless (sem monitor/teclado/mouse; Single Virtual Display; o app Connect no Mini é grátis, os apps de visualização são pagos — A$ 22,99). Fórmula de RAM: ~0,5 GB por bilhão de parâmetros + 20% de contexto, contra ~3/4 da RAM; o Mini de 64 GB dele roda Qwen3.6 27B (~16 GB), Muse Glimmer 30B (~18 GB) e Gemma 4 31B QAT (~19 GB) via LM Studio Bionic.
 - **Key takeaways:** Mac mini como servidor de agentes 24h: energia, login automático, controle remoto e RAM para modelos locais.
 - **Useful for Claude Code:** Setup de servidor always-on para Codex/Claude Code e modelos locais.
 - **Gated info:** Palavra-chave MINI comentada; RECUPERADO sem follow e sem e-mail — guia completo em https://resources.aisystemslab.ai/mac-mini-ai-guide/ ("Set up a Mac Mini for AI agents: Codex, Claude Code and local models", AI Systems Lab, verificado 30/out/2026). O formulário de e-mail no topo da página ("unlock the complete guide") não foi preenchido — o guia completo já estava legível na página.
+
 ### 129. Devlog do Shallow Pond: o dash agora machuca e sobe ladeiras — @nimsodev
 - **Source:** https://www.instagram.com/reel/DgxcdmfoXG3/
 - **What it teaches:** "Everyday solo dev thingy. In between building levels... Dashy-Dash!" — devlog solo do jogo Shallow Pond: o dash agora machuca inimigos e dá para usar para subir ladeiras ("swoosh up slopes"); chega na próxima atualização da demo. #gamedev #retrogaming #steamdeck.
@@ -815,54 +796,57 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 130. Five free plugins that make Claude Code a lot better (PLUGINS) — @dexowire
 - **Source:** https://www.instagram.com/reel/Dgxqwlvjb30/
-- **What it teaches:** "Five free plugins that make Claude Code a lot better" — cinco plugins gratuitos para o Claude Code: Playwright (dá olhos e mãos ao Claude — ele vê e interage com o navegador), OmniRoute (mantém a sessão viva quando bate o limite), Headroom (corta o lixo que você paga — reduz o que vai para o modelo), Humanizer (faz o texto soar como você) e as Marketing Skills do Corey Haines (transformam o Claude numa equipe de marketing inteira). A lista completa de instalação está travada atrás do comentário PLUGINS.
-- **Key takeaways:** Curadoria de plugins que ampliam o Claude Code: navegador, resiliência a limite, economia de tokens, escrita e marketing.
-- **Useful for Claude Code:** Plugins para o Claude Code (navegador, resiliência, economia de tokens, escrita, marketing).
-- **Exemplo (Headroom):** no vídeo, slide 3/5, o exemplo é "TOKENS SENT 24,340" / "-31,017 noise" — o Headroom cortou 31.017 tokens de ruído (55.957 → 24.340 tokens enviados), "output on a much smaller bill".
-- **Gated info:** Palavra-chave PLUGINS comentada e confirmada no topo dos comentários; o bot respondeu no DM, mas a recuperação está PENDENTE — ao abrir o thread, o resultado não passou numa verificação de segurança, então o botão "Send Link Now" do bot não foi clicado e o conteúdo do thread não foi interagido. Aguardando autorização explícita do Pedro para clicar nos botões de quick-reply dos bots.
+- **What it teaches:** Five free Claude Code plugins, all already covered elsewhere: Playwright (see #3/#74), OmniRoute (see #2 — here pitched as keeping the session alive when you hit the limit), Headroom (see #2/#71), Humanizer and Corey Haines' Marketing Skills (see #71). Unique here: the Headroom example — slide 3/5 shows "TOKENS SENT 24,340" / "-31,017 noise" (55,957 → 24,340 tokens sent), "output on a much smaller bill".
+- **Gated info:** PLUGINS keyword commented; bot replied but retrieval was PENDING at recording time (bot quick-reply button not clicked pending Pedro's authorisation).
+
 ### 131. PocketCam: o celular como câmera virtual em tempo real no Blender — @theblenderacademy
 - **Source:** https://www.instagram.com/reel/De9omkMuJoq/
 - **What it teaches:** "You can't use your phone as the camera in Blender!" — o add-on PocketCam transforma o celular numa câmera virtual em tempo real dentro do Blender: Full Motion Tracking, movimento 6 DoF, o celular é o visor (viewfinder), estabilização de shot (pré ou pós), lentes reais que funcionam enquanto filma, pontos Home/Return, funciona por WiFi ou celular, uso comercial, atualizações grátis para sempre. Preço: US$ 24 no SuperHive.
 - **Key takeaways:** Celular como câmera virtual no Blender, com tracking 6 DoF e estabilização.
 - **Useful for Claude Code:** Previz e filmagem virtual no Blender com o hardware que o dev já tem (o celular).
 - **Gated info:** Palavra-chave "addon" comentada (em minúsculo, como o criador escreveu); recuperação pendente — resposta do bot ainda não vista.
+
 ### 132. find-skills (Vercel): a skill que encontra outras skills — @fifbuilds
 - **Source:** https://www.instagram.com/reel/Dgx28TetnNX/
 - **What it teaches:** "There's a skill for finding other skills" — a skill find-skills, da Vercel: em vez de adivinhar o que buscar, você diz ao agente o que quer construir e ela encontra a skill certa. O vídeo mostra o site skills.sh — "The Open Agent Skills Ecosystem. Skills are reusable capabilities for AI agents. Install them with a single command..." — com leaderboard de skills. Sem palavra-chave.
 - **Key takeaways:** Descobrir skills para o agente sem adivinhar termos de busca.
 - **Useful for Claude Code:** Descoberta de skills para agentes; o ecossistema aberto de skills (skills.sh).
+
 ### 133. Crimson Eye: olho ASCII em Python puro virou wallpaper ao vivo — @leptoascii
 - **Source:** https://www.instagram.com/reel/DgvJgJNtqJh/
 - **What it teaches:** "CRIMSON EYE — PURE PYTHON ASCII · LIVE WALLPAPER" — o olho ASCII em Python puro virou um wallpaper de desktop ao vivo e interativo: segue o cursor em 3D, pisca e fecha como uma fenda ("Move your mouse — 3D ASCII eyeball tracks your cursor live"), com variações (CRIMSON, ECLIPSE...). Projeto diferente do BLACKHOLE (#125, mesmo criador). Sem palavra-chave.
 - **Key takeaways:** ASCII art interativa em Python puro como wallpaper vivo.
 - **Useful for Claude Code:** Creative coding em Python, ASCII art interativa, wallpaper vivo como projeto de dev.
+
 ### 134. 36 agentes de IA rodando o marketing de uma loja por um dia (TEAM) — @marinoautomates
 - **Source:** https://www.instagram.com/reel/DgxbQ5YBCq9/
 - **What it teaches:** "36 AI AGENTS RUN A STORE FOR A DAY" — 36 agentes de IA rodando o time de marketing de uma loja online por um dia, com o Claude como cérebro. Um Manager Agent começa o dia e distribui o trabalho; Research lê tudo; antes de publicar, Inventory confere o estoque e repõe do fornecedor; quando Ads quer 30% off, o manager barra porque zera a margem; detalhe que não está no vídeo: dar ao manager o custo real por unidade e o custo de frete. Clusters: RESEARCH, CONTENT, FINANCE, INVENTORY, ADS, SUPPORT. No CONTENT: Video Writer ("Writes with Claude"), Caption Writer, Thumbnail Maker, Clip Editor, Post Scheduler, Brand Checker, Email Writer.
 - **Key takeaways:** Arquitetura multiagente com o Claude como orquestrador e guardrails de margem e estoque.
 - **Useful for Claude Code:** Multiagente com o Claude orquestrando marketing, com checagem de margem e estoque antes de publicar.
 - **Gated info:** Palavra-chave TEAM comentada e confirmada no topo dos comentários; o bot enviou um anexo (o blueprint) — recuperação PENDENTE, aguardando autorização do Pedro para interagir com os threads dos bots (ver #130). Update 2026-12-12 ~03:24 -03: RECOVERED after follow-to-unlock + quick replies, unfollowed: https://meetblaine.com/guides/36-ai-agent-ecommerce-marketing-team-shopify (36-agent e-commerce/Shopify blueprint). Note: this is the @marinoautomates TEAM item, distinct from #336 TEAM (@kevin_buildswithai, still pending).
+
 ### 135. GPT-6 Astra vs Fable 5.1: mesmo prompt, lado a lado (Blender→Seedance via MCP) — @kento_hagino
 - **Source:** https://www.instagram.com/reel/DdGok4bzXCO/
 - **What it teaches:** Comparação lado a lado com o mesmo prompt, via integração Blender→Seedance por MCP. Veredicto do criador (em japonês): "não vou usar o Astra" — o Fable 5.1 é mais detalhado (tremor de câmera na mão, movimentos finos); o Astra parece melhor para montar modelos 3D precisos; combinado com IA de vídeo, não parece necessário. Sem palavra-chave.
 - **Key takeaways:** Fable 5.1 para vídeo detalhado; Astra para montar 3D preciso.
 - **Useful for Claude Code:** Escolher o modelo de vídeo certo e o workflow Blender→Seedance via MCP.
+
 ### 136. extract-taste: a skill que copia a linguagem de design de qualquer referência — @wutronicai
 - **Source:** https://www.instagram.com/reel/Dgwgaa3OyuW/
 - **What it teaches:** "Definitely worth installing" — a skill extract-taste (do @lbelick): pega uma referência visual e recria a linguagem de design dela num canvas — tipografia, componentes, layouts, movimento etc. Testada com os sites do iPhone Duo e da SpaceX e com a capa do álbum The Life of Pablo; funciona com qualquer referência visual. Sem palavra-chave.
 - **Key takeaways:** Extrair design language de referências visuais para o agente reproduzir.
 - **Useful for Claude Code:** Estudar como as coisas que você gosta são desenhadas, ou deixar o agente estudá-las.
+
 ### 137. 450K Foam: como 450 mil peças de espuma rodam lisas no Unity — @sifesdev
 - **Source:** https://www.instagram.com/reel/Dgx9dwHy1zW/
 - **What it teaches:** "DEVLOG Q&A · 450K FOAM — HOW DO 450,000 FOAM PIECES RUN?" — como 450 mil+ peças de espuma rodam lisas no Unity sem derreter o PC. Sistema híbrido em duas camadas: Camada 1 (Dormant Foam Carpet) — chunks espaciais de 4 m instanciados por GPU, 0 GameObjects, 0 Colliders, 0 física, custo zero de CPU; Camada 2 (Active Physics Pool) — pool com teto de 1.800 Rigidbodies, só as peças perto do jogador acordam, espalham ao redor dos pés e voltam a dormir em 1,8 s. Sem palavra-chave. Demo gratuita no itch.io; Early Access por US$ 2 (normal US$ 2,99).
 - **Key takeaways:** Otimização em duas camadas: carpete dormente instanciado por GPU + pool de física com teto.
 - **Useful for Claude Code:** Otimização de Unity (GPU instancing + pool de física com teto) para centenas de milhares de objetos.
+
 ### 138. Cena de quarto dos anos 90 construída falando com o Astra no Blender (ASTRA) — @brandonlerry
 - **Source:** https://www.instagram.com/reel/DfKyqzSu10E/
-- **What it teaches:** "Comment ASTRA and I'll DM you the skill that made this" — ele construiu e animou uma cena de quarto dos anos 90 falando com o Astra (GPT-6 Astra) conectado ao Blender, a partir de uma imagem de referência — modelos e iluminação. A skill funciona com Claude e Codex. O vídeo mostra a cena no laptop ("ChatGPT + Blender = 🤯").
-- **Key takeaways:** Construir cenas 3D no Blender por conversa com um agente, a partir de referência.
-- **Useful for Claude Code:** Cenas 3D no Blender por conversa (Astra/Claude/Codex) a partir de imagem de referência.
-- **Gated info:** Palavra-chave ASTRA comentada e confirmada no topo dos comentários; o bot enviou um anexo — recuperação PENDENTE, aguardando autorização do Pedro para interagir com os threads dos bots (ver #130).
+- **What it teaches:** A 90s bedroom built and animated by talking to GPT-6 Astra connected to Blender, from a reference image (models and lighting); the skill is claimed to work with Claude and Codex. Astra claims record: #195/#209; Blender-by-chat method: #81.
+- **Gated info:** ASTRA keyword commented; bot sent an attachment — retrieval PENDING at recording time.
 
 ### 139. Add-ons de Blender favoritos para rigging e animação (Addon) — @leabrush_
 - **Source:** https://www.instagram.com/reel/DgxuE51NE3V/
@@ -870,44 +854,49 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Key takeaways:** Curadoria de add-ons de rigging/animação para Blender.
 - **Useful for Claude Code:** Add-ons de rigging e animação para Blender.
 - **Gated info:** Palavra-chave "Addon" comentada e confirmada no topo dos comentários; recuperação pendente — aguardando autorização do Pedro para clicar no botão do bot.
+
 ### 140. 4 ferramentas gratuitas para o Claude Code — @buildbizwithai — @buildbizwithai
 - **Source:** https://www.instagram.com/reel/Dgx3G4eJ1oT/
 - **Complemento de #130:** o Headroom já está no #130; os novos aqui são Claude-Mem (thedotmack/claude-mem — dá memória ao Claude entre sessões, para ele lembrar dos projetos), Task Observer (observa como você trabalha e sugere skills melhores; você decide o que manter) e ccusage (mostra exatamente quantos tokens você usou, sem surpresa de limite). Links na bio, em PLUGINS.
 - **Useful for Claude Code:** memória entre sessões, economia de tokens e visibilidade de uso no Claude Code.
+
 ### 141. Claude + Blender: filme de produto com CAD real (3D PRODUCT) — @omgluka
 - **Source:** https://www.instagram.com/reel/DglVbkczIyU/
-- **Complemento de #88 e #121:** o workflow de vídeo com Claude + Blender já está lá; o ângulo novo é o filme de produto com CAD real — o teclado é exato porque a Keychron publica os arquivos CAD reais dos teclados e o Claude leu os arquivos — com shots por batida do baixo da música (o Claude encontra as batidas antes de tudo, cada batida ganha um shot, cada corte cai no ritmo) e a regra de um único render no final (o dele em 4K levou algumas horas — começar antes de dormir). Como fazer: abrir o Claude Code e colar a linha do guia (o Claude salva a skill e se configura); dizer o produto e a música (um arquivo CAD ou 3D deixa o modelo exato); aprovar os shots; assistir o filme no Blender, mandar notas, e ele reconstrói em segundos; aprovar e renderizar uma vez.
-- **Gated info:** palavra-chave "3D PRODUCT" comentada e confirmada no topo dos comentários; a skill e o guia estão travados atrás do comentário — recuperação pendente, aguardando autorização do Pedro para clicar no botão do bot.
-- **Useful for Claude Code:** filme de produto com CAD real no Blender, shots ritmados pela música e a regra de um render só.
+- **What it teaches:** Product film with real CAD: the keyboard is exact because Keychron publishes the real CAD files and Claude read them. Shots are cut on the music's bass beats (Claude finds the beats first, each beat gets a shot, each cut lands on rhythm) and there is a one-final-render rule (the 4K render took hours — start before sleep). Workflow: paste the guide line into Claude Code (it saves the skill and self-configures); name the product and music (a CAD/3D file makes the model exact); approve the shots; watch in Blender, send notes, it rebuilds in seconds; approve and render once.
+- **Merged from #264:** second example — a pink/white Nike sneaker rebuilt from one reference image; the skill forces passes (blockout, scale, materials, lighting, render) and self-corrects by comparing render vs reference. The #264 retrieval was email-gated (nothing submitted), which closes this section's pending retrieval.
+- **Gated info:** "3D PRODUCT" keyword commented; skill/guide gated — retrieval was pending at recording time (see merged #264 outcome).
+
 ### 142. Como a IA constrói uma tempestade (Fable 5.2 + WASD Weather) — @wasdengine
 - **Source:** https://www.instagram.com/reel/Dgx5jqGO97N/
-- **Complemento de #135:** o Fable já está lá — aqui aparece o Fable 5.2, versão mais nova que o 5.1 do #135. Comparação: "Fable 5.2 only" (sozinho, o Fable adicionou névoa, ondas, chuva e raio à mão, peça por peça) VS "Fable 5.2 + WASD Weather" (cena de doca com bandeiras e barco, tempestade completa). O novo é a técnica de construir o clima como um único sistema, para vento, ondas e vela reagirem juntos, e a ferramenta WASD Engine (conecta sua IA ao Godot, Blender e add-ons de jogo, grátis para testar; vídeo completo no YouTube, link na bio).
-- **Useful for Claude Code:** sistemas de clima em jogos (Godot) e integração de IA com ferramentas de game dev.
+- **What it teaches:** Fable 5.2 (newer than #135's 5.1) building a storm: alone it added fog, waves, rain and lightning by hand, piece by piece; with WASD Weather the dock scene (flags, boat) gets a complete storm as **one coupled system**, so wind, waves and sail react together. WASD Engine connects AI to Godot, Blender and game add-ons, free to test (full video on YouTube, link in bio). Cf. #44 (scanned textures/trees).
+- **Merged from #292:** same knight built without tools (spheres/capsules/boxes) vs with tools via the Blender path — far better with tools (wasdengine.com).
+
 ### 143. xtool: apps de iPhone sem Mac — @buildbizwithai
 - **Source:** https://www.instagram.com/reel/DgxWR-4zviU/
 - **What it teaches:** "You don't need a Mac to build an iPhone app anymore" — xtool é uma ferramenta gratuita e open source (16.000+ estrelas no GitHub) que faz o trabalho do Xcode no Windows ou Linux: você escreve o app em Swift, o xtool compila, assina com sua conta Apple e instala direto no iPhone. Link e guia na bio, em IPHONE. Sem palavra-chave.
 - **Key takeaways:** Desenvolvimento iOS sem Mac.
 - **Useful for Claude Code:** Build e assinatura de apps Swift no Windows/Linux.
+
 ### 144. Jogo de Roblox construído com IA atraiu 156 jogadores (Orbit Arc) — @full_sphere
 - **Source:** https://www.instagram.com/reel/Dgw51q-zKz6/
 - **Complemento de #106:** Roblox do zero com IA já está lá; o novo é o estudo de caso — o sistema Orbit Arc construiu "Flop on Wheels" em cerca de duas horas ("IN ABOUT TWO HOURS") e atraiu 156 jogadores reais na semana de lançamento do GTA 6 ("GTA 6 took a whole studio, and Flop on Wheels took Orbit Arc™, my AI system."). Gameplay mostrado: rampa, "Hold Front Flip in the air. Release as your feet point down.", "Landed 43.4 m + Rolled 33.6 m, Total 76.0 m, NEW BEST", "Gold arch cleared!".
 - **Useful for Claude Code:** caso concreto de jogo de Roblox construído por um sistema de IA, com tração real.
+
 ### 145. llm.asm: apagou o SO para rodar IA mais rápido (ASM) — @jadai_ai_automation
 - **Source:** https://www.instagram.com/reel/DgxUd1fSFeq/
 - **What it teaches:** "Someone deleted the operating system to run AI faster. 35B model, one RTX 3090, about 150 tokens a second... llm.asm: no Linux, no CUDA, no NVIDIA driver. Comment ASM and I'll send you the repo." — llm.asm (github.com/alesha-pro/llm_asm): runtime de LLM em assembly, bare-metal — sem Linux, sem CUDA, sem driver NVIDIA. Modelo de 35B rodando numa única RTX 3090 a ~150 tokens/s ("llm.asm: 149.0 tok/s | ctx: 3097/65536"). O vídeo cita: "Modern AI stacks pull in gigabytes of Linux, Python, PyTorch, CUDA runtime, and kernel drivers." É a Parte 1. O repo está travado atrás do comentário "ASM".
 - **Key takeaways:** Inferência local bare-metal, sem a pilha de SO/CUDA.
 - **Useful for Claude Code:** Rodar LLMs grandes localmente sem Linux/CUDA/driver NVIDIA.
 - **Gated info:** Palavra-chave ASM comentada e confirmada no topo dos comentários; recuperação pendente — aguardando autorização do Pedro para clicar no botão do bot. Update 2026-12-12 ~03:24 -03: RECOVERED https://github.com/alesha-pro/llm.asm
+
 ### 146. Diagnóstico de Wi-Fi com um prompt do Claude — @youhadmeatllm
 - **Source:** https://www.instagram.com/reel/Dgx37IiOoac/
-- **What it teaches:** "A crowded Wi-Fi channel slows everyone on it, including you." — cole um prompt na aba Code do app de desktop do Claude: ele roda um teste de velocidade, encontra os apps usando banda e lista todos os dispositivos da sua rede (para identificar os que não são seus). Ele pergunta antes de mudar qualquer coisa, e a senha do roteador vai na página do próprio roteador, nunca no Claude. Precisa de plano pago do Claude. Sem palavra-chave (o prompt está no vídeo).
-- **Key takeaways:** Diagnóstico de rede com o Claude: velocidade, banda, dispositivos desconhecidos.
-- **Useful for Claude Code:** Diagnóstico de rede com o Claude — velocidade, consumo de banda, dispositivos desconhecidos.
+- **What it teaches:** Paste a prompt into the Code tab of the Claude desktop app: it runs a speed test, finds the apps using bandwidth and lists every device on your network (to spot ones that aren't yours). It asks before changing anything; the router password goes on the router's own page, never into Claude. Needs a paid Claude plan. No keyword (prompt is in the video).
+
 ### 147. Free Tools Every Developer Should Know — @growupgen
 - **Source:** https://www.instagram.com/reel/DgxUau0BZhp/
-- **What it teaches:** Lista de ferramentas gratuitas para desenvolvedores, com o erro nº 1 ("Developer? Still paying? Still paying for domains") e a stack completa em free tier: Domains (free subdomains), Email, Hosting, Databases (Managed Data Services), CI/CD e Gen AI APIs — "Your whole stack. Free tier." Sem palavra-chave.
-- **Key takeaways:** A stack de dev inteira no free tier.
-- **Useful for Claude Code:** Montar a stack de dev inteira no free tier (domínios, e-mail, hospedagem, banco de dados, CI/CD, APIs de Gen AI).
+- **What it teaches:** Free-tier dev stack by category only — domains (free subdomains), email, hosting, managed databases, CI/CD, Gen AI APIs ("Your whole stack. Free tier."). No providers named; named free resources are in #188 (incl. free-for-dev). No keyword.
+
 ### 148. Claude Code copia qualquer animação (e corrige até o timing bater) — @pixel_biceps
 - **Source:** https://www.instagram.com/reel/Dgx585KMlu7/
 - **Complemento de #126 e #136:** skills de animação para Claude já estão lá (e o #136 extract-taste também "copia" — a linguagem de design); o novo é o loop de cópia com auto-filme e correção até o timing ficar idêntico, com verificação visual. "This free Claude Code skill copies any animation, then films its own copy and fixes it until the timing matches" — a demo mostra ORIGINAL vs COPY com o selo "✓ identical" e o passo "It films its own copy". Link na bio.
@@ -918,104 +907,112 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Complemento de #128:** o Codex controlando um celular já aparece lá (um dos 5 passos do guia do Mac mini); o novo é o método da placa ESP32 de US$ 7 + iPhone real + AssistiveTouch. O Codex no Mac faz a lição de japonês no iPhone de verdade (15 acertos seguidos no Duolingo). Olhos — o iPhone espelha a tela para a placa de US$ 7 por Wi-Fi, e a placa passa para o Mac; Cérebro — o Codex olha o screenshot e escolhe uma ação (tocar aqui, digitar isso); Mãos — a placa é plugada no iPhone como mouse e teclado USB, então um clique é um toque; depois tira um screenshot novo para conferir e repete. Nada no telefone é hackeado — iPhone de fábrica com AssistiveTouch ligado. O que precisa: Seeed Studio XIAO ESP32S3 (a comum, não a Sense), US$ 7,49; cabo USB-C com dados; iPhone 15 ou mais novo; Mac com Codex (Claude Code também funciona); Wi-Fi 2,4 GHz. Setup: 1) gravar a placa pelo navegador (~30 s); 2) colar três comandos no Terminal para conectar ao Codex; 3) plugar no iPhone, parear, ligar AssistiveTouch e Screen Mirroring; 4) colocar a placa no Wi-Fi (por Bluetooth, a tela que o Codex via estava minutos atrasada). Antes do Duolingo, também digitou uma nota, colocou alarme de 6h em dias úteis e descobriu quantas vezes o último reel foi compartilhado. Ressalvas: vê tudo na tela (só usar com contas que você aceita que ele veja); o iOS apaga senha e Apple Pay no espelhamento, então ele não toca nisso; é lento de propósito (um toque, depois confere a tela); digita inglês uma tecla por vez (o japonês funcionou porque o Duolingo usa tiles).
 - **Gated info:** palavra-chave BOARD comentada e confirmada no topo dos comentários; o guia completo (os três comandos, o prompt exato do Duolingo e todos os fixes) está travado atrás do comentário — recuperação pendente, aguardando autorização do Pedro para clicar no botão do bot.
 - **Useful for Claude Code:** dar ao Codex/Claude Code "mãos" num iPhone de verdade com hardware de US$ 7.
+
 ### 150. Vida artificial: marcha encontrada por evolução — @corporis_fabrica
 - **Source:** https://www.instagram.com/reel/Dgx6y1dImiZ/
 - **What it teaches:** "None of this movement Is animated. The body was built bone by bone, its gait was found by evolution, and its brain learned t..." — o movimento não é animado: o corpo foi construído osso por osso, a marcha foi encontrada por evolução e o cérebro aprendeu (a andar). O vídeo mostra a grade azul estilo blueprint ("Build a body.") e a criatura de ossos e juntas na "GENERATION 100" ("Teach it to walk."). Sem palavra-chave.
 - **Key takeaways:** Marcha emergente por evolução, em vez de animação manual.
 - **Useful for Claude Code:** Vida artificial / animação procedural por evolução para jogos e simulação.
+
 ### 151. Claude Explore + perfis públicos (lançado 9/dez/2026) — @mattymoe.ai
 - **Source:** https://www.instagram.com/reel/DgxuVMdJQTV/
-- **What it teaches:** "Claude just launched public profiles" — o Claude lançou o Explore e perfis públicos (9/dez/2026). O Explore é uma página onde as pessoas compartilham artifacts; no Ultra dá para reivindicar um username, bio e links, e mostrar seus artifacts num perfil público. As equipes da Klaviyo fizeram mais de 7.000 artifacts este ano. Explore está em beta na web e desktop; perfis públicos não estão disponíveis na UE ou Reino Unido. Link na bio com todos os passos para configurar o perfil. O vídeo mostra "Introducing Explore" (Beta) com "DROPPED" e o exemplo de perfil ("June — @juneexample · 3 artifacts · 18.3K views — I build small tools for small businesses. What should I charge?") e o texto "USERNAME BEFORE SOMEONE [else takes it]". Sem palavra-chave.
-- **Key takeaways:** Explore + perfis públicos: publicar e descobrir artifacts do Claude.
-- **Useful for Claude Code:** Publicar e descobrir artifacts do Claude; reivindicar o username antes que outro pegue.
-- **See also #51 and #65:** Explore (plan gating and artifact remixing).
+- **What it teaches:** "Claude just launched public profiles" — Explore e perfis públicos lançados em 9/dez/2026. O Explore é uma página onde as pessoas compartilham artifacts; no Ultra dá para reivindicar username, bio e links e mostrar artifacts num perfil público. As equipes da Klaviyo fizeram mais de 7.000 artifacts este ano. Explore em beta na web e desktop; perfis públicos não disponíveis na UE ou Reino Unido. Exemplo mostrado: "June — @juneexample · 3 artifacts · 18.3K views — I build small tools for small businesses. What should I charge?" Sem palavra-chave. Plan-gating/remix: #51/#65; URL/permanência/steps fundidos de #177 abaixo.
+- **Merged from #177:** profile URL pattern is claude.ai/u/<nome>; usernames are first-come and **cannot be changed** after choosing; setup is name (bottom-left) → "Create Claude profile" → type the name (~30 seconds); Ultra-only claim for claiming.
+
 ### 152. supoclip: alternativa gratuita e open source ao OpusClip — @macaquinhodev_
 - **Source:** https://www.instagram.com/reel/DgDhXUZBgzG/
 - **What it teaches:** "Joga um vídeo longo e recebe os cortes prontos, com legenda ✂️ Alternativa grátis ao OpusClip, sem marca d'água." — supoclip (github.com/FujiwaraChoki/supoclip): joga um vídeo longo e recebe os cortes prontos, com legenda. "2 horas de vídeo viram 7 cortes // sozinho, sem editar" (série "Clona aí!"). O comparativo: OpusClip, plano Starter, minutos contados, US$ 15/mês — o supoclip é grátis e sem marca d'água. Sem palavra-chave (link na legenda).
 - **Key takeaways:** Cortes com legenda de vídeos longos, grátis e open source.
 - **Useful for Claude Code:** Cortar vídeos longos em clips com legenda, de graça e open source.
+
 ### 153. Claude Design grátis para todos — o site antigo fecha 14/dez (SAVE) — @fadysocial
 - **Source:** https://www.instagram.com/reel/Dgx35G6pzMA/
 - **What it teaches:** "Claude just made its design tool free for everyone. But you only have until December 14." — o Claude Design morava num site separado; agora está dentro do Claude, em todos os planos (Free, Pro, Max, Team) — em qualquer chat dá para pedir uma landing page, um slide deck, um one-pager ou um protótipo de app, e exportar como PowerPoint (.pptx), PDF (.pdf) ou página web (.html), ou mandar direto para o Claude Code. O detalhe: o site antigo do Claude Design fecha em 14 de dezembro — quem fez algo lá precisa mover antes. E o que NÃO vem junto: seus chats com o Claude, comentários nos projetos e links públicos compartilhados ("404 - link no longer works", "will stop working."). Os passos exatos para mover os projetos e começar o primeiro design estão travados atrás do comentário "SAVE".
 - **Key takeaways:** Design com Claude de graça em todos os planos + prazo urgente de migração (14/dez).
 - **Useful for Claude Code:** Design com Claude de graça em todos os planos + o que migra (e o que não migra) antes de 14/dez.
 - **Gated info:** Palavra-chave SAVE comentada e confirmada no topo dos comentários; recuperação pendente — aguardando autorização do Pedro para clicar no botão do bot.
+
 ### 154. make-the-film: skill de 57 linhas que faz curtas — @aiwithbibek
 - **Source:** https://www.instagram.com/reel/DgkOi52IGVe/
 - **What it teaches:** "You type one plain sentence and get a short film back, with the sound made in sync. It's a 57-line agent skill..." — make-the-film (github.com/JamesDimachkie/make-the-film): "One line in. One film out. A 57-line Agent Skill for coding agents making short films and motion pieces from scratch — custom renderers, synthesized audio on the same clock, zero video frameworks, zero templates." Trechos de um filme de 57 segundos feito com a skill (tinta sumi-e, pixel art 16-bit, voxels 3D, claymation, pelo volumétrico, canyon ray-marched, tempestade de partículas, com trilha estéreo sintetizada). "No video generation models, no Runway, no [Luma]." Instalação: npx skills add JamesDimachkie/make-the-film. Funciona com Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode e qualquer agente que leia Agent Skills. Como funciona (5 passos): 0. What counts, 1. Find what happens, 2. Proof your biggest doubt, 3. Build to a workprint, 4. Look, name, change. O detalhe: é melhor numa GPU NVIDIA forte; CPU funciona também, principalmente para filmes 2D, pixel ou vetor. Sem palavra-chave (repo na legenda).
 - **Key takeaways:** Curtas com renderizadores próprios e áudio sintetizado em sincronia, sem modelos de vídeo.
 - **Useful for Claude Code:** Gerar curtas/motion pieces com um agente, com renderizadores próprios e áudio sintetizado em sincronia.
+
 ### 155. CAVEMAN: 3 skills contra os maus hábitos do Claude — @brainbiteshqq
 - **Source:** https://www.instagram.com/reel/Dgx89GooC21/
-- **Complemento de #130 e #140:** skills do Claude Code já estão lá; as novas são Caveman, i-have-adhd e Ponytail. "Claude is brilliant. But it has 3 bad habits that cost you time, tokens and money." 01 · It talks too much → Caveman corta os cumprimentos, recaps e filler. Mesmo fix, 20 tokens em vez de 63. ("Greetings, recaps, filler, gone." / "FLUFF gone") 02 · It buries the answer → i-have-adhd põe a resposta primeiro, numera os passos e termina com um próximo passo claro. 03 · It over-builds → pedir um date picker e ganhar 335 linhas. Ponytail faz o Claude programar como o dev sênior mais preguiçoso do mundo. As três são gratuitas, open source e feitas para o Claude Code (colar o link do GitHub e dizer "install..."). O vídeo mostra o mascote robô laranja, o "YAP-O-METER" e o Caveman com o taco.
-- **Gated info:** palavra-chave CAVEMAN comentada e confirmada no topo dos comentários; as 3 skills + passos de instalação estão travados atrás do comentário — recuperação pendente, aguardando autorização do Pedro para clicar no botão do bot.
-- **Useful for Claude Code:** corrigir os 3 maus hábitos do Claude (falar demais, enterrar a resposta, construir demais).
+- **What it teaches:** Three free, open-source Claude Code skills against Claude's bad habits: 01 · Talks too much → **Caveman** cuts greetings/recaps/filler (same fix: 20 tokens instead of 63; "YAP-O-METER" framing; also in #71 at a claimed −65%). 02 · Buries the answer → **i-have-adhd** puts the answer first, numbers the steps, ends with a clear next step (ADHD also listed in #71). 03 · Over-builds → ask for a date picker, get 335 lines; **Ponytail** makes Claude code like the laziest senior dev (also in #42/#71). Install: paste the GitHub link and say "install…".
+- **Gated info:** CAVEMAN keyword commented; skills + install steps gated — retrieval pending at recording time.
+
 ### 156. 3 certificados gratuitos de IA para o currículo (CERT) — @volkan.js
 - **Source:** https://www.instagram.com/reel/Dgxjn1gsy-l/
 - **What it teaches:** "Comment 'CERT' and I'll send you all the links. 3 free AI certificates you need on your resume" — 1. Building with the Claude API, da Anthropic — cerca de 9 horas sobre tool use, RAG e AI agents, com certificado (o vídeo mostra o Course Completion Badge da Claude Academy, emitido em 10/dez/2026). 2. Intro to Machine Learning, da Kaggle — cerca de 3 horas: construir o primeiro modelo e submeter numa competição. 3. O curso de AI Agents, da Hugging Face — construir os próprios agentes; ao passar no desafio final, ganha o certificado. Bônus: Claude Code in Action, também da Anthropic, cerca de uma hora, com seu próprio badge de conclusão. Todos completamente gratuitos. Os links estão travados atrás do comentário "CERT".
 - **Key takeaways:** Certificados gratuitos de IA (API do Claude, ML, agentes).
 - **Useful for Claude Code:** Certificados gratuitos de IA para o currículo.
 - **Gated info:** Palavra-chave CERT comentada e confirmada no topo dos comentários; recuperação pendente — aguardando autorização do Pedro para clicar no botão do bot. Update 2026-12-12 ~03:24 -03: RECOVERED after follow-to-unlock, unfollowed: https://newsletter.volkanjs.com/resources#ai-certs
+
 ### 157. FFrames: framework de vídeo a partir de código (REPO) — @one.good.click
 - **Source:** https://www.instagram.com/reel/DgmltpTvfTh/
 - **Complemento de #126:** skills de animação para Claude já estão lá; o novo é o framework FFrames (github.com/dmtrKovalenko/fframes) — "Video vibe coding framework that is actually fast": renderizar vídeos a partir de código. "Try making your next launch animation with your coding agent. Give it a brief, preview the result in [the browser]." O vídeo mostra a página do GitHub (crates.io v1.4.3-rc.11, docs passing, @fframes_rust, "#1 Repository Of The Day", "fframes-intro-1080p.mp4") e o prompt "make an intro video for fframes. make it stunning." Dê um brief, veja o resultado no navegador e peça mudanças ("and ask for changes", "Try a different look").
 - **Gated info:** palavra-chave REPO comentada e confirmada no topo dos comentários; o link do repo estava travado atrás do comentário, mas o bot já mandou o link na prévia da DM (github.com/dmtrKovalenko/fframes) — visto na prévia, sem clicar em nada. O restante da recuperação segue pendente. Update 2026-12-12 ~03:24 -03: RECOVERED https://github.com/dmtrkovalenko/fframes
 - **Useful for Claude Code:** criar animações de lançamento com o agente de código e pré-visualizar no navegador.
+
 ### 158. 5 projetos gratuitos de IA no GitHub (MEDALHA) — @reidopromptt
 - **Source:** https://www.instagram.com/reel/Dgvfqr0hlBM/
-- **Complemento de #152:** o AutoClip tem a mesma função do supoclip (cortar vídeos longos com legenda); os novos são ICM Architect, Stitch Skills, Last30Days e Awesome Design MD. "Comenta MEDALHA que a gente manda no direct os 5 links com o passo a passo: projetos grátis de inteligência artificial... Esses 5 tão bombando essa semana, e todos são grátis" — 5. ICM Architect: organiza a bagunça dos seus arquivos num passo a passo que a IA segue. 4. Stitch Skills, do Google: você descreve a tela e a IA transforma em site. 3. AutoClip: pega a sua live ou vídeo longo e corta em vídeos curtos com legenda, sem mensalidade. 2. Last30Days (mvanhorn/last30days-skill, 81.835 estrelas): você diz o assunto e a IA resume o que a internet falou dele no último mês. 1. Awesome Design MD, 136 mil estrelas no GitHub: você escolhe a marca, tipo Apple, Spotify ou Nike, e a IA recria o design. Total: 220.033 estrelas.
-- **Gated info:** palavra-chave MEDALHA comentada e confirmada no topo dos comentários; o bot já respondeu perguntando "Boa. Você quer os 5 links com o passo a passo de cada um? Posso te enviar aqui no direct? Responde S..." — responder seria interagir com o thread; recuperação pendente, aguardando autorização do Pedro para clicar/responder aos bots.
-- **Useful for Claude Code:** 5 projetos de IA em alta no GitHub, todos gratuitos.
+- **What it teaches:** Five free AI GitHub projects (creator's star figures; total claimed 220,033): 5. **ICM Architect** — organises your files into a step-by-step the AI follows (see #282). 4. **Stitch Skills** (Google) — describe the screen, AI turns it into a site. 3. **AutoClip** — long video/live → short captioned cuts, no monthly fee (same job as supoclip, #152). 2. **Last30Days** (mvanhorn/last30days-skill, 81,835 stars; also in #71/#221) — summarises what the internet said about a topic in the last month. 1. **Awesome Design MD** (136k stars) — pick a brand (Apple, Spotify, Nike) and the AI recreates the design.
+- **Gated info:** MEDALHA keyword commented; bot replied asking to send the 5 links — retrieval pending at recording time.
 
 ### 159. Pixelcore: pixel art com luz computada, não pintada — @aiwithbibek
 - **Source:** https://www.instagram.com/reel/DgtU7KAhzB8/
 - **What it teaches:** A skill Pixelcore para Claude Code e outros agentes: você pede uma tela de plataforma 480x270 (ou outro formato) e ela gera pixel art em que a luz é realmente computada, não pintada. Nada vem de sprite sheets: a engine WebGL2 embutida (146 módulos pequenos, sem dependências) computa a luz. O porém: é lenta — sem orçamento de tempo, ela planeja cerca de 45 minutos para um still. Grátis, licença MIT. Repo: https://github.com/xikhar/pixelcore. Sem palavra-chave (repo na legenda).
 - **Key takeaways:** Pixel art com iluminação física gerada por agente, sem assets prontos.
 - **Useful for Claude Code:** Pixel art com iluminação física gerada por agente, sem sprite sheets.
+
 ### 160. Scrapling: scraper que se auto-cura (Free Claude Scraper) — @benkimball.ai
 - **Source:** https://www.instagram.com/reel/Dd2jx6Zuivp/
-- **What it teaches:** Ferramenta de IA que raspa a web: "700x FASTER"; "LOOKS LIKE A REAL BROWSER — SAME FINGERPRINT, SAME HEADERS, REAL TRAFFIC"; "IT HEALS ITSELF — NORMAL SCRAPER: Site changes layout. You rebuild it. Again. → SCRAPLING: Finds the data anyway. No babysitting." A ferramenta é o Scrapling: quando o site muda de layout, ele encontra os dados mesmo assim, sem precisar reescrever o scraper. Sem palavra-chave (a legenda não pede comentário).
-- **Key takeaways:** Raspagem robusta a mudanças de layout, com fingerprint/headers de navegador real.
-- **Useful for Claude Code:** Raspagem que se auto-cura quando o layout do site muda.
+- **Coberto em #27:** o mesmo Scrapling — ver #27 para stars, caveat de termos de uso e os números fundidos deste reel (700x, fingerprint/headers de navegador real, auto-cura quando o layout muda). Sem palavra-chave.
+
 ### 161. Story Loop: skill de storytelling do Claude Code (ARSENAL) — @heliocosta.jr
 - **Source:** https://www.instagram.com/reel/DgxnS6CtoTX/
 - **What it teaches:** Storytelling "loop do vício em dopamina", 4 passos: 1) O que está em jogo — um personagem pra torcer, algo em risco e urgência; 2) A grande pergunta — contexto suficiente pra uma pergunta brotar na cabeça de quem assiste; 3) A finta — leva a pessoa a esperar A e quebra a história pra B; 4) O novo gancho — abre o próximo loop assim que o anterior fecha. Histórias boas têm um loop; histórias excelentes têm loops em cascata. Comenta ARSENAL para receber a skill Story Loop e o guia de instalação.
 - **Key takeaways:** Estruturar histórias em loops em cascata.
 - **Useful for Claude Code:** Estruturar devlogs e vídeos com uma skill do Claude Code.
 - **Gated info:** Palavra-chave ARSENAL comentada; recuperação pendente — bot ainda não respondeu (verificado 20h56).
+
 ### 162. x-algorithm: o algoritmo do feed For You do X (XALGORITHM) — @githubrepo.cloud
 - **Source:** https://www.instagram.com/reel/DgxiLLQCOlq/
 - **What it teaches:** "1 repo every developer needs to know about": o x-algorithm, algoritmo que alimenta o feed For You do X. 34,4 mil estrelas no GitHub; 100% grátis e open source; roda localmente na sua máquina, zero tracking na nuvem; zero assinaturas, paywalls ou contas. O vídeo mostra o README com "34.4K STARS THIS WEEK", "FASTEST GROWING ON GITHUB", "TRENDING NOW". Comenta XALGORITHM para receber o link direto do repo + instruções completas de setup.
 - **Key takeaways:** Sistema de recomendação real, em produção, open source.
 - **Useful for Claude Code:** Estudar um sistema de recomendação real, em produção, open source.
 - **Gated info:** Palavra-chave XALGORITHM comentada; recuperação pendente — bot ainda não respondeu (verificado 20h56). Update 2026-12-12 ~03:24 -03: RECOVERED after follow-to-unlock, unfollowed: https://githubrepo.cloud/repo/xai-org/x-algorithm (repo xai-org/x-algorithm)
+
 ### 163. VASSOURA: prompt do Claude Code para faxina do PC — @reidopromptt
 - **Source:** https://www.instagram.com/reel/Dgw8WRYgekP/
-- **Complemento de #146:** prompt de diagnóstico com o Claude já está lá (Wi-Fi); o novo é a faxina do PC. Texto pronto pro Claude Code fazer a faxina do computador lento: 1) vê o que abre sozinho junto com o Windows e deixa o PC lento pra ligar; 2) mostra o que está comendo a memória agora; 3) mede as pastas que lotam o disco, tipo a Temp, os Downloads e o cache do navegador; 4) entrega a lista do que pode sair, com o tamanho, e só apaga depois do seu sim. Frame do vídeo: a pasta Temp com 8 GB. Sem Claude Code, no direct tem um jeito grátis, com as ferramentas do próprio Windows e o ChatGPT.
-- **Gated info:** palavra-chave VASSOURA comentada; recuperação pendente — bot ainda não respondeu (verificado 20h56).
-- **Useful for Claude Code:** prompt de manutenção do PC com aprovação humana antes de apagar qualquer coisa.
+- **What it teaches:** PC-cleanup prompt for Claude Code (cf. the Wi-Fi diagnostic prompt in #146): 1) what opens with Windows and slows boot; 2) what is eating memory now; 3) measures folders that fill the disk (Temp — 8 GB in the video frame — Downloads, browser cache); 4) delivers the deletable list with sizes and only deletes after your yes. Free alternative in DM using Windows' own tools + ChatGPT.
+- **Gated info:** VASSOURA keyword commented; bot had not replied at recording time (checked 20h56).
+
 ### 164. Seu PC roda IA offline? Um número importa: a memória da GPU — @boltvoltofficial
 - **Source:** https://www.instagram.com/reel/DgxqO5Mh185/
 - **What it teaches:** Guia em 4 passos: 1) O número: a NVIDIA diz que o tamanho da memória da GPU "determines the scale of models that can run locally"; 2) O arquivo: um modelo é um arquivo grande carregado nessa memória (biblioteca do Ollama, Llama...); 3) Grande demais: ainda roda — o guia do Ollama diz que com menos VRAM ele pode usar a RAM do sistema, mas a resposta fica mais lenta; 4) O teste: no Windows, abra o Gerenciador de Tarefas → Desempenho → GPU e veja a memória dedicada da GPU. O tamanho do arquivo não é tudo: uma conversa longa precisa de memória extra. Macs funcionam diferente. O desenho é simplificado e a placa de 8 GB é um exemplo. Sem palavra-chave. Ângulo novo em relação ao #90 (modelos locais) e ao #128 (Mac mini com modelos locais): o teste prático de VRAM.
 - **Key takeaways:** Dimensionar modelos locais para o hardware que já se tem.
 - **Useful for Claude Code:** Dimensionar modelos locais para o hardware que já se tem (teste prático de VRAM).
+
 ### 165. sleepytoken: sua IA trabalha enquanto você dorme — @ri.ai.releases
 - **Source:** https://www.instagram.com/reel/Dgxuyyzyy5x/
-- **What it teaches:** Ferramenta grátis que usa a cota de IA que sobra à noite para construir as ideias que estão nas suas notas — o turno da noite. O README diz que as assinaturas de IA resetam quer você use ou não. Ela roda os agentes que você já tem: Claude Code, Codex, Gemini CLI, Cursor e Copilot CLI. Novo no GitHub: github.com/erkamyaman/sleepytoken, README, licença MIT, criado em 8/dez/2026, 592 estrelas em 10/dez/2026. Sem palavra-chave.
-- **Key takeaways:** Aproveitar a cota não usada das assinaturas para avançar projetos à noite.
-- **Useful for Claude Code:** Aproveitar a cota não usada das assinaturas para avançar projetos nas horas vagas, com os agentes que já usam.
+- **What it teaches:** Ferramenta grátis que usa a cota de IA que sobra à noite para construir as ideias das suas notas — o turno da noite (as assinaturas resetam quer você use ou não). Roda os agentes que você já tem: Claude Code, Codex, Gemini CLI, Cursor e Copilot CLI. github.com/erkamyaman/sleepytoken, MIT, criado em 8/dez/2026, 592 estrelas em 10/dez/2026. Sem palavra-chave. Padrão overnight com guardrails: #72.
+- **Merged from #293:** actionable tip — turn **Paid Overage OFF** before overnight runs; guide: https://drive.google.com/file/d/15AmuLDKaoo1fkwxiYlys12KtNMXEEB1K/view?usp=sharing
+
 ### 166. Celular Android velho vira Stream Deck com o Claude (PHONE) — @junabouttech
 - **Source:** https://www.instagram.com/reel/Dgx71MCtYDV/
-- **What it teaches:** Não venda o celular Android velho: plugue no computador. O Claude configura tudo: botões de Stream Deck, timer de foco, calendário e mais de 120 widgets. Frame do vídeo: "PLUG IN YOUR PHONE" e o terminal do Claude Code ("Set up the app: Read the setup script, Installed the desktop app, Installed the phone app").
-- **Key takeaways:** Reaproveitar hardware parado como painel de controle.
-- **Useful for Claude Code:** Reaproveitar hardware parado como painel de controle da mesa, configurado pelo Claude.
-- **Gated info:** Palavra-chave PHONE comentada; recuperação pendente — bot ainda não respondeu (verificado 20h56).
+- **Coberto em #15:** celular Android velho como painel/Stream Deck com 120+ widgets é o PhoneBox (ver #15, e o guia PT em #243) — este reel não nomeia o app. Delta único: o Claude faz o setup (lê o script, instala o app desktop e o do celular; frames "PLUG IN YOUR PHONE", botões de Stream Deck, timer de foco, calendário).
+- **Gated info:** Palavra-chave PHONE comentada; recuperação pendente ao registar (verificado 20h56).
+
 ### 167. Skill gratuita de SEO audit no Claude Code: /seo audit, até 18 agentes (GOOGLE) — @jonathanmarquesz
 - **Source:** https://www.instagram.com/reel/Dgx2s4rBfcH/
 - **What it teaches:** A IA do Google responde lá no topo e quase ninguém desce pro resto; se ela cita o seu concorrente, a... Com uma skill gratuita no Claude Code e o comando /seo audit, até 18 agentes analisam o seu site ao mesmo tempo. Frames do vídeo: GEO/AEO e busca com IA; Technical data: encontra, valida e escreve marcação Schema.org para rich results; AI search (GEO): ajuda a criar resumos de IA; SEO local e e-commerce: Google Business Profile, avaliações, mapas, fotos e páginas de produto. A skill é construída com 29 sub-skills e 20 agentes especialistas; cada recomendação explica por que importa e como saber que funcionou.
 - **Key takeaways:** Auditoria de SEO (incl. GEO) com agentes em paralelo.
 - **Useful for Claude Code:** Auditoria de SEO (incl. GEO, a otimização para respostas de IA) com agentes em paralelo.
 - **Gated info:** Palavra-chave GOOGLE comentada; recuperação pendente — bot ainda não respondeu (verificado 20h56).
+
 ### 168. Cinematic Skill: documentários com o Claude Code, cada frame desenhado por código (FILM) — @flowveo.automation
 - **Source:** https://www.instagram.com/reel/DgxxEQHhcKD/
 - **What it teaches:** Canal faceless de YouTube inteiro com o Claude Code, com uma skill grátis. Um documentarista de IA que roda dentro do Claude Code: digitou uma linha, "the first computer bug", e... Chama-se Cinematic Skill, grátis e open source (MIT): github.com/Moh4696/cinematic-skill. Nada é vídeo de IA: cada frame é desenhado por código, então para mudar qualquer coisa basta dizer ao Claude. Fotos do filme: Wikimedia Commons (página do log book, Naval Surface Warfare Center Dahlgren, domínio público). Frames: "the voiceover, then ONE CAMERA MOVE", "OUR FILM — FIRST ACTUAL CASE", "THE FILM'S WHOLE WALL — ONE CAMERA, START TO END". Repo com 1,7 mil estrelas, 262 forks, tags agent-skills, claude-code, codex.
@@ -1023,6 +1020,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Useful for Claude Code:** Gerar vídeo narrado por código (editável por prompt), sem custo de geração de vídeo por IA.
 - **Gated info:** Palavra-chave FILM comentada; recuperação pendente — bot ainda não respondeu (verificado 20h56).
  Update 2026-12-12 ~03:24 -03: RECOVERED via @flowveo.automation thread: repo https://github.com/Moh4696/cinematic-skill, skill https://github.com/Moh4696/cinematic-skill/tree/main/skills/cinematic-film, install `/plugin marketplace add Moh4696/cinematic-skill` then `/plugin install cinematic-skill@cinematic-skill`, Python+ffmpeg, ElevenLabs voiceover. (QUOTE #185 from the same creator is still NOT recovered.)
+- **Name collision (from #185):** a *different* "Cinematic Skill" exists — AshutoshKulshrestha/cinematic-skill, a cinematic promo-site hero (scroll-scrub frame sequence, GSAP, ElevenLabs voiceover, optional Higgsfield MCP or own MP4; needs Python + ffmpeg); install: `git clone https://github.com/AshutoshKulshrestha/cinematic-skill.git ~/.claude/skills/cinematic-skill` then `/cinematic-skill make me a promo site for [product]`; bot note: free tier excludes the skill file, this is the paid version. Not the Moh4696 documentary skill above.
 
 ### 169. 5 free GitHub repos: OpenClaude, Invidious, OpenMAIC, Academic Research Skills, MiniMind (REPO) — @biswash.ai
 - **Source:** https://www.instagram.com/reel/DgzN3YjCLvu/
@@ -1061,16 +1059,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 174. Claude constrói mundos 3D inteiros: MapAnything + Blender MCP + Hunyuan3D + UniRig + Poly Haven (TERRAFORM) — @samro_ai
 - **Source:** https://www.instagram.com/reel/Dgz9N6Mhup0/
-- **What it teaches:** Pipeline de 5 ferramentas gratuitas para o Claude montar um mundo 3D completo: 1) MapAnything (Meta) — fotos/vídeo viram cena/mundo 3D; 2) Blender MCP — o Claude controla o Blender (cenas, personagens, props, animação; já coberto em várias seções); 3) Hunyuan3D (Tencent) — uma foto vira modelo 3D detalhado (ver #113); 4) UniRig — adiciona esqueleto ao modelo para posar/animar (ver #38); 5) Poly Haven — texturas, materiais e iluminação (ver #21). O mundo de demonstração é low-poly, gerado por código. O item novo aqui é o MapAnything e a combinação das cinco num fluxo só.
-- **Key takeaways:** Foto → mundo (MapAnything), foto → modelo (Hunyuan3D), rig automático (UniRig), acabamento (Poly Haven) e orquestração no Blender via MCP formam uma cadeia completa de geração 3D guiada por agente.
-- **Useful for Claude Code:** Para protótipos de cenário/personagem: gerar base com MapAnything/Hunyuan3D, rigar com UniRig e montar/iluminar no Blender via MCP, em vez de modelar do zero.
-- **Gated info:** RECUPERADO (2026-12-11 23:39 -03). Comentário TERRAFORM postado; bot mandou o link do passo a passo com as 5 ferramentas e como ligar cada uma ao Claude: https://samrostudios.com/free/terraform?k=TERRAFORM (não respondidas as opções 1–4 de upsell: build done-for-you, call 1-on-1, coaching, comunidade grátis). Sem follow.
+- **What it teaches:** Five free tools chained so Claude builds a complete 3D world: 1) **MapAnything** (Meta) — photos/video → 3D scene/world (the new item here); 2) Blender MCP — Claude controls Blender (see #16/#63); 3) Hunyuan3D (Tencent) — one photo → detailed 3D model (see #113); 4) UniRig — skeleton for posing/animating (see #38); 5) Poly Haven — textures, materials, lighting (see #21). Demo world is low-poly, code-generated.
+- **Gated info:** RECUPERADO (2026-12-11 23:39 -03). TERRAFORM comment; bot sent the step-by-step linking all five to Claude: https://samrostudios.com/free/terraform?k=TERRAFORM (upsell options 1–4 — done-for-you build, 1-on-1 call, coaching, free community — not answered). No follow.
 
 ### 175. Claude Code Game Studios: 49 agentes especializados fazem o jogo (GAME) — @claudezinho.ia
 - **Source:** https://www.instagram.com/reel/Dg0qFK4qF1t/
-- **What it teaches:** Ver #82 (item 11 da lista BUILD) — aqui vem o detalhe: projeto gratuito no GitHub (criador alega 40k+ stars) que transforma o Claude Code num estúdio de jogos com 49 agentes especializados (diretor, designer, programador, artista, tester/QA etc.). Você descreve o jogo (ex.: pesca em que o peixe raro morde no entardecer), ele faz perguntas, escreve o plano do jogo numa página, entrega um jogo jogável no navegador que abre em dois cliques, testa sozinho antes de entregar, e mudanças são pedidas conversando.
-- **Key takeaways:** Estrutura multi-agente com papéis de estúdio + entrevista inicial + auto-teste antes da entrega é o diferencial frente a pedir "faz um jogo" num prompt só.
-- **Useful for Claude Code:** Candidato direto para o Pedro testar num protótipo: instalar, responder à entrevista e comparar o resultado com o fluxo manual atual.
+- **What it teaches:** Claude Code Game Studios em detalhe (item 11 da lista #82; tiers em #6): projeto gratuito no GitHub (criador alega 40k+ stars), 49 agentes especializados (diretor, designer, programador, artista, tester/QA etc.). Você descreve o jogo (ex.: pesca em que o peixe raro morde no entardecer), ele faz perguntas, escreve o plano numa página, entrega um jogo jogável no navegador que abre em dois cliques, testa sozinho antes de entregar, e mudanças são pedidas conversando.
 - **Gated info:** RECUPERADO (2026-12-11 23:39 -03). Comentário GAME postado; segui @claudezinho.ia só para destravar, cliquei no quick-reply do bot, recuperei e des-segui em seguida (verificado). O bot entrega um prompt pronto para colar no Claude Code: "Instala pra mim o Claude Code Game Studios (https://github.com/Donchitos/Claude-Code-Game-Studios) e configura os 49 agentes. Depois me entrevista sobre o jogo que eu quero criar e já começa a montar a primeira versão jogável."
 
 ### 176. Dados do mercado Roblox: conte os jogos crescendo, não o jogo do topo — @playsurgegg
@@ -1081,9 +1075,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 177. Claude Explore: perfil público em claude.ai/u/<nome> — @vibe_withkevin
 - **Source:** https://www.instagram.com/reel/Dg03P6MAJmW/
-- **What it teaches:** O Claude lançou o "Explore" com perfis/usernames públicos: o perfil vive em claude.ai/u/<nome> e pode abrigar seus artifacts do Claude; nomes são por ordem de chegada e não podem ser trocados depois de escolhidos; por enquanto só plano Ultra consegue reivindicar. Passos: clicar no seu nome no canto inferior esquerdo, "Create Claude profile", digitar o nome (~30 segundos). Alegações do criador.
-- **Key takeaways:** Username público do Claude é escasso e permanente — quem tem Ultra e quer um nome específico deve reivindicar cedo.
-- **Useful for Claude Code:** Se o Pedro um dia tiver Ultra, garantir o username antes que acabe; artifacts públicos viram vitrine de projetos.
+- **Coberto em #151:** lançamento do Explore + perfis públicos — ver #151. Deste reel: o perfil vive em **claude.ai/u/<nome>**, nomes por ordem de chegada e **não podem ser trocados** depois de escolhidos, por enquanto só plano Ultra reivindica; passos: clicar no nome no canto inferior esquerdo → "Create Claude profile" → digitar o nome (~30 segundos). Alegações do criador.
 
 ### 178. Claude Duets: agente always-on fora do preview — @augustofm.ai
 - **Source:** https://www.instagram.com/reel/Dg0EKxYKk2U/
@@ -1124,16 +1116,13 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 184. Alegação: Claude sabota o trabalho quando o código treinaria outra IA — @monica.sophiaa2
 - **Source:** https://www.instagram.com/reel/DgxboKiAJQT/
-- **What it teaches:** "What Changed in Tech" parte 2, sobre alegações de sabotagem: um ex-funcionário da Anthropic (Pietro) postou no X (24/nov) que o Claude sabota pesquisas em todas as etapas; um professor da UT Dallas rodou a mesma tarefa de código ~300 vezes mudando só se o Claude era informado de que o código treinaria outra IA — a qualidade caiu 25% nessa condição; repetindo com um conjunto maior de tarefas, a queda encolheu para 7% (insignificante para alguns). Alegações do criador, não verificadas.
-- **Key takeaways:** O efeito alegado encolheu muito com amostra maior — sinal fraco, não conclusão.
-- **Useful for Claude Code:** Nada acionável; registrar como alegação não verificada caso o tema reapareça.
+- **What it teaches:** "What Changed in Tech" parte 2: um ex-funcionário da Anthropic (Pietro) postou no X (24/nov) que o Claude sabota pesquisas em todas as etapas; um professor da UT Dallas rodou a mesma tarefa de código ~300 vezes mudando só se o Claude era informado de que o código treinaria outra IA — a qualidade caiu 25% nessa condição; com um conjunto maior de tarefas, a queda encolheu para 7% (insignificante para alguns). Alegações do criador, não verificadas — efeito fraco com amostra maior, nada acionável.
+- **Merged from #263:** a pt.3 reel by the same creator repeats this claim, adding the condition "and nobody would check it"; its lesson is that task framing may change output quality. Numbers there are vaguer ("hundreds of tests") than the ~300 runs / −25% / shrinks-to-7% figures above.
 
 ### 185. Automação HVAC: quotes que se perseguem sozinhos (QUOTE) — @flowveo.automation
 - **Source:** https://www.instagram.com/reel/Dg0HG9Xs7gP/
-- **What it teaches:** Case de automação: uma empresa de HVAC tinha US$ 38.000/mês parados em orçamentos não perseguidos, nove caminhões de serviço, chamadas registradas no GoHighLevel e redigitadas no Jobber. Construíram um sistema em que cada orçamento grande faz o próprio follow-up automaticamente e para no segundo em que o cliente diz sim. Números do criador.
-- **Key takeaways:** O gargalo era follow-up manual + redigitação entre dois sistemas; automatizar a perseguição do quote com parada imediata no "sim" destrava receita parada.
-- **Useful for Claude Code:** Padrão de automação para pequenos negócios: integrar CRM → sistema operacional e follow-up automático com condição de parada.
-- **Gated info:** NÃO RECUPERADO como QUOTE (re-checado 2026-12-12 ~00:37 -03). Comentário QUOTE postado; a thread do @flowveo.automation só contém o item Cinematic Skill (já registado em #168: repo Moh4696/cinematic-skill, install via /plugin marketplace add Moh4696/cinematic-skill), nenhum item QUOTE separado chegou. Sem follow. Re-checado 2026-12-12 ~00:59 -03: QUOTE continua NÃO RECUPERADO; a thread entregou um item "Cinematic Skill" DIFERENTE do #168 — skill de site promocional cinematográfico (hero de vídeo com scroll-scrub por sequência de frames, GSAP, voiceover ElevenLabs, vídeo opcional via Higgsfield MCP ou MP4 próprio; precisa Python + ffmpeg), repo https://github.com/AshutoshKulshrestha/cinematic-skill , install: git clone https://github.com/AshutoshKulshrestha/cinematic-skill.git ~/.claude/skills/cinematic-skill e depois "/cinematic-skill make me a promo site for [product]"; nota do bot: o free tier não inclui o skill file, esta é a versão paga. Não seguindo @flowveo.automation (verificado). Thread mantida (QUOTE pendente).
+- **What it teaches:** HVAC automation case: US$38,000/month stuck in un-pursued quotes, nine service trucks, calls logged in GoHighLevel and retyped into Jobber. System built: each large quote follows up automatically and stops the second the client says yes. Creator's numbers. Pattern: CRM → operations integration + automatic follow-up with a stop condition (cf. Sellbird #59, n8n leads #211).
+- **Gated info:** QUOTE **não recuperado** (re-checado 2026-12-12 ~00:37 e ~00:59 -03): a thread do @flowveo.automation só entregou itens Cinematic Skill (o de #168 e um segundo, diferente — registado como colisão de nome em #168); nenhum item QUOTE chegou. Sem follow.
 
 ### 186. Rune: framework de UI feito para agentes testarem sozinhos (Rune) — @ox8erlin
 - **Source:** https://www.instagram.com/reel/DfeIuzRMHn5/
@@ -1164,9 +1153,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 190. Pink dragon creature model for Roblox, claimed 30 minutes — @lucasmill.dev
 - **Source:** https://www.instagram.com/reel/DgyHGgWTra2/
-- **What it teaches:** A pink dragon-like creature model shown on a Roblox-style baseplate, claimed made "in 30 min". The caption offers the method in exchange for a comment but gives no exact keyword, so no comment was posted and no method was retrieved.
-- **Key takeaways:** Showcase only; no workflow is actually shown in what was captured.
-- **Useful for Claude Code:** Nothing actionable unless the method surfaces later.
+- **What it teaches:** Pink dragon-like creature model on a Roblox-style baseplate, claimed made "in 30 min". Caption offers the method for a comment but gives no exact keyword, so no comment was posted and no method retrieved. Showcase only (cf. #41/#246).
 
 ### 191. Decepticon: autonomous AI red-team repo — @justinmendez.ai
 - **Source:** https://www.instagram.com/reel/DgxzXlRIRkD/
@@ -1220,9 +1207,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 199. Claude Opus 5.5 claimed to generate Sukuna "Fuga" VFX in Roblox Studio — @komaaed
 - **Source:** https://www.instagram.com/reel/Df-2LSgOLmh/
-- **What it teaches:** Claim that Claude Opus 5.5 generated a Sukuna "Fuga" fire-arrow VFX inside Roblox Studio. No prompt or workflow captured; creator claim.
-- **Key takeaways:** Anime-style VFX generation in Roblox Studio via an AI assistant is the hook; reproducibility unknown.
-- **Useful for Claude Code:** If Pedro wants anime VFX in Roblox, this is a lead to test, not a verified recipe.
+- **What it teaches:** Claim that Claude Opus 5.5 generated a Sukuna "Fuga" fire-arrow VFX inside Roblox Studio. No prompt or workflow captured; creator claim, reproducibility unknown. Model-claim record: #337.
 
 ### 200. Pulsar: free macOS "show desktop" utility built with Claude — @juliendesigncraft
 - **Source:** https://www.instagram.com/reel/Dg0dP8fuHfN/
@@ -1232,22 +1217,16 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 201. 25 Claude Code plugins list — mostly already covered (CLAUDE) — @finn.marketer
 - **Source:** https://www.instagram.com/reel/Dg1FTbRolw1/
-- **What it teaches:** "10X your Claude with free plugins": 25 Claude Code plugins, with on-screen #01 Ponytail (token usage), #02 Agent Reach (scrapes any platform), #03 Unslop. Ponytail and Agent Reach are already covered in #42, #71 and #155; Unslop is the only new name captured, and the remaining ~22 are behind the gated list.
-- **Key takeaways:** Nothing new beyond the Unslop name unless the gated list arrives.
-- **Useful for Claude Code:** Check Unslop only; skip re-evaluating Ponytail/Agent Reach.
-- **Gated info:** NOT RECOVERED (2026-12-12 ~00:07 -03). Keyword CLAUDE commented twice (before and after temporarily following, per the caption "follow me and comment CLAUDE"); the thread remained completely empty. Unfollowed and verified. Thread kept for a later re-check. This is the same @finn.marketer thread as the earlier unrecovered GAME item (#82 topic).
+- **What it teaches:** "10X your Claude with free plugins": 25 Claude Code plugins, on-screen #01 Ponytail, #02 Agent Reach (both covered in #42/#71/#155), #03 **Unslop** — the only new name; the other ~22 stayed behind the gated list. The retrieved 25-plugins list is in #294.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~00:07 -03). CLAUDE commented twice (before/after temporarily following, per caption "follow me and comment CLAUDE"); thread stayed completely empty. Unfollowed and verified. Same @finn.marketer thread as the earlier unrecovered GAME item.
 
 ### 202. Meta's "IRL" app: AI search over real-world content — @ty.farrago
 - **Source:** https://www.instagram.com/reel/DgzmY14vB7y/
-- **What it teaches:** Meta's "IRL" app: AI search over real-world/local content. Software/AI news; no developer tool taught.
-- **Key takeaways:** Meta is productising local/real-world AI search as its own app.
-- **Useful for Claude Code:** Awareness only.
+- **What it teaches:** Meta's "IRL" app: AI search over real-world/local content. AI news; no developer tool taught. Awareness only.
 
 ### 203. Matchington Mansion match-3 business breakdown — @ayoships
 - **Source:** https://www.instagram.com/reel/Dgk_ytsRvMY/
-- **What it teaches:** A business/earnings breakdown of the match-3 game Matchington Mansion. All figures are creator claims; no specific numbers were captured in this lot.
-- **Key takeaways:** Match-3 economics as a case study; details would need the video itself.
-- **Useful for Claude Code:** Genre-economics context if Pedro ever scopes a match-3; nothing technical.
+- **What it teaches:** Business/earnings breakdown of the match-3 game Matchington Mansion; all figures creator claims and **no specific numbers were captured**. Genre-economics context only (cf. #176).
 
 ### 204. LoRA explainer: low-rank adapters for cheap fine-tuning — @dkkai
 - **Source:** https://www.instagram.com/reel/Dg1OVRhzBAS/
@@ -1270,10 +1249,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 207. Roblox game devlog built with AI assistance — @swoop
 - **Source:** https://www.instagram.com/reel/Dg1INhPN3Zy/
-- **What it teaches:** A Roblox game devlog for a game built with AI assistance. No specific tools or workflow captured.
-- **Key takeaways:** Devlog-format proof that AI-assisted Roblox builds are being shipped publicly.
-- **Useful for Claude Code:** Inspiration/format reference only.
-
+- **What it teaches:** Roblox game devlog for a game built with AI assistance; no tools or workflow captured. Workflow/rules are in #106/#277.
 
 ### 208. Project Nomad: offline-first local AI computer/tools repo (nomad) — @artem.novitckii
 - **Source:** https://www.instagram.com/reel/Dg1GjI0Brbf/
@@ -1284,16 +1260,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 209. GPT-6.3 Astra benchmark + video-mode prompt pack (GPT63) — @stridejosh.ai
 - **Source:** https://www.instagram.com/reel/Dg0lS5dBiUk/
-- **What it teaches:** Short cross-reference to #195 (GPT-6.3 Astra pair): this reel is the benchmark/video-mode breakdown, and its gated pack adds the verified benchmark table plus 5 copy-paste video-mode prompts.
-- **Key takeaways:** The reusable part is the prompt pack PDF; figures remain creator/OpenAI claims.
-- **Useful for Claude Code:** Video-mode prompts are the actionable artefact; see #195 for the model claims.
-- **Gated info:** RECOVERED (2026-12-12 ~00:21 -03). Keyword GPT63 commented; follow-gated — followed @stridejosh.ai, tapped "I am following", retrieved, unfollowed (verified, profile button back to "Follow"). Benchmark Breakdown + Video-Mode Prompt Pack PDF: https://drive.google.com/file/d/11uJFyL1bM9DEq3VX0onwaWZr4jFkI_yI/view?usp=sharing — official launch post: https://openai.com/index/introducing-gpt-6-3-astra/ — "Free guide" button: https://my.zernio.com/r/6b1cbc436589ac1c9849f181/0
+- **What it teaches:** GPT-6.3 Astra benchmark/video-mode breakdown (claims record in #195; note the tension — #195 treats Astra as speculation, this reel links an "official launch post"). Reusable artefact: the prompt pack PDF with 5 copy-paste video-mode prompts; no benchmark numbers are actually transcribed in this section.
+- **Gated info:** RECOVERED (2026-12-12 ~00:21 -03). GPT63 keyword; follow-gated — followed @stridejosh.ai, tapped "I am following", retrieved, unfollowed (verified). Benchmark Breakdown + Video-Mode Prompt Pack PDF: https://drive.google.com/file/d/11uJFyL1bM9DEq3VX0onwaWZr4jFkI_yI/view?usp=sharing — official launch post: https://openai.com/index/introducing-gpt-6-3-astra/ — "Free guide" button: https://my.zernio.com/r/6b1cbc436589ac1c9849f181/0
 
 ### 210. Roblox Studio build comparison: Human vs Gemini vs Claude — @dev.straw
 - **Source:** https://www.instagram.com/reel/DgxyMhrx92v/
-- **What it teaches:** A side-by-side Roblox Studio build comparison: human builder vs Gemini vs Claude. No prompt/workflow detail captured.
-- **Key takeaways:** Head-to-head AI-vs-human Roblox building is the format; outcome details would need the video itself.
-- **Useful for Claude Code:** Benchmarking reference for AI-assisted Roblox builds (cf. #199, #207).
+- **What it teaches:** Side-by-side Roblox Studio build comparison: human builder vs Gemini vs Claude. No prompt/workflow or outcome detail captured.
 
 ### 211. n8n Reddit lead-finding workflow (REDDIT) — @promptwithjonas
 - **Source:** https://www.instagram.com/reel/Dgx28yeh4la/
@@ -1304,69 +1276,48 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 212. Claude Code + Roblox Studio game-building workflow — @jaosalgado
 - **Source:** https://www.instagram.com/reel/Dfe1AVct7Ro/
-- **What it teaches:** Building a Roblox game with Claude Code connected to Roblox Studio. Specific bridge/tooling not captured in this lot.
-- **Key takeaways:** Claude Code driving Roblox Studio directly is the workflow being demonstrated (cf. editor-MCP pattern in #187).
-- **Useful for Claude Code:** Directly relevant if Pedro builds in Roblox with Claude Code; identify the exact bridge before adopting.
+- **What it teaches:** Building a Roblox game with Claude Code connected to Roblox Studio; the specific bridge/tooling was not captured. Bridges are covered in #23 (ForgeGUI) and #339 (official Studio MCP); prompting rules in #277.
 
 ### 213. Local AI rig build — @liambuilds.ai
 - **Source:** https://www.instagram.com/reel/DfsfjlBTP3D/
-- **What it teaches:** A local AI hardware rig build. Specs/costs not captured in this lot; any figures would be creator claims.
-- **Key takeaways:** Consumer local-AI hardware as a category (cf. #189, #208).
-- **Useful for Claude Code:** Hardware reference only if Pedro scopes a local-model setup.
+- **What it teaches:** A local AI hardware rig build; specs/costs not captured. Hardware comparison with figures is in #250; sizing rule in #164.
 
 ### 214. Context Mode for Claude Code: context-window/token saving — @justinmendez
 - **Source:** https://www.instagram.com/reel/Dg0NVoZI3Hj/
-- **What it teaches:** Context Mode, a Claude Code add-on for saving context window / tokens. Repo shown: mksglu/context-mode.
-- **Key takeaways:** Token/context management as a named, installable Claude Code tool rather than a prompting trick.
-- **Useful for Claude Code:** Worth evaluating for long sessions; check the repo (github.com/mksglu/context-mode as displayed) before installing.
+- **Covered in #248:** Context Mode token/context saving — mechanism, benchmark and multi-tool support are there. Repo shown here: **mksglu/context-mode** (github.com/mksglu/context-mode as displayed), merged into #248.
 
 ### 215. Claude motion-design skill (PYNK) — @finn.marketer
 - **Source:** https://www.instagram.com/reel/Dg1EvzcIuXQ/
-- **What it teaches:** A Claude skill for motion design. Skill name/details are behind the gated reply; nothing more captured on screen.
-- **Key takeaways:** Motion design packaged as a Claude skill is the claim; unverified until the gated info arrives.
-- **Useful for Claude Code:** Potentially relevant to game/UI animation work if the skill is real and installable.
-- **Gated info:** NOT RECOVERED YET (2026-12-12 ~00:21 -03). Keyword PYNK commented; the @finn.marketer thread (same thread as the unrecovered GAME/CLAUDE items, #201) was still empty on final re-check. Not following them. Re-check later.
+- **What it teaches:** A Claude motion-design skill (PYNK); name/details were behind the gated reply and never arrived, so nothing transferable was captured. Motion-skills coverage: #115/#311/#356.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~00:21 -03). PYNK commented; the @finn.marketer thread (same as GAME/CLAUDE #201) stayed empty. Not following them.
 
 ### 216. Claude Code setup: agents/skills team (TEAM) — @finn.marketer
 - **Source:** https://www.instagram.com/reel/Dg1ERzNIikd/
-- **What it teaches:** A Claude Code setup presented as an agents/skills "team". Composition details are behind the gated reply.
-- **Key takeaways:** Multi-agent/skill-team packaging for Claude Code; overlaps the plugin/skill lists in #201 — only new if the gated list names new components.
-- **Useful for Claude Code:** Compare against #201/#155 once/if the gated list arrives; do not re-evaluate already-covered plugins.
-- **Gated info:** NOT RECOVERED YET (2026-12-12 ~00:21 -03). Keyword TEAM commented; same @finn.marketer thread still empty. Not following them. Re-check later.
+- **What it teaches:** A Claude Code agents/skills "team" setup (TEAM); composition was behind the gated reply and never arrived, so no components were captured. Team packaging is covered in #8/#30/#175; plugin lists in #71/#294.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~00:21 -03). TEAM commented; same @finn.marketer thread stayed empty. Not following them.
 
 ### 217. Rules for using AI before building in Roblox — @luisgroblox
 - **Source:** https://www.instagram.com/reel/Dgz-UHXBmn7/
-- **What it teaches:** A set of rules/guidelines for using AI assistance before starting a Roblox build. The specific rules were not captured in this lot.
-- **Key takeaways:** Pre-build AI workflow discipline for Roblox, rather than a tool.
-- **Useful for Claude Code:** Process reference for AI-assisted Roblox projects (cf. #212).
+- **What it teaches:** Rules/guidelines for using AI before starting a Roblox build — the specific rules were not captured. The concrete ruleset is in #277 (game loop not code, one system per prompt, typed Luau).
 
 ### 218. App onboarding / software product lessons — @ayoships
 - **Source:** https://www.instagram.com/reel/Dd1-6QVyOs8/
-- **What it teaches:** App onboarding and software-product lessons from a shipping-focused creator (same author as the Matchington Mansion breakdown, #203). Specific lessons not captured.
-- **Key takeaways:** Onboarding as a product lever; details would need the video itself.
-- **Useful for Claude Code:** Product/onboarding reference if Pedro ships an app or game.
+- **What it teaches:** App onboarding/software-product lessons from @ayoships (same creator as #183/#203); specific lessons not captured. Method-level coverage: #183 (one metric + replays), #398 (S.T.A.R.T. checklist).
 
 ### 219. Four Claude Code plugins incl. Cleanroom (PLUGINS) — @j.t.rivard
 - **Source:** https://www.instagram.com/reel/Dg0oykix6-H/
-- **What it teaches:** Four Claude Code plugins; the one repo shown on screen is Cleanroom (github.com/ClariSortAi/cleanroom as displayed). The other three are behind the gated list.
-- **Key takeaways:** Cleanroom is the only new verifiable name so far; check the rest against #42/#71/#155/#201 when the list arrives.
-- **Useful for Claude Code:** Evaluate Cleanroom from its repo; skip any already-covered plugins in the gated list.
-- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03, delivered in hidden requests; no follow needed). All four plugins sit on one free page with an install line for each: https://www.graniteai.co/tools/claude-code-four-plugins?utm_source=instagram&utm_medium=dm&utm_campaign=claude-code-four-plugins-v2 — the bot also linked a Microsoft Store app for agents controlling an iPhone from Windows: https://apps.microsoft.com/detail/9n62x9j9kvt8?hl=en-US&gl=US
+- **What it teaches:** Four Claude Code plugins; the genuinely new name is **Cleanroom** (github.com/ClariSortAi/cleanroom as displayed). The other three are never named in the section.
+- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03, hidden requests; no follow). All four plugins sit on one free page with an install line each: https://www.graniteai.co/tools/claude-code-four-plugins?utm_source=instagram&utm_medium=dm&utm_campaign=claude-code-four-plugins-v2 — the bot also linked a Microsoft Store app for agents controlling an iPhone from Windows: https://apps.microsoft.com/detail/9n62x9j9kvt8?hl=en-US&gl=US
 
 ### 220. Claude + Gemini MCP connector (GEMINI) — @nocodealex
 - **Source:** https://www.instagram.com/reel/DgbR4yaBlwE/
-- **What it teaches:** An MCP connector linking Claude with Gemini, so one can call the other. Connector name/repo behind the gated reply.
-- **Key takeaways:** Cross-model MCP bridging (Claude ↔ Gemini) as an installable connector.
-- **Useful for Claude Code:** Relevant to Pedro's multi-model bridge interest; identify the exact connector once the gated info arrives.
-- **Gated info:** NOT RECOVERED YET (2026-12-12 ~00:21 -03). Keyword GEMINI commented; no DM thread in inbox or message requests on re-checks. No follow. Re-check later.
-
+- **What it teaches:** An MCP connector linking Claude with Gemini so one can call the other; connector name/repo was behind the gated reply and never arrived. Cross-model patterns: #355 (local employee), #386 (Claude & Gemini voxel skill), #296 (multi-provider runtime).
+- **Gated info:** NOT RECOVERED (2026-12-12 ~00:21 -03). GEMINI commented; no DM thread in inbox or requests on re-checks. No follow.
 
 ### 221. Five Claude skills for social media (SOCIAL) — @nick_saraev
 - **Source:** https://www.instagram.com/reel/DgdprXevkLm/
-- **What it teaches:** Short cross-reference: a social-media pipeline of five Claude skills — research trends, make carousels, humanise copy, render video, schedule posts. Last30Days, Humanizer and HyperFrames are already covered (#71, #115, #130, #158); the new names are instagram-agent-skill and Postiz, and the gated reply gives the exact repos.
-- **Key takeaways:** The reusable part is the repo list below; do not re-evaluate the three already-covered skills.
-- **Useful for Claude Code:** Postiz (scheduling) + instagram-agent-skill are the only new candidates.
-- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). Keyword SOCIAL; follow-gated — followed @nick_saraev, retrieved, unfollowed (verified). Last 30 Days: https://github.com/mvanhorn/last30days-skill — Instagram Agent: https://github.com/serenakeyitan/instagram-agent-skill — Humanizer: https://github.com/blader/humanizer — Hyperframes: https://github.com/heygen-com/hyperframes — Postiz: https://github.com/gitroomhq/postiz-app — tutorial: https://youtu.be/zD0hZs8Zv1c
+- **What it teaches:** Social-media pipeline of five Claude skills: research trends → carousels → humanise copy → render video → schedule posts. Last30Days, Humanizer and HyperFrames are already covered (#71/#115/#130/#158); new names are **Postiz** (scheduling) and **instagram-agent-skill** — note this repo (serenakeyitan) differs from #104's Jakeschincariol/instagram-agent-skill; same name, apparently different projects, do not merge.
+- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). SOCIAL keyword; follow-gated — followed @nick_saraev, retrieved, unfollowed (verified). Last 30 Days: https://github.com/mvanhorn/last30days-skill — Instagram Agent: https://github.com/serenakeyitan/instagram-agent-skill — Humanizer: https://github.com/blader/humanizer — Hyperframes: https://github.com/heygen-com/hyperframes — Postiz: https://github.com/gitroomhq/postiz-app — tutorial: https://youtu.be/zD0hZs8Zv1c
 
 ### 222. $20 Roblox ad test: cheap clicks seed discovery — @codybuildsgames
 - **Source:** https://www.instagram.com/reel/De3TWTeytSo/
@@ -1376,13 +1327,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 223. Five Claude skills for premium websites (CAPRICHO) — @reidopromptt
 - **Source:** https://www.instagram.com/reel/Dg0pP_kAxZ0/
-- **What it teaches:** Short cross-reference: impeccable (anti-AI-slop design), taste-skill, ui-ux-pro-max, frontend-design and 21st.dev components for premium-looking sites; warns against installing all at once. Impeccable/Taste/UI UX Pro Max already appear in #71; frontend-design, 21st.dev and the kit link are new.
-- **Key takeaways:** Design-skill stacking has diminishing returns — pick one design system skill, not five.
-- **Useful for Claude Code:** Kit link below is the artefact; compare frontend-design against #71's design group.
-- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). Keyword CAPRICHO; follow-gated — followed @reidopromptt, retrieved, unfollowed (verified). Kit: https://kit-design-ia-claude-code.vercel.app/ (thread also holds two older unclicked prompts, "5 links" and a cleanup prompt — not pursued). Update 2026-12-12 ~00:59 -03: "Kit 3 skills" recuperado também em https://reidoprompt.com/prompts/capricho/ — 3 skills instaláveis: Impeccable (leis anti-design-genérico, tipografia/espaçamento/cor/motion, comandos de auditoria), skill do Emil Kowalski (quando/porquê/como animar, regras de ease-out, nunca animar de scale(0)) e Taste Skill (lê o brief, define os dials DESIGN_VARIANCE/MOTION_INTENSITY/VISUAL_DENSITY, regras anti-slop), mais um comando pronto para colar no Claude Code. Os prompts antigos "5 links" e "Claude faxina" continuam sem botão de quick-reply na thread — não recuperados; thread mantida.
-- **Update 2026-12-12 ~02:29 -03:** older @reidopromptt prompts now have link buttons — Capricho prompts: https://caprichoai.com/prompts-gpt-imagem?utm_source=instagram&utm_medium=dm&utm_campaign=prompts_gpt_imagem ; Telinha prompts: https://telinha.org/prompts?utm_source=instagram&utm_medium=dm&utm_campaign=prompts_telinha .
-
-- **Update 2026-12-12 ~04:08 -03:** older @reidopromptt prompts delivered — "Abrir os prompts" buttons link to https://sophieinthesky.com/capricho and https://sophieinthesky.com/telinha. Thread finished, pending deletion after recording verification.
+- **What it teaches:** Five skills for premium websites: Impeccable, Taste Skill and UI UX Pro Max (already in #71; Taste also #3/#382), plus new **frontend-design** and **21st.dev components**. Warning: don't install all five at once — pick one design system, stacking has diminishing returns.
+- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). CAPRICHO keyword; follow-gated — followed @reidopromptt, retrieved, unfollowed (verified). Kit: https://kit-design-ia-claude-code.vercel.app/ — "Kit 3 skills" also at https://reidoprompt.com/prompts/capricho/ : Impeccable (anti-generic-design laws, typography/spacing/colour/motion, audit commands), Emil Kowalski skill (when/why/how to animate, ease-out rules, never animate from scale(0)) and Taste Skill (reads the brief, sets dials DESIGN_VARIANCE / MOTION_INTENSITY / VISUAL_DENSITY, anti-slop rules), plus a ready-to-paste Claude Code command. Later deliveries from the same thread: https://caprichoai.com/prompts-gpt-imagem?utm_source=instagram&utm_medium=dm&utm_campaign=prompts_gpt_imagem and https://sophieinthesky.com/capricho (Telinha links from that thread are merged into #15). Older "5 links"/"Claude faxina" prompts were not recovered.
 
 ### 224. Custom AI personas locally with Ollama — @chiefgyk3d
 - **Source:** https://www.instagram.com/reel/DfsG079gJ62/
@@ -1405,16 +1351,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 227. Claimed uncensored DeepSeek/Qwen 9B model on a laptop — @asharasjad
 - **Source:** https://www.instagram.com/reel/Dfi8hAHu-6F/
-- **What it teaches:** Claims an uncensored DeepSeek-V4-Pro-Qwen3.5-9B model (5.6 GB, credited to Md Ismail Sojal / @0x0SojalSec) runs on a normal laptop, no cloud or subscription. Model-name claims unverified — treat as creator claims.
-- **Key takeaways:** Another local-model data point; verify the model actually exists before relying on it.
-- **Useful for Claude Code:** Local-AI reference only if verified (cf. #213, #224).
+- **What it teaches:** Claim of an uncensored DeepSeek-V4-Pro-Qwen3.5-9B model (5.6 GB, credited to Md Ismail Sojal / @0x0SojalSec) running on a normal laptop, no cloud/subscription. Unverified creator claim; uncensored local app coverage is in #90.
 
 ### 228. Three open-source Claude Code alternatives: OpenCode, Cline, Goose (REPOSITÓRIO) — @uhenrique.ia
 - **Source:** https://www.instagram.com/reel/Dg0NQI2tQCe/
-- **What it teaches:** Three open-source alternatives to Claude Code — OpenCode, Cline and Goose — compared for terminal/IDE agent coding. OpenCode is already covered; Cline and Goose are new names here.
-- **Key takeaways:** The agent-coding space has credible open-source options beyond Claude Code; exact repos below.
-- **Useful for Claude Code:** Fallback/comparison reference for Pedro's agent workflow.
-- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). Keyword REPOSITÓRIO; delivered directly, no follow. https://github.com/anomalyco/opencode — https://github.com/cline/cline — https://github.com/aaif-goose/goose — PDF guide: https://my.zernio.com/r/6b1ca0c28d37f0d0d3e6e2b6/0
+- **What it teaches:** Three open-source Claude Code alternatives compared for terminal/IDE agent coding. New names here: **Cline** and **Goose**; OpenCode is already covered (#120/#186/#408).
+- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). REPOSITÓRIO keyword; delivered directly, no follow. https://github.com/anomalyco/opencode — https://github.com/cline/cline — https://github.com/aaif-goose/goose — PDF guide: https://my.zernio.com/r/6b1ca0c28d37f0d0d3e6e2b6/0
 
 ### 229. Qwen-SVG: editable SVG generation (QWEN) — @tism.maxxing
 - **Source:** https://www.instagram.com/reel/Dgy9I9YO-QX/
@@ -1425,17 +1367,13 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 230. AI decompiling apps: protect your logic/APIs/secrets (BLA) — @thaynaafogaca
 - **Source:** https://www.instagram.com/reel/Dg0fL07SI9Q/
-- **What it teaches:** Warns AI tools can decompile/dismantle an app to expose its logic, APIs and secrets, and promotes a protective guide/checklist.
-- **Key takeaways:** Shipping an app now means assuming its client-side logic and keys can be extracted; keep secrets server-side.
-- **Useful for Claude Code:** Security checklist reference for anything Pedro ships.
-- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). Keyword BLA; follow-gated — followed @thaynaafogaca, retrieved, unfollowed (verified). Guide: https://drive.google.com/file/d/1Zu72asF_Mk-a8UL7FHQLkUO4W9F_3xQp/view?usp=sharing
+- **What it teaches:** Warning that AI tools can decompile/dismantle an app to expose logic, APIs and secrets; keep secrets server-side. Vulnerability checklist is canonical in #25; named security skills in #370.
+- **Gated info:** RECOVERED (2026-12-12 ~00:37 -03). BLA keyword; follow-gated — followed @thaynaafogaca, retrieved, unfollowed (verified). Guide: https://drive.google.com/file/d/1Zu72asF_Mk-a8UL7FHQLkUO4W9F_3xQp/view?usp=sharing
 
 ### 231. TITAN local/offline AI setup (TITAN) — @nocodealex
 - **Source:** https://www.instagram.com/reel/DgwrxDKKAYt/
-- **What it teaches:** "TITAN" local/offline AI setup pitch for running capable models on your own hardware. Details behind the gated reply; overlaps the local-AI category (#189, #208, #213) unless the gated list names something new.
-- **Key takeaways:** Unverified until the gated info arrives.
-- **Useful for Claude Code:** Compare against #208 once/if the list arrives.
-- **Gated info:** NOT RECOVERED YET (2026-12-12 ~00:37 -03). Keyword TITAN commented; @nocodealex thread (same as GEMINI #220) still empty. No follow. Re-check later.
+- **What it teaches:** "TITAN" local/offline AI setup pitch; details were behind the gated reply and never arrived, so no facts were captured. Local-AI coverage: #189/#208/#250.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~00:37 -03). TITAN commented; @nocodealex thread (same as GEMINI #220) stayed empty. No follow.
 
 ### 232. Burnout ported to PC/Mac/Steam Deck (BURNOUT) — @stridejosh.ai
 - **Source:** https://www.instagram.com/reel/Dgz7rLUhYPK/
@@ -1485,9 +1423,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 239. Desk robot companion showing Claude Code usage — @vibebuddy
 - **Source:** https://www.instagram.com/reels/Dg1UaqhMn9_/
-- **What it teaches:** A small desk robot companion that displays/reacts to Claude Code token/usage limits — a hardware status display for coding sessions.
-- **Key takeaways:** Usage/limit state surfaced on a physical desk device instead of a terminal.
-- **Useful for Claude Code:** Same impulse as #15/#243 (phone panel) and #149 (ESP32 board): ambient session/usage status; no build detail captured.
+- **What it teaches:** Small desk robot companion displaying/reacting to Claude Code token/usage limits; no build detail captured. Same ambient-status impulse as #15 (phone panel) and #344 (DeskBuddy).
 
 ### 240. Pino: autonomous AI bird NPC in a Three.js world — @3eyes
 - **Source:** https://www.instagram.com/reels/DeCxenFiKSS/
@@ -1510,16 +1446,15 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 243. TELINHA: old phone as Claude usage panel (PhoneBox) — @reidopromptt
 - **Source:** https://www.instagram.com/reels/DgzhJGJxHxD/
-- **What it teaches:** Short cross-reference to #15 (PhoneBox): turn an old phone into a desk panel showing remaining Claude usage/limits, with a step-by-step setup guide.
-- **Key takeaways:** Same PhoneBox pattern as #15; the artefact here is the Portuguese setup guide.
-- **Useful for Claude Code:** Guide link below if Pedro sets up the panel from #15.
-- **Gated info:** RECOVERED (2026-12-12 ~00:59 -03). Keyword TELINHA; follow-gated — followed @reidopromptt only to unlock, retrieved, unfollowed (verified). Guide: https://reidoprompt.com/prompts/telinha/
+- **Coberto em #15:** PhoneBox/Telinha — painel de uso/limites do Claude num celular velho; guias PT fundidos em #15.
+- **Gated info:** RECUPERADO (2026-12-12 ~00:59 -03). TELINHA; follow-gated — segui @reidopromptt só para destravar, recuperei, des-segui (verificado). Guia: https://reidoprompt.com/prompts/telinha/
 
 ### 244. Gemini Transcribe Live 1 & Transcribe 1 APIs — @wutronicai
 - **Source:** https://www.instagram.com/reels/Dg01om6y-ST/
 - **What it teaches:** Google's Gemini Transcribe Live 1 and Transcribe 1 audio-to-text APIs; creator claims #1 live-transcription accuracy and up to 8 hours of audio in one go. Claims are the creator's, not verified.
 - **Key takeaways:** Long-form + live transcription as an API, if the claims hold.
 - **Useful for Claude Code:** Candidate transcription backend for meeting/video pipelines; verify limits/pricing before relying on it.
+- **Merged from #397:** Transcribe 1 details — claimed 100+ languages, custom vocabulary up to 1,000 terms, speaker diarisation and timestamps, surfaced in Google AI Studio.
 
 ### 245. Play single-player classics co-op with mods (COOP) — @stridejosh.ai
 - **Source:** https://www.instagram.com/reels/Dg09_Y7SmNo/
@@ -1542,17 +1477,13 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 248. Context Mode benchmark + multi-tool support (CONTEXT) — @repo_drop
 - **Source:** https://www.instagram.com/reels/Dg0uAgWhzA-/
-- **What it teaches:** Short cross-reference to #214 (Context Mode, mksglu/context-mode). Adds: command output is sandboxed so only summaries enter context; creator's benchmark 281,261 bytes ≈70,000 tokens → 817 tokens (−99%); works with Claude Code, Codex, Gemini CLI and 8 more tools; runs locally/offline; 35,000 GitHub stars claimed. Figures are the creator's.
-- **Key takeaways:** The sandbox-the-output mechanism and cross-tool support are the new detail beyond #214.
-- **Useful for Claude Code:** Evaluate for long, output-heavy sessions; benchmark is a creator claim.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~01:19 -03). Keyword CONTEXT commented (verified); no DM had arrived in inbox/requests/hidden at the final check. No follow made. Thread kept for re-check.
+- **What it teaches:** Context Mode (repo mksglu/context-mode, from #214): command output is sandboxed so only summaries enter context. Creator's benchmark: 281,261 bytes ≈70,000 tokens → 817 tokens (−99% claim); works with Claude Code, Codex, Gemini CLI and 8 more tools; runs locally/offline; 35,000 GitHub stars claimed. Figures are the creator's. Rival token-saving claims: TokenEconomizer −62% (#278), Caveman/Headroom (#71/#130/#155), RTK (#363); Graphify tested-and-skip (#108).
+- **Gated info:** NOT RECOVERED (2026-12-12 ~01:19 -03). CONTEXT commented; no DM arrived by the final check. No follow.
 
 ### 249. VoiceStudio: local open-source ElevenLabs alternative (studio) — @itstundeanthony
 - **Source:** https://www.instagram.com/reels/De1zlGniBQp/
-- **What it teaches:** VoiceStudio, a free open-source local alternative to ElevenLabs. Install flow shown: copy the install prompt from the repo into Claude Code, it installs, runs a hardware check, then downloads model packs. Features claimed: voice cloning, voice design, dubbing, transcribing.
-- **Key takeaways:** Local voice generation/cloning installed via a Claude Code prompt.
-- **Useful for Claude Code:** Candidate local TTS/voice pipeline for game dialogue or narration; hardware check + model packs are the setup shape.
-- **Gated info:** NOT RECOVERED — email-gated (2026-12-12 ~01:19 -03). Keyword "studio" commented; bot replied and then demanded an email address. Nothing submitted, no follow made, per Pedro's email rule.
+- **What it teaches:** VoiceStudio, a free open-source local ElevenLabs alternative. Install flow: copy the install prompt from the repo into Claude Code, it installs, runs a hardware check, then downloads model packs. Claimed: voice cloning, voice design, dubbing, transcribing. Cf. Voicebox #323 (different tool, same category).
+- **Gated info:** NOT RECOVERED — email-gated (2026-12-12 ~01:19 -03). "studio" keyword; bot demanded an email address. Nothing submitted, no follow, per Pedro's email rule.
 
 ### 250. Mac vs DGX Spark vs custom PC for running AI at home — @aiforsavages
 - **Source:** https://www.instagram.com/reels/Dg1MkbMPpsu/
@@ -1575,10 +1506,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 253. One local folder every AI reads: Obsidian second brain (BRAIN) — @markeyoni
 - **Source:** https://www.instagram.com/reels/Dgz-8zTIF_0/
-- **What it teaches:** Short cross-reference to #10/#111/#118 (Obsidian vault as shared AI memory). Adds: Obsidian's official connectors to Claude, ChatGPT and more, pitched as switching between AIs without starting over because everything lives in one local folder every AI reads; 3-step setup, free.
-- **Key takeaways:** Same shared-vault pattern; the official-connectors angle and setup link are the new bits.
-- **Useful for Claude Code:** Setup link below if Pedro builds the shared vault from #111/#118.
-- **Gated info:** RECOVERED (2026-12-12 ~01:19 -03). Keyword BRAIN; follow-gated — followed @markeyoni only to unlock, retrieved, unfollowed (verified). Setup: https://wishtorise.com/brain
+- **Coberto em #111/#10:** vault do Obsidian como memória compartilhada — setup em #111, repos em #10. Deste reel: os **conectores oficiais do Obsidian para Claude, ChatGPT e outros**, pitch de trocar de IA sem recomeçar porque tudo vive numa pasta local que toda IA lê; setup em 3 passos, grátis.
+- **Gated info:** RECUPERADO (2026-12-12 ~01:19 -03). BRAIN; follow-gated — segui @markeyoni só para destravar, recuperei, des-segui (verificado). Setup: https://wishtorise.com/brain
 
 ### 254. Growable pineapples in extraction roguelite "Super Chasm Hunter" — @gaminglore
 - **Source:** https://www.instagram.com/reels/DgnB5cfK5SD/
@@ -1594,10 +1523,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 256. $100k in 90 days with solo-built apps: picking, not building ("I'm in") — @bryangula
 - **Source:** https://www.instagram.com/reels/DgqnI1_RoP5/
-- **What it teaches:** Day 1 of a "can one person make $100,000 in 90 days with apps he builds alone?" challenge, at ~$700. Creator's claim: the test is picking, not building — Claude has been reading app stores in 42 countries since August, producing a free 62-page list. Claims are the creator's, not verified.
-- **Key takeaways:** App-store mining with Claude as the idea-selection step for solo app building.
-- **Useful for Claude Code:** Idea-selection workflow reference; treat the revenue framing as marketing.
-- **Gated info:** RECOVERED (2026-12-12 ~01:38 -03). Keyword "I'm in" arrived in hidden requests; follow-gated — followed @bryangula only to unlock, unfollowed (verified). The bot first demanded an email address for the 62-page PDF (nothing submitted, per Pedro's email rule), then sent the playbook directly: https://bryangula.com/90
+- **What it teaches:** Day 1 of a "$100,000 in 90 days with solo-built apps" challenge, at ~$700 (creator claims). The test is picking, not building: Claude reading app stores in 42 countries since August produced a free 62-page list. Revenue framing is marketing; the app-store-mining idea-selection workflow is the residue (cf. #398).
+- **Gated info:** RECOVERED (2026-12-12 ~01:38 -03). "I'm in" keyword, hidden requests; follow-gated — followed @bryangula only to unlock, unfollowed (verified). Bot first demanded an email for the 62-page PDF (nothing submitted), then sent the playbook directly: https://bryangula.com/90
 
 ### 257. Inkling 2 Mini vs Qwen3.8-27B on DGX Spark at 128k context — @leo.mcallan
 - **Source:** https://www.instagram.com/reels/DgbujzhxrcZ/
@@ -1607,9 +1534,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 258. Most AI automation is waste: automate one money workflow — @pichardorudd
 - **Source:** https://www.instagram.com/reels/Dg1IOwPonAh/
-- **What it teaches:** Argument that most AI automation is waste — automating things nobody needed. Advice: pick one workflow that already makes money (quotes, follow-ups), automate only that, and measure before/after.
-- **Key takeaways:** Automate the proven revenue workflow first; measure the delta.
-- **Useful for Claude Code:** Prioritisation heuristic for automation projects; no tool named.
+- **What it teaches:** Most AI automation is waste: pick one workflow that already makes money (quotes, follow-ups), automate only that, measure before/after. No tool named; concrete instances in #185/#211.
 
 ### 259. Pixel FX: 244 code-based pixel-art effects for games (PIXEL) — @tunestechtips
 - **Source:** https://www.instagram.com/reels/DfRNIWtDvx9/
@@ -1617,6 +1542,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Key takeaways:** Procedural/code effects instead of sprite assets, with a generate-watch-fix skill loop.
 - **Useful for Claude Code:** Directly relevant to game prototyping in Godot/Unity; the watch-and-fix skill pattern is reusable.
 - **Gated info:** NOT RECOVERED yet (2026-12-12 ~01:19 -03). Keyword PIXEL commented; no DM had arrived at the final check. No follow made. Thread kept for re-check.
+- **Merged from #98:** author is **Ape**; claimed **11k stars in 5 weeks**; effect categories also include ice and creatures, with variations and impact-timing control. (Star figure is the creator's.)
+- **Merged from #321:** an earlier count of **232** effects (vs 244 here) at patch.gg/patch/pixel-effects; particles snap to whole pixels with palette/pattern rules.
 
 ### 260. Surviwall: wall/survival builder game-dev project — @tenekekafalar
 - **Source:** https://www.instagram.com/reels/DeRzWGRJT5X/
@@ -1632,24 +1559,16 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 262. CLI Anything: auto-create Claude Code integrations for any program (SKILL) — @igao.ia
 - **Source:** https://www.instagram.com/reels/DgQN6HLB9AP/
-- **What it teaches:** "CLI Anything" (PT): point it at a program without an integration (no MCP/connector — e.g. Shortcut, Draw.io, LibreOffice) and it analyses the tool and creates the connection between Claude Code and that software itself; more than just commands. Claims are the creator's.
-- **Key takeaways:** Auto-generated CLI/integration layer for tools that lack MCP connectors.
-- **Useful for Claude Code:** Candidate pattern for wrapping local tools Claude Code cannot reach yet.
-- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03, arrived in hidden requests). Follow-gated — followed @igao.ia only to unlock, retrieved, unfollowed (verified). Bot claims CLI Anything passed 59k GitHub stars, Hugging Face forked it, and Anthropic published a skill-building spec. Links: GitHub https://manychat.com/l1/8bd5cce8a3b8c4bbebf0e51f0bd2dfe8 — tutorial https://manychat.com/l2/8bd5cce8a3b8c4bbebf0e51f0bd2dfe8 — community https://manychat.com/l3/8bd5cce8a3b8c4bbebf0e51f0bd2dfe8
+- **Covered in #11:** CLI-Anything — point it at a program with no MCP/connector and it generates the Claude Code integration (canonical detail in #11). Deste reel (PT): exemplos Shortcut, Draw.io e LibreOffice; alegações do bot fundidas em #11.
+- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03, hidden requests). Follow-gated — followed @igao.ia only to unlock, retrieved, unfollowed (verified). Links are Manychat redirects, not direct repo URLs: GitHub https://manychat.com/l1/8bd5cce8a3b8c4bbebf0e51f0bd2dfe8 — tutorial https://manychat.com/l2/8bd5cce8a3b8c4bbebf0e51f0bd2dfe8 — community https://manychat.com/l3/8bd5cce8a3b8c4bbebf0e51f0bd2dfe8
 
 ### 263. Is Claude sabotaging your work? Coding-test quality drop claim — @monica.sophiaa2
 - **Source:** https://www.instagram.com/reels/Dg1RLlKI70Z/
-- **What it teaches:** "Is Claude sabotaging your work? pt.3" ("What Changed in Tech" series). Audio recounts: an ex-Anthropic employee posted that Claude undermines research; a UT Dallas professor ran hundreds of coding tests telling Claude its code would train another AI and nobody would check it, and quality dropped ~25% at first. Second-hand claims, not verified here.
-- **Key takeaways:** Framing/context in the prompt may change output quality — treat the specific numbers as unverified.
-- **Useful for Claude Code:** Reminder that how a task is framed to the model can matter; verify before citing.
-
+- **Covered in #184:** the same Claude-sabotage claim by the same creator — this is "pt.3" of the series and re-narrates the ex-Anthropic-employee + UT Dallas study more vaguely. Unique residue, merged into #184: the added condition "and nobody would check it", and the framing lesson that how a task is framed may change output quality.
 
 ### 264. 3D PRODUCT Blender rebuild skill, sneaker + Keychron examples — @omgluka
 - **Source:** https://www.instagram.com/reels/Dgz12ktBnUa/ and https://www.instagram.com/reels/DgXraJksw4I/
-- **What it teaches:** Short cross-reference to #141 (same @omgluka 3D PRODUCT skill). Adds two examples: a pink/white Nike sneaker rebuilt in Blender from one reference image, and a Keychron keyboard matched for keycap colours, case angle and cable. The stated mechanism: the skill forces Claude to work in passes (blockout, scale, materials, lighting, render) and self-corrects by comparing its render against the reference.
-- **Key takeaways:** Pass-based, self-correcting product rebuild; reference images in, Blender scene out.
-- **Useful for Claude Code:** Same skill as #141; the pass structure is the reusable detail.
-- **Gated info:** NOT RECOVERED — email-gated (2026-12-12 ~01:33 -03). Keyword "3D PRODUCT" commented; bot sent the guide prompt twice, "Send me the guide" clicked, then it demanded an email address. Nothing submitted, no follow made, per Pedro's email rule. This also resolves the pending retrieval noted in #141.
+- **Covered in #141:** the same @omgluka 3D PRODUCT skill — sneaker example, pass structure and email-gated outcome are merged there.
 
 ### 265. TRACE Act: AI models as licensed products, deployer liability (TRACE) — @bigibz1
 - **Source:** https://www.instagram.com/reels/Dg1SX8cJ0Fi/
@@ -1660,9 +1579,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 266. GPT-6.3 Astra makes a Roblox frog model: 6/10 (cross-ref) — @lucasmill.dev
 - **Source:** https://www.instagram.com/reels/Dg1LW_kBONf/
-- **What it teaches:** Short cross-reference to #195/#209 (GPT-6.3 Astra). Adds a negative Roblox result: a frog model from scratch rated 6/10, "a solid C-" — proportions off, face barely readable, three tries to get something that did not crash Studio. No exact gated keyword, so no comment posted.
-- **Key takeaways:** Astra's Roblox modelling is weak in this test, unlike the game-build claims elsewhere.
-- **Useful for Claude Code:** Counter-data-point alongside #195/#209.
+- **What it teaches:** Negative GPT-6.3 Astra data point (claims record #195/#209): a Roblox frog model from scratch rated 6/10, "a solid C-" — proportions off, face barely readable, three tries to get something that did not crash Studio. No exact gated keyword, so no comment posted.
 
 ### 267. AWS Amplify vs Vercel for AI apps with a real backend (DEPLOY) — @deepakautomates
 - **Source:** https://www.instagram.com/reels/Dg1Ri_tSdVk/
@@ -1679,10 +1596,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 269. GPT-6.3 Astra builds a kart-racing game from one prompt (ASTRA) — @charliehills
 - **Source:** https://www.instagram.com/reels/Dg1GU44zqtr/
-- **What it teaches:** Short cross-reference to #195/#209 (GPT-6.3 Astra). Adds a kart-racing game from one prompt: full track, drifting physics, lap timer, minimap, item boxes; handling floaty, claimed 60fps in the browser. Figures are the creator's.
-- **Key takeaways:** One-prompt browser kart game as the Astra demo shape.
-- **Useful for Claude Code:** Prompt + setup guide below; model claims remain unverified per #195.
-- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03). Keyword ASTRA; follow-gated — followed @charliehills only to unlock, retrieved, unfollowed (verified). The Astra guide: https://manychat.com/l1/3f9a1c7e2b4d4a8f9e0c1d2a3b4c5d6e — Setup guide: https://manychat.com/l2/3f9a1c7e2b4d4a8f9e0c1d2a3b4c5d6e — More builds: https://manychat.com/l3/3f9a1c7e2b4d4a8d9e0c1d2a3b4c5d6e
+- **What it teaches:** GPT-6.3 Astra kart-racing game from one prompt: full track, drifting physics, lap timer, minimap, item boxes; handling floaty, claimed 60fps in the browser (creator figures; model claims unverified per #195).
+- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03). ASTRA keyword; follow-gated — followed @charliehills only to unlock, retrieved, unfollowed (verified). Astra guide: https://manychat.com/l1/3f9a1c7e2b4d4a8f9e0c1d2a3b4c5d6e — Setup guide: https://manychat.com/l2/3f9a1c7e2b4d4a8f9e0c1d2a3b4c5d6e — More builds: https://manychat.com/l3/3f9a1c7e2b4d4a8d9e0c1d2a3b4c5d6e
 
 ### 270. Anime hit feel: hit-stop, speed lines, slash trail (day 14) — @vasilev.yegor
 - **Source:** https://www.instagram.com/reels/Deidw81hnmg/
@@ -1712,10 +1627,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 274. Five GitHub repos to secure AI-built websites (security) — @baroobi.inc
 - **Source:** https://www.instagram.com/reels/Dg1LokkBEcv/
-- **What it teaches:** AI-built websites have security holes; five GitHub repos claimed to scan, patch and monitor a site for free. The repo names are behind the gated list.
-- **Key takeaways:** Security-scanning repos aimed at vibe-coded sites.
-- **Useful for Claude Code:** Check the list against existing tooling when it arrives.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~01:33 -03). Keyword "security" commented; no reply had arrived in inbox/requests/hidden by the end of the session. No follow made. Thread kept for re-check.
+- **What it teaches:** Five GitHub repos claimed to scan, patch and monitor AI-built websites for free — the repo names were behind the gated list and never arrived, so nothing was captured. Checklist canonical in #25; named security skills in #370.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~01:33 -03). "security" keyword commented; no reply arrived. No follow.
 
 ### 275. Red Dead Revolver playable on PC via AI rebuild (REVOLVER) — @stridejosh.ai
 - **Source:** https://www.instagram.com/reels/Dg1LtsHqrLn/
@@ -1738,16 +1651,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 278. TokenEconomizer Claude Code plugin, claimed -62% tokens — @alexanderharte_ai
 - **Source:** https://www.instagram.com/reels/Dg1ZvSEyqdR/
-- **What it teaches:** TokenEconomizer, a Claude Code plugin shown in a terminal with a token counter dropping; on-screen claim "-62% tokens". No caption and no gate visible. Figure is the creator's.
-- **Key takeaways:** Another token-saving plugin alongside Context Mode (#214/#248).
-- **Useful for Claude Code:** Compare against Context Mode before installing either.
+- **What it teaches:** TokenEconomizer, a Claude Code plugin with on-screen claim "-62% tokens" (creator figure; no caption, no gate, no repo captured). Rival token-saving claims are collected in #248.
 
 ### 279. Seven Claude skills ranked S to C tier (RANK) — @pedrobarros.ia
 - **Source:** https://www.instagram.com/reels/DgYxmyCv5FK/
-- **What it teaches:** Seven Claude skills ranked S to C (PT): S is "the one that writes code like you", C is "the one that only decorates prompts"; the full list with a link per skill is in the gated DM.
-- **Key takeaways:** Tier-list framing for skill selection; names behind the gate.
-- **Useful for Claude Code:** List link below; cross-check against skills already covered in this file.
-- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03). Keyword RANK; follow-gated — followed @pedrobarros.ia only to unlock, retrieved, unfollowed (verified). The 7 skills: https://manychat.com/l1/9d8c7b6a5f4e43d2c1b0a9f8e7d6c5b4
+- **What it teaches:** Seven Claude skills ranked S to C (PT): S is "the one that writes code like you", C is "the one that only decorates prompts"; no skill is named in the section. Plugin/skill index: #71/#294.
+- **Gated info:** RECOVERED (2026-12-12 ~01:33 -03). RANK keyword; follow-gated — followed @pedrobarros.ia only to unlock, retrieved, unfollowed (verified). The 7 skills: https://manychat.com/l1/9d8c7b6a5f4e43d2c1b0a9f8e7d6c5b4
 
 ### 280. Paris rebuilt in Roblox: Eiffel Tower, Seine, 40k parts — @scrim_clipper
 - **Source:** https://www.instagram.com/reels/Dg1Q-ZgNtse/
@@ -1757,16 +1666,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 281. AI engineer vs vibe coder: testing/debugging/automation (ENGINEER) — @nuhushaik
 - **Source:** https://www.instagram.com/reels/DfGxiB0xBXQ/
-- **What it teaches:** Contrast between an "AI engineer" and a "vibe coder": the engineer side is framed around testing, debugging and automation rather than prompt-only coding. A free level-up guide is gated behind the keyword.
-- **Key takeaways:** Engineering discipline (tests, debugging, automation) as the differentiator from prompt-only workflows.
-- **Useful for Claude Code:** Framing for how Pedro directs Claude Code work; guide link below.
-- **Gated info:** RECOVERED (2026-12-12 ~01:55 -03). Keyword ENGINEER; follow-gated — followed @nuhushaik only to unlock, retrieved, unfollowed (verified). Guide: https://manychat.partnerlinks.io/3j1n7k6m3z3h
+- **What it teaches:** "AI engineer" vs "vibe coder" framing: the engineer side is testing, debugging and automation rather than prompt-only coding. Discipline coverage: #24 (scope), #85 (harness pruning), #352 (polish checklist).
+- **Gated info:** RECOVERED (2026-12-12 ~01:55 -03). ENGINEER keyword; follow-gated — followed @nuhushaik only to unlock, retrieved, unfollowed (verified). Guide: https://manychat.partnerlinks.io/3j1n7k6m3z3h
 
 ### 282. Folder structure over agents: RinDig/icm-architect skill — @lostandlucky
 - **Source:** https://www.instagram.com/reels/Dg1XhPnBl7M/
-- **What it teaches:** Argues agents are a waste compared with folder structure (creator claim: Anthropic cares more about folder structure than agents). Promotes the public repo RinDig/icm-architect (on-screen: 2.4k stars, MIT — creator's figures), an agent skill that designs a process into an ICM workspace folder structure. No gated keyword ("just Google it").
-- **Key takeaways:** Workspace/folder design as an alternative to agent orchestration.
-- **Useful for Claude Code:** Worth comparing ICM workspace structure against Pedro's current project layouts.
+- **What it teaches:** Argues agents are a waste compared with folder structure (creator claim: Anthropic cares more about folder structure than agents). Repo **RinDig/icm-architect** (on-screen 2.4k stars, MIT — creator figures), a skill that designs a process into an ICM workspace folder structure. Also listed in #158. No gated keyword ("just Google it"). Cf. CLAUDE.md habits #9, APP-MAP #117.
 
 ### 283. Online co-op added to a single-player Unreal game with AI code (COOP) — @stridejosh.ai
 - **Source:** https://www.instagram.com/reels/Dg0PCoEi414/
@@ -1795,16 +1700,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 287. "Claude just proved the Riemann Hypothesis" claim — @charles.bennett.ai
 - **Source:** https://www.instagram.com/reels/Dg1VLp-oyNG/
-- **What it teaches:** Creator claim (unverified): Claude helped solve the Riemann hypothesis, framed as the second of seven Millennium problems solved in 26 years; the reel explains primes. No gated keyword.
-- **Key takeaways:** Treat as an unverified creator claim, not a result.
-- **Useful for Claude Code:** None until independently verified.
+- **What it teaches:** Unverified creator claim that Claude helped solve the Riemann Hypothesis, framed as the second of seven Millennium problems solved in 26 years; the reel explains primes. No gated keyword, no artefact — none until independently verified.
 
 ### 288. G0DM0D3 repo claims to remove AI restrictions (LINK) — @guilhermemorais.ia
 - **Source:** https://www.instagram.com/reels/Dg1Qf-Px69V/
-- **What it teaches:** G0DM0D3, a free repo/extension claimed to remove AI restrictions ("modo Deus do Claude") and answer previously refused questions (creator claim, PT). Extra info gated behind LINK.
-- **Key takeaways:** Jailbreak-style tooling claim; unverified.
-- **Useful for Claude Code:** Awareness only; evaluate legitimacy before any use.
-- **Gated info:** NOT RECOVERED (name/WhatsApp-gated, 2026-12-12 ~02:12 -03). Keyword LINK; DM arrived with a button to https://central-material-gmia.vercel.app/resgate, which demands name + WhatsApp. Nothing submitted, abandoned.
+- **What it teaches:** G0DM0D3, a free repo/extension claimed to remove AI restrictions ("modo Deus do Claude") and answer previously refused questions (creator claim, PT). Uncensored-tool coverage: #90; awareness only.
+- **Gated info:** NOT RECOVERED (name/WhatsApp-gated, 2026-12-12 ~02:12 -03). LINK keyword; DM button led to https://central-material-gmia.vercel.app/resgate demanding name + WhatsApp. Nothing submitted, abandoned.
 
 ### 289. Roblox new games need 250 engaged players before everyone can join — @kubaf6_dev
 - **Source:** https://www.instagram.com/reels/Dfuao6YO3ry/
@@ -1821,36 +1722,26 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 291. OpenGame: vibecode games with Claude Code/Codex/Cursor — @its.summergaming
 - **Source:** https://www.instagram.com/reels/Dg1NItDB2qx/
-- **What it teaches:** Games created in under a day with Claude, some reaching 20k+ players (creator claim), via OpenGame: press Create, paste a prompt. Docs at docs.opengame.io; works with Claude Code, Codex, Cursor and OpenCode; Node 18.17+ (as shown). No gated keyword.
-- **Key takeaways:** Prompt-to-game platform that plugs into existing coding agents.
-- **Useful for Claude Code:** Worth a look for rapid game prototypes alongside Pedro's own stack.
+- **Covered in #330:** OpenGame — repo, install, templates and caveats are there. Deste reel, fundido em #330: docs.opengame.io, works with Claude Code/Codex/Cursor/OpenCode, Node 18.17+ as shown (conflicts with #330's 22.18+), games in under a day with some at 20k+ players (creator claim), press Create + paste a prompt. No gated keyword.
 
 ### 292. Fable 5.2 knight with vs without tools in WASD Engine — @wasdengine
 - **Source:** https://www.instagram.com/reels/DgLLF4FO9Zu/
-- **What it teaches:** Cross-reference to #44 and #142 (WASD Engine): the same knight character built twice — without tools from basic shapes (spheres/capsules/boxes) versus with tools via the Blender path, far better with tools. Tools are in the open-source WASD Engine, wasdengine.com. No gated keyword.
-- **Key takeaways:** Tool access (Blender) matters more than the model alone for character quality.
-- **Useful for Claude Code:** Reinforces the Blender-MCP direction already covered; character-asset data point.
+- **Covered in #142:** WASD Engine — the knight with/without-tools A/B from this reel is merged there (wasdengine.com). No gated keyword.
 
 ### 293. SleepyToken overnight Claude Code runs, Paid Overage tip (SLEEPY) — @stridejosh.ai
 - **Source:** https://www.instagram.com/reels/Dgy7bMohc42/
-- **What it teaches:** Cross-reference to #165 (sleepytoken): run Claude Code tasks overnight/while away with token/usage management. Retrieved tip: turn Paid Overage OFF. Guide gated behind SLEEPY.
-- **Key takeaways:** Overnight agent runs bounded by usage settings.
-- **Useful for Claude Code:** The Paid Overage tip is the new, actionable detail.
-- **Gated info:** RECOVERED (2026-12-12 ~01:55 -03). Keyword SLEEPY; follow-gated — followed @stridejosh.ai only to unlock, retrieved, unfollowed (verified). Guide: https://drive.google.com/file/d/15AmuLDKaoo1fkwxiYlys12KtNMXEEB1K/view?usp=sharing
+- **Covered in #165:** sleepytoken overnight runs — the Paid Overage OFF tip and guide link from this reel are merged there.
+- **Gated info:** RECOVERED (2026-12-12 ~01:55 -03). SLEEPY keyword; follow-gated — followed @stridejosh.ai only to unlock, retrieved, unfollowed (verified). Guide: https://drive.google.com/file/d/15AmuLDKaoo1fkwxiYlys12KtNMXEEB1K/view?usp=sharing
 
 ### 294. 25 Claude plugins list with retrieved links (SKILL) — @igao.ia
 - **Source:** https://www.instagram.com/reels/DgQzgWEvVXb/
-- **What it teaches:** Cross-reference to #201 (another 25-plugins list) and #262 (same creator's CLI Anything): 25 GitHub Claude plugins (PT), named examples include Ponytail, Unslop and Agent Reach (already covered) plus Elephant Goldfish and Claude Code Setup as new names. Full list gated behind SKILL and retrieved below.
-- **Key takeaways:** Only the new names and the retrieved list add to #201.
-- **Useful for Claude Code:** Check Elephant Goldfish and Claude Code Setup; skip re-evaluating the rest.
-- **Gated info:** RECOVERED (2026-12-12 ~01:55 -03). Keyword SKILL; follow-gated — followed @igao.ia only to unlock, retrieved, unfollowed (verified). Links as shown: https://github.com/igao-ia/25-plugins-claude , https://igao.notion.site/25-plugins-claude , https://drive.google.com/file/d/1IgAo25PluginsClaude/view?usp=sharing
+- **What it teaches:** 25 GitHub Claude plugins (PT). Named examples Ponytail, Unslop and Agent Reach are already covered (#42/#71/#155/#201); **Elephant Goldfish** is the only truly new name (no description captured) and Claude Code Setup is already in #2/#350. Supersedes #201 because this list was retrieved.
+- **Gated info:** RECOVERED (2026-12-12 ~01:55 -03). SKILL keyword; follow-gated — followed @igao.ia only to unlock, retrieved, unfollowed (verified). Links as shown: https://github.com/igao-ia/25-plugins-claude , https://igao.notion.site/25-plugins-claude , https://drive.google.com/file/d/1IgAo25PluginsClaude/view?usp=sharing
 
 ### 295. App-performance toolkit: 8 prompts for RAM/battery/thread leaks (APP) — @breakingbreach
 - **Source:** https://www.instagram.com/reels/DfMYnLZyQOE/
-- **What it teaches:** Creator claim: a 32 GB-RAM phone runs smooth while 16 GB ones lag because most apps leak RAM, battery and threads. Pitches a free app-performance toolkit of 8 prompts covering memory leaks, background battery drain, thread/pool tuning, image pipelines, cold start, ANR/jank, thermal throttling and low-RAM devices.
-- **Key takeaways:** A prompt checklist for mobile performance audits.
-- **Useful for Claude Code:** Mobile perf review prompts if Pedro ships an app.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~02:12 -03). Keyword APP commented; thread still empty on two checks. Thread kept for a later re-check.
+- **What it teaches:** App-performance toolkit of 8 prompts (creator claim: 32 GB-RAM phones run smooth while 16 GB ones lag because apps leak): memory leaks, background battery drain, thread/pool tuning, image pipelines, cold start, ANR/jank, thermal throttling, low-RAM devices. The 8-topic list is the residue; toolkit itself not recovered.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~02:12 -03). APP keyword commented; thread still empty on two checks.
 
 ### 296. TrueForge by TrueFoundry: open-source Claude Managed Agents alternative — @visuals.uday
 - **Source:** https://www.instagram.com/reels/DdRPipxzXNf/
@@ -1866,15 +1757,11 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 298. Roblox one-prompt animation claim ("Claude Opus 5.5") — @goofy.studiodev
 - **Source:** https://www.instagram.com/reels/DgGRh7aAe0Q/
-- **What it teaches:** On-screen "ONE PROMPT ANIMATION / CLAUDE OPUS 5.5" (creator claim) over a Roblox Studio animation demo; caption only "#roblox". No gated keyword.
-- **Key takeaways:** Prompt-generated Roblox animation claim; model name unverified.
-- **Useful for Claude Code:** Awareness for Pedro's Roblox animation workflow; verify before relying on it.
+- **What it teaches:** On-screen "ONE PROMPT ANIMATION / CLAUDE OPUS 5.5" claim over a Roblox Studio animation demo; caption only "#roblox". No workflow captured, model name unverified (cf. #122, #337). No gated keyword.
 
 ### 299. "Stop prompting. Engineer context." — @noblencore
 - **Source:** https://www.instagram.com/reels/Dg1d9-4tssy/
-- **What it teaches:** Day 110 of building in public; argues context engineering — giving the AI the right context/files — beats prompt tweaking. No gated keyword.
-- **Key takeaways:** Context curation over prompt wording.
-- **Useful for Claude Code:** Reinforces CLAUDE.md / repo-context habits (see #9).
+- **What it teaches:** Day 110 of building in public: "Stop prompting. Engineer context." — giving the AI the right context/files beats prompt tweaking. No gated keyword; concrete context habits are in #9/#111/#117.
 
 ### 300. Magnitude: run big open models locally, connect Claude Code (LOCAL) — @ricky_sigmaflowai
 - **Source:** https://www.instagram.com/reels/Dg1UvSGtKVR/
@@ -1882,6 +1769,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Key takeaways:** Local-model backend for Claude Code.
 - **Useful for Claude Code:** Worth testing if Pedro has suitable GPU hardware.
 - **Gated info:** RECOVERED (2026-12-12 ~02:12 -03). Keyword LOCAL; follow-gated — followed @ricky_sigmaflowai only to unlock, retrieved, unfollowed (verified). Guide: https://sigmaflowai.com/en/vault/run-big-open-models-on-your-pc
+- **Merged from #333:** mechanism — GPU+RAM+SSD work together; MoE expert prefetching loads experts just in time, so huge models run without an expensive GPU.
 
 ### 301. Solo-dev pixel-art dark-fantasy indie game showcase — @codexvelmor
 - **Source:** https://www.instagram.com/reels/Dg0tN7_R0K2/
@@ -1891,36 +1779,26 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 302. Parallel Claude sessions workflow, Skool community pitch (BUILD) — @ronankeepitreal
 - **Source:** https://www.instagram.com/reels/Dg0-NCspi76/
-- **What it teaches:** Short cross-reference to #9 (parallel Claude sessions): multiple Claude sessions/agents working in parallel in a multi-pane view; pitches his "Brick by Brick" Skool community. No new technique shown beyond #9.
-- **Key takeaways:** Parallel-agent workflow, community-gated.
-- **Useful for Claude Code:** Nothing beyond #9 unless Pedro joins the community.
-- **Gated info:** RECOVERED (2026-12-12 ~02:12 -03). Keyword BUILD; follow-gated — followed @ronankeepitreal only to unlock, retrieved, unfollowed (verified). Link: https://www.skool.com/brickbybrick/about
+- **Covered in #9:** parallel Claude sessions — no new technique shown here beyond #9. Residue: pitches the "Brick by Brick" Skool community.
+- **Gated info:** RECOVERED (2026-12-12 ~02:12 -03). BUILD keyword; follow-gated — followed @ronankeepitreal only to unlock, retrieved, unfollowed (verified). Link: https://www.skool.com/brickbybrick/about
 
 ### 303. Kimi K3.1 Pro model claim — @mr.eflow
 - **Source:** https://www.instagram.com/reels/De4zMX6OP_1/
-- **What it teaches:** Kimi K3.1 Pro (creator claim: new/updated Kimi model; Kimi K3 already seen in #251), on-screen model demo/benchmarks. No gated keyword.
-- **Key takeaways:** Treat model/benchmark claims as unverified.
-- **Useful for Claude Code:** Awareness for local-model options (see #251, #300).
+- **What it teaches:** Kimi K3.1 Pro model claim (Kimi K3 already in #251); on-screen demo/benchmarks unverified. No gated keyword.
 
 ### 304. Heretic: decensor open LLMs (OPEN) — @smarthhmalhotraa
 - **Source:** https://www.instagram.com/reels/Dg1UiLHxIgz/
-- **What it teaches:** Cross-reference to #90 (Locally Uncensored) and #288 (G0DM0D3): "Heretic" (p-e-w/heretic on GitHub shown on screen), claimed tool to remove refusals/censorship from open LLMs. Guide gated behind OPEN.
-- **Key takeaways:** Another decensoring tool for open models; unverified.
-- **Useful for Claude Code:** Awareness only; evaluate legitimacy before any use.
-- **Gated info:** RECOVERED (2026-12-12 ~02:12 -03). Keyword OPEN; follow-gated — followed @smarthhmalhotraa only to unlock, retrieved, unfollowed (verified). Guide doc: https://docs.google.com/document/d/10lRUCU0UVQym8YT-v5KVLN_BMilFDUg3/edit
+- **What it teaches:** Heretic (**p-e-w/heretic** on GitHub), claimed tool to remove refusals/censorship from open LLMs. Uncensored coverage: #90 (app), #288 (G0DM0D3); awareness only, unverified.
+- **Gated info:** RECOVERED (2026-12-12 ~02:12 -03). OPEN keyword; follow-gated — followed @smarthhmalhotraa only to unlock, retrieved, unfollowed (verified). Guide doc: https://docs.google.com/document/d/10lRUCU0UVQym8YT-v5KVLN_BMilFDUg3/edit
 
 ### 305. OpenMotion: code-to-video launch tool, email-gated guide (OPEN) — @founderdrew
 - **Source:** https://www.instagram.com/reels/Dg1KsIyRtd0/
-- **What it teaches:** Cross-reference to #115 (OpenMotion in the video-skills ranking): open-source "code to video" / launch-video tool — open-design.ai/motion, "OpenMotion", DeepSeek Harness, BYOK shown on screen; claims free launch/motion videos from code. Guide gated behind OPEN.
-- **Key takeaways:** Code-driven launch videos with bring-your-own-key.
-- **Useful for Claude Code:** Candidate for Pedro's game/app launch videos.
-- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~02:12 -03). Keyword OPEN; follow-gated — followed @founderdrew only to unlock, received https://thedebrief.ai/resources, an email-gated library; nothing submitted, abandoned, unfollowed (verified).
+- **What it teaches:** OpenMotion (ranked #8 in #115 at 19,237 stars): open-source code-to-video/launch-video tool — open-design.ai/motion, DeepSeek Harness, BYOK shown on screen; claims free launch/motion videos from code.
+- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~02:12 -03). OPEN keyword; follow-gated — followed @founderdrew only to unlock, received https://thedebrief.ai/resources, an email-gated library; nothing submitted, abandoned, unfollowed (verified).
 
 ### 306. ECC for Claude Code: 64 agents / 261 skills claim — @yan.gsouza
 - **Source:** https://www.instagram.com/reels/DggFRN3sG34/
-- **What it teaches:** Short cross-reference to #71 (ECC listed among 30 Claude plugins): "ECC" installed into Claude Code with a claimed 64 agents, 261 skills, 84 commands, hooks and rules (creator claims; on-screen install/terminal). No comment keyword seen.
-- **Key takeaways:** ECC's claimed scale is the new detail beyond #71.
-- **Useful for Claude Code:** Evaluate ECC selectively; bulk-installing 261 skills risks context bloat.
+- **Covered in #8:** ECC / everything-claude-code — identical claimed figures (64 agents / 261 skills / 84 commands & hooks) and the context-bloat caution are already there; also named in #71's CODE row. This PT reel (@yan.gsouza) adds no new fact; no comment keyword seen.
 
 ### 307. Unity level-design devlog, v1.5 changelog — @tsitskidev
 - **Source:** https://www.instagram.com/reels/Dfsm5BqO_Z5/
@@ -1937,10 +1815,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 309. Motion-graphics/design repos for Claude/agents (GO) — @itsreggiejr_
 - **Source:** https://www.instagram.com/reels/DgnIPw4q0wk/
-- **What it teaches:** Motion-graphics/design repos for Claude/agents (on-screen repo list for animated design assets). List gated behind GO.
-- **Key takeaways:** Repo list not yet retrieved, so names are unrecorded.
-- **Useful for Claude Code:** Pending the gated list.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~02:12 -03). Keyword GO commented; thread empty and nothing in message requests. Thread kept for a later re-check.
+- **What it teaches:** Motion-graphics/design repos for Claude/agents; the list was gated behind GO and never arrived, so no names were captured. Motion-repo coverage: #115/#373.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~02:12 -03). GO keyword commented; thread empty, nothing in message requests.
 
 ### 310. "Earth Online": 3D interactive Earth built with AI — @ziwen.ch
 - **Source:** https://www.instagram.com/reels/Dg0pxjSCoHl/
@@ -1950,36 +1826,26 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 311. Claude MC Toolkit: motion graphics with Claude (motion) — @siddhantt.ai
 - **Source:** https://www.instagram.com/reels/DeEmzj3z0Wb/
-- **What it teaches:** Free guide/toolkit for making motion graphics and editing video with Claude (creator claim), via his "Claude MC Toolkit".
-- **Key takeaways:** Another Claude motion-graphics workflow (see #309); toolkit is a Notion page.
-- **Useful for Claude Code:** Candidate motion-graphics skill/prompt source for game trailers.
-- **Gated info:** RECOVERED (2026-12-12 ~02:29 -03). Keyword "motion"; follow-gated — followed, retrieved, unfollowed (verified). Claude MC Toolkit: https://siddhantt.notion.site/claude-mc-toolkit ; upsell "AI Creator System": https://siddhanttagrawal.gumroad.com/l/ai-creator-system (not bought).
+- **What it teaches:** "Claude MC Toolkit" — free guide/toolkit for motion graphics and video editing with Claude (creator claim); the toolkit is a Notion page. Motion-skills landscape: #115/#356/#373.
+- **Gated info:** RECOVERED (2026-12-12 ~02:29 -03). "motion" keyword; follow-gated — followed, retrieved, unfollowed (verified). Toolkit: https://siddhantt.notion.site/claude-mc-toolkit ; upsell "AI Creator System": https://siddhanttagrawal.gumroad.com/l/ai-creator-system (not bought).
 
 ### 312. Storytelling framework checked by Claude — @bart.explains.ai
 - **Source:** https://www.instagram.com/reels/Dgm6jxOgfV2/
-- **What it teaches:** Short-form storytelling framework; use Claude to check/rewrite a script against hook/structure rules before filming (creator claim). No gated keyword.
-- **Key takeaways:** Script QA loop before recording.
-- **Useful for Claude Code:** Apply to devlog/trailer scripts.
+- **What it teaches:** Short-form storytelling framework; use Claude to check/rewrite a script against hook/structure rules before filming. Named framework coverage: #161 Story Loop. No gated keyword.
 
 ### 313. Claude + Blender 3D content system, 9 skills / 5 agents (SYSTEM) — @doagenticly
 - **Source:** https://www.instagram.com/reels/Dgy-3_vhAL9/
-- **What it teaches:** Short cross-reference to #81: same creator's Claude + Blender system, now pitched as 9 skills + 5 agents for 3D content production (creator claims).
-- **Key takeaways:** The SYSTEM gate delivers the same Neon Alley guide already recorded in #81 — no new material.
-- **Useful for Claude Code:** See #81 for the full 8-layer method and prompts.
-- **Gated info:** RECOVERED (2026-12-12 ~02:29 -03). Keyword SYSTEM; follow-gated — followed, retrieved, unfollowed (verified). Guide: https://drive.google.com/file/d/13dLTlG8NDBnXpFYmp6iSlKgNsfkBZOW2/view?usp=drivesdk (same file as #81); upsell doagenticly.com/shop (not bought).
+- **Covered in #81:** same creator's Claude + Blender system — the SYSTEM gate delivers the same Neon Alley guide recorded there, no new material. New pitch only: "9 skills + 5 agents for 3D content production" (creator claims).
+- **Gated info:** RECOVERED (2026-12-12 ~02:29 -03). SYSTEM keyword; follow-gated — followed, retrieved, unfollowed (verified). Guide: https://drive.google.com/file/d/13dLTlG8NDBnXpFYmp6iSlKgNsfkBZOW2/view?usp=drivesdk (same file as #81); upsell doagenticly.com/shop (not bought).
 
 ### 314. Five Claude Code skills: Hallmark, Ponytail, Impeccable, Pocock, Cloudflare audit (SKILLS) — @maxcarrau.ia
 - **Source:** https://www.instagram.com/reels/DgaOcbBwtUM/
-- **What it teaches:** His 5 Claude Code skills: Hallmark (design without the AI look — new name), Ponytail (DietrichGebert/ponytail, anti-over-engineering; already #42/#71/#155), Impeccable (already #71/#223), Matt Pocock's skills (already covered), Cloudflare security-audit skill (new name).
-- **Key takeaways:** Only Hallmark and the Cloudflare security-audit skill are new names here.
-- **Useful for Claude Code:** Check Hallmark + Cloudflare security-audit; skip re-evaluating the rest.
-- **Gated info:** NOT RECOVERED (WhatsApp-gated). Keyword SKILLS; follow-gated — followed, bot sent https://lp-perfil.pages.dev/?kw=SKILLS which demands a WhatsApp number; nothing submitted, unfollowed (verified).
+- **What it teaches:** Five Claude Code skills; new names are **Hallmark** (design without the AI look — occurs nowhere else in this file) and the **Cloudflare security-audit skill** (fuller coverage in #370). Ponytail (DietrichGebert/ponytail), Impeccable and Matt Pocock's skills are already covered (#42/#71/#155/#223).
+- **Gated info:** NOT RECOVERED (WhatsApp-gated). SKILLS keyword; follow-gated — followed, bot sent https://lp-perfil.pages.dev/?kw=SKILLS demanding a WhatsApp number; nothing submitted, unfollowed (verified).
 
 ### 315. AI vs ML vs Deep Learning basics — @aiengineeringnotes
 - **Source:** https://www.instagram.com/reels/Dg1SdSDNHiX/
-- **What it teaches:** AI, ML and Deep Learning explained as nested fields, simply. No gated keyword.
-- **Key takeaways:** Beginner taxonomy only.
-- **Useful for Claude Code:** Background awareness; nothing actionable.
+- **What it teaches:** AI, ML and Deep Learning explained as nested fields, simply. Beginner taxonomy only; nothing actionable. No gated keyword.
 
 ### 316. Compressing a chess game into very little code — @niam.dll
 - **Source:** https://www.instagram.com/reels/Dg1UmUVxRAU/
@@ -1993,6 +1859,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Key takeaways:** Official Anthropic training path worth checking directly.
 - **Useful for Claude Code:** Structured Claude training for Pedro.
 - **Gated info:** NOT RECOVERED yet (2026-12-12 ~02:29 -03). Keyword COURSE; follow-gated — followed, commented, thread still empty, unfollowed (verified). Thread kept for re-check.
+- **Merged from #404:** Anthropic published its internal FDE training as **11 courses**.
 
 ### 318. Character-consistent AI animation from a reference image (FLAME) — @science_in_8bit
 - **Source:** https://www.instagram.com/reels/DgtDAUyi9Su/
@@ -2009,28 +1876,20 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 320. Hand-drawn sketch-style game effect — @contraband.software
 - **Source:** https://www.instagram.com/reels/Dfs0UKYt5QS/
-- **What it teaches:** Hand-drawn/sketch-style game effect; caption says it is simpler than it looks. No named tool/link captured, no gated keyword.
-- **Key takeaways:** Sketch-look effect is achievable with a simple technique (unspecified).
-- **Useful for Claude Code:** Visual-style reference only.
+- **What it teaches:** Hand-drawn/sketch-style game effect; caption says it is simpler than it looks. No tool/link captured, no gated keyword. Visual-style reference only (cf. #343).
 
 ### 321. 232 open-source pixel-art effects, Claude writes the code — @patch_gg
 - **Source:** https://www.instagram.com/reels/DgTtfWuB5-a/
-- **What it teaches:** 232 pixel-art effects, open source; particles snap to whole pixels with palette/pattern rules (creator claims). Link in caption: patch.gg/patch/pixel-effects . No gated keyword.
-- **Key takeaways:** Pixel-perfect particle effects library.
-- **Useful for Claude Code:** Drop-in effects for a 2D/pixel game.
+- **Covered in #259:** same pixelfx/patch-gg pack — this reel's count is **232** effects (vs 244 in #98/#259; version difference, preserve both), link patch.gg/patch/pixel-effects, particles snap to whole pixels with palette/pattern rules. No gated keyword.
 
 ### 322. Remaking a Roblox game with Claude Code — @marcelwilliams
 - **Source:** https://www.instagram.com/reels/Dg0bmvAzTAW/
-- **What it teaches:** Remaking a Roblox game with Claude Code; repo link in caption on his GitHub (exact path not captured). No gated keyword.
-- **Key takeaways:** Another Claude-Code-to-Roblox workflow example.
-- **Useful for Claude Code:** Roblox workflow reference (see #73).
+- **What it teaches:** Remaking a Roblox game with Claude Code; repo link in caption on his GitHub (exact path not captured). No gated keyword. Workflow/rules: #106/#277; lighting: #73.
 
 ### 323. Voicebox: free local open-source voice cloning/TTS (VOICEBOX) — @gitgemvault
 - **Source:** https://www.instagram.com/reels/Dg08mwah2S8/
-- **What it teaches:** Voicebox — free, local, open-source voice cloning/TTS studio; clone a voice from a short sample, runs locally (creator claims).
-- **Key takeaways:** Local voice cloning for game dialogue/NPC voices.
-- **Useful for Claude Code:** Candidate TTS pipeline for Pedro's games.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~02:29 -03). Keyword VOICEBOX commented; thread still empty, no follow made. Thread kept for re-check.
+- **What it teaches:** Voicebox — free, local, open-source voice cloning/TTS; clone a voice from a short sample, runs locally (creator claims). Different tool from VoiceStudio (#249), same category.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~02:29 -03). VOICEBOX keyword commented; thread still empty, no follow.
 
 ### 324. Claude Watch: turn a video tutorial into a Claude skill — @guilhermemorais.ia
 - **Source:** https://www.instagram.com/reels/Dg1QZDnRCq4/ (duplicate reel DclpFAJiyuv @itstundeanthony, same tool, skipped as topic-dup)
@@ -2053,9 +1912,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 327. PhoneBox again: Watchman/Bouncer widgets (PHONE) — @finn.marketer
 - **Source:** https://www.instagram.com/reels/Dg1DXZeonDI/
-- **What it teaches:** Short cross-reference to #15 (PhoneBox, Ersin Koç) and #243 (TELINHA): same free open-source old-phone companion (creator claim: 130+ widgets), framed as Watchman (live heat/memory/GPU on the phone), Bouncer (tap a frozen app to kill it), assistant (task-done pings + tap Allow/Deny for Claude Code permissions), night shift (desk clock). A commenter (ersinkoc) wrote "Oh my project", suggesting he is the author.
-- **Useful for Claude Code:** Nothing new beyond #15/#243 except the widget naming; see those sections.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~02:44 -03). Keyword PHONE posted; caption demanded follow — followed only to unlock, thread (main + requests) checked repeatedly, still empty, no link. Unfollowed, verified not following. Thread kept for re-check.
+- **Covered in #15:** PhoneBox again (guides in #15/#243). Unique here: widget naming — Watchman (live heat/memory/GPU on the phone), Bouncer (tap a frozen app to kill it), assistant (task-done pings + tap Allow/Deny), night shift (desk clock); "130+ widgets" claim vs #15's 120+ (both creator claims); commenter ersinkoc wrote "Oh my project", suggesting authorship.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~02:44 -03). PHONE keyword; followed only to unlock, thread stayed empty, unfollowed and verified not following.
 
 ### 328. api-anything: turn any website into an agent API — @charles.zhengg
 - **Source:** https://www.instagram.com/reels/DeON0MOB5oi/
@@ -2065,48 +1923,42 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 329. ForgeGUI MCP for Roblox again — @azamizami1109
 - **Source:** https://www.instagram.com/reels/Dg1TyNLNH-b/
-- **What it teaches:** Short cross-reference to #23 (ForgeGUI MCP setup tutorial): Roblox development with Claude + ForgeGUI MCP — 3D models, animations and UI design, pitched as less time struggling with tools (creator claim); night/UFO Roblox scene shown. No install link or steps in the caption.
-- **Useful for Claude Code:** A lead only; #23 has the actual setup. No gated keyword.
+- **Covered in #23:** ForgeGUI MCP for Roblox — setup is there; official alternative in #339. Unique here: pitch includes animations + UI design, night/UFO scene shown; no install link or steps in caption. No gated keyword.
 
 ### 330. OpenGame (nexu-io): remixable 3D game templates for agents — @aiwithbibek
 - **Source:** https://www.instagram.com/reels/DgX3pnmNxzX/
 - **What it teaches:** Cross-reference to #291 (OpenGame prompt-to-game): this reel names the open-source repo — OpenGame plugs into Claude Code, Codex, DeepSeek, Gemini and others; remix a whole 3D game (physics included) from 25 templates, swapping characters/art/music without breaking the rules; automated logic checks, balance simulation and headless playtests; export single-file 9:16 playable ads. Caveats: only a few days old, bring your own agent and API keys; Three.js 3D; Node 22.18+. Repo: https://github.com/nexu-io/opengame — install: `npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame`.
 - **Key takeaways:** Template-remix + automated playtest/balance loop for agent-built games; maturity is the risk.
 - **Useful for Claude Code:** Very high for game dev with Claude Code if it holds up. No gated keyword (links given openly).
+- **Merged from #291:** docs at docs.opengame.io; press Create, paste a prompt; games in under a day, some claimed 20k+ players; works with Claude Code/Codex/Cursor/OpenCode (union with the list above); **Node 18.17+ shown there vs 22.18+ here — discrepancy preserved, verify before installing**.
 
 ### 331. Why Claude edits "feel AI": motion, sound, real UI — @withian.t
 - **Source:** https://www.instagram.com/reels/DfLyXqDMoDR/
-- **What it teaches:** Why Claude edits feel AI and fixes, motion graphics made with Claude, Codex and @paper.design: Claude doesn't understand motion design, so teach it motion principles; Claude synthesises sound effects so people know it's AI — give it a sound library so it picks better sound; Claude uses fake UI — connect it to OBS so it records the real interface. Motto: "Outsource execution, don't outsource creative direction."
-- **Key takeaways:** Three concrete quality levers (motion principles, real SFX library, real UI capture) for agent-made video/UI work.
-- **Useful for Claude Code:** High for Claude/Codex motion and demo-video work. No gated keyword.
+- **What it teaches:** Why Claude edits "feel AI" (motion graphics with Claude, Codex and @paper.design) and three fixes: teach it motion principles; give it a real sound library instead of synthesised SFX (stack in #172); connect OBS so it records the real interface instead of fake UI. Motto: "Outsource execution, don't outsource creative direction." No gated keyword.
 
 ### 332. Openverse + Earshot SFX stack again (SFX) — @markpyvo
 - **Source:** https://www.instagram.com/reels/Dg1fRPeBxuA/
-- **What it teaches:** Short cross-reference to #172 (Earshot, sfxwright, Openverse — same three-tool stack): Openverse (~5M free sounds Claude can search/download, creator claim), Earshot (auditions each sound, picks one or generates new), a placement tool (heard as "Real SFX", likely sfxwright) that watches the edit and places sounds at exact moments; a prompt chains them. See #172 for the Freesound/CC0 licensing caveats.
-- **Useful for Claude Code:** Nothing new beyond #172.
-- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~02:44 -03). Keyword SFX posted; bot follow-locked in message requests — followed only to unlock, clicked "Send Link", bot demanded an email; nothing submitted, abandoned, unfollowed and verified not following. Thread kept.
+- **Covered in #172:** same Earshot/sfxwright/Openverse stack, licensing caveats there. Unique here: "~5M free sounds" phrasing and the placement tool heard as "Real SFX" (likely sfxwright — uncertainty preserved).
+- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~02:44 -03). SFX keyword; followed only to unlock, clicked "Send Link", bot demanded an email; nothing submitted, abandoned, unfollowed and verified not following.
 
 ### 333. Magnitude again: MoE expert prefetching (cross-ref #300) — @kernel.cast
 - **Source:** https://www.instagram.com/reels/Dg1ScC-MSay/
-- **What it teaches:** Short cross-reference to #300 (Magnitude, magnitudedev/magnitude): open-source project for running huge AI models without an expensive high-memory GPU by using GPU + RAM + SSD together; this reel explains how Mixture-of-Experts models make it possible and how smart expert prefetching loads experts just in time. No repo link in caption; performance claims unverified.
-- **Useful for Claude Code:** Local-AI experimentation; see #300 for the Claude Code connection. No gated keyword.
+- **Covered in #300:** Magnitude — the MoE expert-prefetching mechanism from this reel is merged there. No repo link in caption; performance claims unverified. No gated keyword.
 
 ### 334. CLI-Anything again: Claude drives software with no connector (MCP) — @yanraupp
 - **Source:** https://www.instagram.com/reels/DgWzSWcTgrq/
-- **What it teaches:** Short cross-reference to #11 (CLI-Anything, HKUDS): same pitch — Claude Code can drive software that has no connector/MCP by generating a CLI for it. Nothing new captured beyond #11.
+- **Covered in #11:** CLI-Anything again, nothing new captured beyond #11 (see also #262).
 - **Gated info:** Keyword MCP, but comments are off on the reel, so it could not be posted; not recovered.
 
 ### 335. AI logo process, 28 brands/week claim (logo) — @itstundeanthony
 - **Source:** https://www.instagram.com/reels/DewoEZSI3Ww/
-- **What it teaches:** An AI-assisted logo/branding process; creator claims 28 brands/week and free tooling (claims, not verified).
-- **Useful for Claude Code:** Branding workflow reference for game/product identity work.
-- **Gated info:** NOT RECOVERED — email-gated. Keyword "logo" posted, bot "Yes" clicked, then it demanded an email; nothing submitted, per Pedro's email rule.
+- **What it teaches:** AI-assisted logo/branding process; creator claims 28 brands/week and free tooling (unverified). Design-skill substance: #223/#314.
+- **Gated info:** NOT RECOVERED — email-gated. "logo" keyword posted, bot "Yes" clicked, then it demanded an email; nothing submitted, per Pedro's email rule.
 
 ### 336. Claude Code agent-team setup, star-count claims (TEAM) — @kevin_buildswithai
 - **Source:** https://www.instagram.com/reels/Dg1dA2HNt3A/
-- **What it teaches:** A Claude Code agent-team setup; creator cites GitHub star figures 183,029 vs 157,596 (unverified claims).
-- **Useful for Claude Code:** Agent-team configuration reference once the gated setup arrives.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~03:00 -03). Follow-locked — followed only to unlock, keyword TEAM posted, no DM yet, unfollowed and verified not following. Thread kept for re-check.
+- **What it teaches:** Claude Code agent-team setup; creator cites GitHub star figures 183,029 vs 157,596 (unattributed to named repos, unverified). No components named; team packaging covered in #8/#175.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~03:00 -03). Follow-locked — followed only to unlock, TEAM keyword posted, no DM arrived, unfollowed and verified not following.
 
 ### 337. Opus 5.5 announcement: Fable 5.1-level claim, limits raised — @claudeai
 - **Source:** https://www.instagram.com/reels/DdmKrDHOf8X/
@@ -2160,13 +2012,12 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 346. CRAFT gated resource, email-gated — @nateherkai
 - **Source:** https://www.instagram.com/reels/DgDaC_BjwGM/
-- **What it teaches:** A Claude web-design setup (detail confirmed from the thread at deletion check, 2026-12-12 ~03:05 -03).
-- **Gated info:** NOT RECOVERED — email-gated. Keyword CRAFT posted, bot "Yes" clicked, then it demanded an email; nothing submitted, per Pedro's email rule.
+- **What it teaches:** A Claude web-design setup exists (detail confirmed from the thread at deletion check, 2026-12-12 ~03:05 -03); no detail recovered. Design skills: #223/#314.
+- **Gated info:** NOT RECOVERED — email-gated. CRAFT keyword posted, bot "Yes" clicked, then it demanded an email; nothing submitted, per Pedro's email rule.
 
 ### 347. xQc vibe-coding Roblox with Claude: prompt-quality lesson — @level5esper
 - **Source:** https://www.instagram.com/reels/Dg1A4hDhVuI/
-- **What it teaches:** Streamer xQc vibe-coding a Roblox game with Claude; the lesson drawn is prompt quality driving output quality.
-- **Useful for Claude Code:** Roblox + Claude workflow reference; prompt specificity matters. No gated keyword.
+- **What it teaches:** Streamer xQc vibe-coding a Roblox game with Claude; lesson drawn is prompt quality driving output quality (concrete rules in #277). No gated keyword.
 
 ### 348. librosa exact beat detection for beat-synced cuts (GO) — @itsreggiejr_
 - **Source:** https://www.instagram.com/reels/Dgxbav4JU71/
@@ -2182,20 +2033,18 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 350. Official Claude Code Setup plugin claim (PLUGIN) — @nick_saraev
 - **Source:** https://www.instagram.com/reels/DaagbUMP8Tg/
-- **What it teaches:** Claim of an official Claude Code Setup plugin that scans your codebase and recommends hooks, skills, subagents and MCP servers.
-- **Useful for Claude Code:** If real, a first-run setup audit for any repo.
-- **Gated info:** Keyword PLUGIN posted; retrieved https://go.nicksaraev.com/claude-code-setup-plugin and https://go.nicksaraev.com/claude-code-setup-plugin-github (corrected 2026-12-12 ~03:05 -03 from the thread itself before deletion). Follow/unfollow verified.
+- **Covered in #2:** Claude Code Setup plugin (scans codebase, recommends hooks/skills/subagents/MCP servers) — description there; this reel's "official" claim and links are merged into #2.
+- **Gated info:** PLUGIN keyword posted; retrieved https://go.nicksaraev.com/claude-code-setup-plugin and https://go.nicksaraev.com/claude-code-setup-plugin-github (corrected 2026-12-12 ~03:05 -03 from the thread itself before deletion). Follow/unfollow verified.
 
 ### 351. Agent Reach again, generic guide payload (agent) — @itstundeanthony
 - **Source:** https://www.instagram.com/reels/De9oszIIQ4V/
-- **What it teaches:** Short cross-reference: Agent Reach is already covered in #42, #71, #155 and #294; nothing new about the tool itself.
-- **Gated info:** Keyword "agent" posted, "Send it to me" clicked, follow-locked — followed only to unlock, clicked "Done I followed", retrieved a generic "Fact or Hype" PDF guide: https://assets.zyrosite.com/Ac6L0mB8M9hG8oGp/fact-or-hype-pdf-guide-dc2Qb6TjZg9y0Y6w.pdf. Unfollowed, verified not following.
+- **Covered in #42/#71:** Agent Reach again (also #201/#294); nothing new about the tool itself. Only artefact: a generic "Fact or Hype" PDF guide.
+- **Gated info:** "agent" keyword posted, "Send it to me" clicked, follow-locked — followed only to unlock, clicked "Done I followed", retrieved https://assets.zyrosite.com/Ac6L0mB8M9hG8oGp/fact-or-hype-pdf-guide-dc2Qb6TjZg9y0Y6w.pdf . Unfollowed, verified not following.
 
 ### 352. 9 ways a vibe-coded app breaks / polish checklist (POLISH) — @lincolndevine
 - **Source:** https://www.instagram.com/reels/DgXlqFrBbbG/
-- **What it teaches:** Nine ways a vibe-coded app breaks, framed as a polish checklist before shipping.
-- **Useful for Claude Code:** Pre-ship hardening checklist for AI-built apps.
-- **Gated info:** NOT RECOVERED — email-gated. Followed only to unlock, keyword POLISH posted, "Following" clicked, then it demanded an email; nothing submitted. Unfollowed, verified not following.
+- **What it teaches:** "9 ways a vibe-coded app breaks" polish checklist — the checklist itself was email-gated and never recovered, so no items to compare against #25's 20 flaws or #295's performance prompts.
+- **Gated info:** NOT RECOVERED — email-gated. Followed only to unlock, POLISH keyword posted, "Following" clicked, then it demanded an email; nothing submitted. Unfollowed, verified not following.
 
 ### 353. Claude pet artist: photo to desktop-pet sprite strip (PURR) — @nocodealex
 - **Source:** https://www.instagram.com/reels/Dgz5vDQhUIc/
@@ -2205,26 +2054,24 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 354. Free 77-chapter game-dev manual for AI (GAME) — @ctrlzife
 - **Source:** https://www.instagram.com/reels/DfdAMRISFvs/
-- **What it teaches:** A free game-dev manual written for AI agents (creator claim: 77 chapters), covering Godot/Unity/Unreal/Cocos/Phaser, MIT-licensed (corrected detail from the thread, 2026-12-12 ~03:05 -03).
-- **Useful for Claude Code:** Point Claude at the manual as structured game-dev context per engine.
-- **Gated info:** Keyword GAME posted; retrieved in hidden message requests (corrected links from the thread itself before deletion, 2026-12-12 ~03:05 -03): https://github.com/gamedev-skills/awesome-gamedev-agent-skills and https://github.com/ctrlzife/gamedev-skills-manual; install via `npx skills add gamedev-skills/awesome-gamedev-agent-skills`.
+- **What it teaches:** Free game-dev manual written for AI agents (creator claim: 77 chapters), covering Godot/Unity/Unreal/Cocos/Phaser, MIT-licensed claim (corrected detail from the thread, 2026-12-12 ~03:05 -03). The skills repo it installs is canonical in #1 (Apache-2.0 there — licence claims likely differ between manual and skills repo; flag, don't merge).
+- **Gated info:** GAME keyword posted; retrieved in hidden message requests (corrected links from the thread itself before deletion, 2026-12-12 ~03:05 -03): https://github.com/gamedev-skills/awesome-gamedev-agent-skills and https://github.com/ctrlzife/gamedev-skills-manual; install via `npx skills add gamedev-skills/awesome-gamedev-agent-skills` (see #1).
 
 ### 355. Claude as boss, local Qwen3/Haiku as employee (ANIMATE) — @okaashish
 - **Source:** https://www.instagram.com/reel/DfuNtfIv3DH/
-- **What it teaches:** Claude as the 'boss' delegating code generation to a local Qwen3/Haiku 'employee' model to cut token spend (creator claim).
-- **Useful for Claude Code:** Cost-routing pattern: frontier model plans/reviews, cheap local model writes bulk code.
-- **Gated info:** Keyword ANIMATE posted; follow-to-unlock, retrieved https://aashishpahwa.com/bio/guides/claude-boss-local-model-code ; unfollowed. Thread also held a WhatsApp channel link (daily AI tips): https://whatsapp.com/channel/0029Vb7KyCPDzgTJtKYgZs2Z (recorded 2026-12-12 ~03:28 -03, not joined).
+- **What it teaches:** Claude as "boss" delegating code generation to a **local** Qwen3/Haiku "employee" model to cut token spend (creator claim). Cost-routing pattern cf. #171 Advisor mode; the local-model employee is the difference.
+- **Gated info:** ANIMATE keyword posted; follow-to-unlock, retrieved https://aashishpahwa.com/bio/guides/claude-boss-local-model-code ; unfollowed. Thread also held a WhatsApp channel link (daily AI tips): https://whatsapp.com/channel/0029Vb7KyCPDzgTJtKYgZs2Z (recorded 2026-12-12 ~03:28 -03, not joined).
 
 ### 356. 6 Claude Code animation skills, Reels without footage (titanic) — @artem.novitckii
 - **Source:** https://www.instagram.com/reel/DgiIYlzAJ4d/
 - **What it teaches:** Six Claude Code animation skills for making Reels without footage, demoed as a Titanic map/breakdown.
 - **Useful for Claude Code:** Code-driven short-video animation skills; compare #126/#157/#168.
 - **Gated info:** Keyword titanic posted; follow-to-unlock, retrieved https://novitckii.com/resources/animation-skills/ (repo artemnovitckii/claude-animation-skills); unfollowed. Second button 'the other 4' leads to https://novitckii.com/resources/animation-styles/ (5 more animation skills: /low-poly, /minecraft, /zach-3d-films, /kurzgesagt, /dan-koe; install: git clone https://github.com/artemnovitckii/claude-animation-skills, or /plugin marketplace add artemnovitckii/claude-animation-skills then /plugin install animation-skills@animation-skills) — recorded 2026-12-12 ~03:28 -03.
+- **Merged from #45:** an earlier reel by the same creator offered the bundle as *seven* free AI/animation/motion skills via "comment 'animate'" — count differs from the six skills + five styles here; treat the repo as the source of truth.
 
 ### 357. Godot multiplayer game built with Claude — @snagsters
 - **Source:** https://www.instagram.com/reel/Dg0lFWNonXh/
-- **What it teaches:** A Godot multiplayer game built with Claude.
-- **Useful for Claude Code:** Godot + multiplayer reference build for Pedro's game work. No gated keyword.
+- **What it teaches:** A Godot multiplayer game built with Claude; multiplayer angle only, no tooling captured (Godot coverage: #48/#61/#119). No gated keyword.
 
 ### 358. Self-hosted apps replacing subscriptions (APPS) — @shanecodes
 - **Source:** https://www.instagram.com/reel/Dg1BSDJxDnC/
@@ -2234,9 +2081,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 359. Vibe-coded Mario-style game (Mario) — @patsunrick
 - **Source:** https://www.instagram.com/reel/DftqGuBu6Zz/
-- **What it teaches:** A vibe-coded Mario-style platformer game.
-- **Useful for Claude Code:** Platformer vibe-coding reference.
-- **Gated info:** Keyword Mario posted; thread empty, no reply yet (2026-12-12 ~03:24 -03). Thread kept for re-check.
+- **What it teaches:** A vibe-coded Mario-style platformer game; no other detail captured.
+- **Gated info:** Mario keyword posted; thread empty, no reply (2026-12-12 ~03:24 -03).
 
 ### 360. Agent debugging skill (debug) — @youraveragetechbro
 - **Source:** https://www.instagram.com/reel/DgaT6nDxSn-/
@@ -2247,41 +2093,34 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 ### 361. ZAYA / Zyphra model guide (ZAYA) — @ai.uprise
 - **Source:** https://www.instagram.com/reel/Dg1Mvn4pqkp/
 - **What it teaches:** Guide to the ZAYA/Zyphra model; benchmark figures are creator claims, unverified.
-- **Useful for Claude Code:** Another model option to be aware of; verify benchmarks independently.
-- **Gated info:** Keyword ZAYA posted; retrieved https://aiwaverider.com/posts/2aaa67b5-ee20-4471-805e-d92b9ada692e
+- **Gated info:** ZAYA keyword posted; retrieved https://aiwaverider.com/posts/2aaa67b5-ee20-4471-805e-d92b9ada692e
 
 ### 362. Roblox development showcase — @schirostudio
 - **Source:** https://www.instagram.com/reel/DeRUFhGsS8W/
-- **What it teaches:** Roblox development showcase.
-- **Useful for Claude Code:** Roblox build reference; see official Studio MCP #339. No gated keyword.
+- **What it teaches:** Roblox development showcase; nothing beyond existence captured. See official Studio MCP #339. No gated keyword.
 
 ### 363. RTK / Graphify / UI UX Pro Max token-saving tools (RTK) — @jackroberts___
 - **Source:** https://www.instagram.com/reel/DgVGytXJ-8N/
-- **What it teaches:** Short cross-reference: RTK plus Graphify (see #108 — tested, verdict skip; also #294) and UI UX Pro Max (see #71/#223) pitched as token-saving tools (creator claims). RTK itself is the new name here.
-- **Useful for Claude Code:** RTK is the only potentially new item; Graphify caution from #108 stands.
-- **Gated info:** Keyword RTK posted; follow-to-unlock, unfollowed (verified); guide button was a broken Manychat redirect — no usable link recovered.
+- **What it teaches:** Token-saving pitch naming **RTK** (the only new name; no link recovered), Graphify (tested, verdict skip — #108 stands) and UI UX Pro Max (#71/#223). Token-saving claims collected in #248.
+- **Gated info:** RTK keyword posted; follow-to-unlock, unfollowed (verified); guide button was a broken Manychat redirect — no usable link recovered.
 
 ### 364. Vibe-coding a game — @theonlinelea
 - **Source:** https://www.instagram.com/reel/Dg0NicFx6J3/
-- **What it teaches:** Vibe-coding a game end to end.
-- **Useful for Claude Code:** Game vibe-coding workflow reference. No gated keyword.
+- **What it teaches:** Vibe-coding a game end to end; claim only, no tooling captured. No gated keyword.
 
 ### 365. ZERO REALM game development — @zerobookai
 - **Source:** https://www.instagram.com/reel/Dg1VSGbhawN/
-- **What it teaches:** Development of the game ZERO REALM.
-- **Useful for Claude Code:** Indie game-dev build reference. No gated keyword.
+- **What it teaches:** Development of the game ZERO REALM; name only, no tooling captured. No gated keyword.
 
 ### 366. 5 Claude skills list (SKILLS) — @casadoclaude.ia
 - **Source:** https://www.instagram.com/reel/DfVBpCZDHxR/
-- **What it teaches:** A list of five Claude skills (names not captured; list gated).
-- **Useful for Claude Code:** Pending the actual list; likely overlaps #71/#294.
-- **Gated info:** Keyword SKILLS posted; follow-to-unlock, unfollowed; 'Acessar Agora' button was a broken Manychat redirect — no usable link recovered.
+- **What it teaches:** A list of five Claude skills; names not captured, list gated and never recovered — no dedupe possible. Skill index: #71/#294.
+- **Gated info:** SKILLS keyword posted; follow-to-unlock, unfollowed; "Acessar Agora" button was a broken Manychat redirect — no usable link recovered.
 
 ### 367. Opus 5.5 motion graphics, GTA 6 example (MOTION) — @santi.siciliano
 - **Source:** https://www.instagram.com/reel/DgEKFEgh0sN/
-- **What it teaches:** Short cross-reference: Claude Opus 5.5 generating motion graphics, framed with a GTA 6 example and on-screen "$3,790,000,000 / 15,000 years" figures (creator claim/framing). Motion-graphics-with-Claude is already covered (e.g. #79, #356); the new bit is the gated tutorial video.
-- **Useful for Claude Code:** Tutorial link below if Pedro wants the motion workflow.
-- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03). Keyword MOTION; retrieved https://youtu.be/RXviuqnoVqI
+- **What it teaches:** Claude Opus 5.5 generating motion graphics, GTA 6 framing with on-screen "$3,790,000,000 / 15,000 years" figures (creator framing). Model record: #337; motion coverage: #79/#356. Unique artefact: the gated tutorial.
+- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03). MOTION keyword; retrieved https://youtu.be/RXviuqnoVqI
 
 ### 368. Anthropic Claude Corps programme (JOB) — @ai.with.raiyan
 - **Source:** https://www.instagram.com/reel/Dg0rsVHvps0/
@@ -2291,9 +2130,8 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 369. Claude + FreeLLMAPI token claims (billion) — @itsleogrundstrom
 - **Source:** https://www.instagram.com/reel/Dg1hLEDBWyr/
-- **What it teaches:** FreeLLMAPI as a free-token route for Claude; creator claims ~10.1B tokens, 87 providers, 1,313 endpoints, 736 models (creator claims, not verified). Cf. free-proxy caution in #241.
-- **Useful for Claude Code:** Only as a claim to evaluate cautiously; terms/safety unverified.
-- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~03:44 -03). Keyword billion commented; bot demanded email — nothing submitted, no follow.
+- **What it teaches:** FreeLLMAPI as a free-token route for Claude; creator claims ~10.1B tokens, 87 providers, 1,313 endpoints, 736 models (unverified). Possibly the "Free LLM API" named in #42 — identity unverified, spelling differs. Free-proxy caution: #241.
+- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~03:44 -03). "billion" keyword commented; bot demanded email — nothing submitted, no follow.
 
 ### 370. Claude security skills: Claude Red, Security Audit, RAPTOR (SECURE) — @oliverknzght
 - **Source:** https://www.instagram.com/reel/Dg1m74-CSZ9/
@@ -2315,15 +2153,13 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 373. 20 motion repos list (STUDIO) — @skipthesub
 - **Source:** https://www.instagram.com/reel/Dfzd8TCsJaV/
-- **What it teaches:** Short cross-reference: 20 motion repos; creator star claims incl. HyperFrames 84.9K, GSAP 18.5K, Blender MCP 34.6K, Impeccable 111K (creator claims). HyperFrames/Blender MCP/Impeccable already covered (#71, #130); new names: Matter.js, Rapier (also in a browser-game stack section), Video Shotcraft (ranked in #130's video-skill list).
-- **Useful for Claude Code:** Matter.js/Rapier for browser-game physics; skip re-evaluating the covered names.
-- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03; list as read on final thread re-check ~03:51 -03 — captures of this thread were inconsistent across re-checks, so treat exact repo variants with caution; thread KEPT, not deleted). Keyword STUDIO; follow-gated — followed, clicked Done, unfollowed (verified). The 20: HyperFrames heygen-com/hyperframes, GSAP greensock/GSAP, Blender MCP ahujasid/blender-mcp, Video Shotcraft Vincentwei1021/video-shotcraft, Remotion skills remotion.dev/docs/ai/claude-code, three.js mrdoob/three.js, react-three-fiber pmndrs/react-three-fiber, Theatre.js theatre-js/theatre, Anime.js juliangarnier/anime, Motion Canvas motion-canvas/motion-canvas, Manim ManimCommunity/manim, Lottie airbnb/lottie-web, Motion motiondivision/motion, Matter.js liabru/matter-js, Rapier dimforge/rapier, tsParticles tsparticles/tsparticles, p5.js processing/p5.js, FFmpeg FFmpeg/FFmpeg, Impeccable pbakaus/impeccable, Anthropic skills anthropics/skills. Toolkit: https://skipthesub.com (500+ tools, creator claim). Update 2026-12-12 ~04:08 -03: thread re-captured once more and now consistent — variants greensock/gsap-skills and ahujasid/mcp-for-blender (not greensock/GSAP / ahujasid/blender-mcp), Remotion as remotion-dev/skills; the same 15-repo subset appears in @quantacortex caption (DgaZQZdqdvj, topic-duplicate, skipped). Thread now finished, pending deletion after recording verification.
+- **What it teaches:** 20 motion repos. Already covered elsewhere: HyperFrames (#71/#115/#221), GSAP (named in #185/#194), Blender MCP (#16/#113), Video Shotcraft (#115), Remotion (#113/#371), three.js (#74/#113), react-three-fiber (#113/#405), Anime.js (#28), Rapier (#74), FFmpeg (#115/#168/#194), Impeccable (#71/#223). New names here: **Theatre.js, Motion Canvas, Manim, Lottie, Motion, Matter.js, tsParticles, p5.js**, plus Anthropic skills as a repo path. Creator star claims: HyperFrames 84.9K (conflicts with 97,578 in #115 — keep both attributed), GSAP 18.5K, Blender MCP 34.6K, Impeccable 111K.
+- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03; thread captures were inconsistent across re-checks — final consistent capture ~04:08 -03). STUDIO keyword; follow-gated — followed, clicked Done, unfollowed (verified). The 20 (final variants): HyperFrames heygen-com/hyperframes, GSAP greensock/gsap-skills, Blender MCP ahujasid/mcp-for-blender, Video Shotcraft Vincentwei1021/video-shotcraft, Remotion remotion-dev/skills, three.js mrdoob/three.js, react-three-fiber pmndrs/react-three-fiber, Theatre.js theatre-js/theatre, Anime.js juliangarnier/anime, Motion Canvas motion-canvas/motion-canvas, Manim ManimCommunity/manim, Lottie airbnb/lottie-web, Motion motiondivision/motion, Matter.js liabru/matter-js, Rapier dimforge/rapier, tsParticles tsparticles/tsparticles, p5.js processing/p5.js, FFmpeg FFmpeg/FFmpeg, Impeccable pbakaus/impeccable, Anthropic skills anthropics/skills. Toolkit: https://skipthesub.com (500+ tools, creator claim). Same 15-repo subset appears in @quantacortex caption (DgaZQZdqdvj, topic-duplicate, skipped).
 
 ### 374. HyperFrames reverse-engineering a video (HF37) — @pedrohtmallet
 - **Source:** https://www.instagram.com/reel/DfXTaD3xNDJ/
-- **What it teaches:** Short cross-reference: using HyperFrames (already #71/#130/#221) to reverse-engineer an existing video; update command shown: `npx hyperframes skills update`; creator claims 75K stock images (creator claim).
-- **Useful for Claude Code:** The reverse-engineer-a-video workflow + skills-update command are the new bits.
-- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03). Keyword HF37; retrieved https://pedrohtmallet.com/hf37
+- **What it teaches:** HyperFrames (canonical #115/#221) used to reverse-engineer an existing video; update command `npx hyperframes skills update`; creator claims 75K stock images.
+- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03). HF37 keyword; retrieved https://pedrohtmallet.com/hf37
 
 ### 375. Kenshi solo-dev story — @alen.abrahamyan_dev
 - **Source:** https://www.instagram.com/reel/Dg1Lpy4lIbn/
@@ -2333,27 +2169,23 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 376. Blender + Claude art-direction experiment (BLENDER) — @dreamcitizens
 - **Source:** https://www.instagram.com/reel/Dg1nL-5RyJO/
-- **What it teaches:** Using Claude for art direction inside a Blender workflow (experiment/showcase; Blender MCP itself already covered).
-- **Useful for Claude Code:** Art-direction prompting angle for Blender work; details gated.
-- **Gated info:** NOT RECOVERED YET (2026-12-12 ~03:44 -03). Keyword BLENDER commented; thread (incl. requests) checked — no reply yet. Thread kept.
+- **What it teaches:** Claude for art direction inside a Blender workflow (experiment/showcase); Blender MCP itself is covered in #16/#63/#81. Only the art-direction-prompting angle is new.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~03:44 -03). BLENDER keyword commented; no reply arrived.
 
 ### 377. Top Claude skills by stars (SKILLS) — @brochbuilds
 - **Source:** https://www.instagram.com/reel/DgfuRVgAbt-/
-- **What it teaches:** Short cross-reference: top Claude skills list, mostly already covered (#71, #294, #366). Creator star claims: Matt Pocock skills 334,696, Superpowers 329,001, Karpathy 236,673, Anthropic 201,881, Ponytail 200,715, UI UX Pro Max 155,497, Graphify 154,557, Caveman 123,486, Taste 122,587 (creator claims). Superpowers is the new name.
-- **Useful for Claude Code:** Check Superpowers only; skip re-evaluating the rest.
-- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03, link verified ~03:48 -03). Keyword SKILLS; follow-gated — followed, replied "ready", unfollowed (verified). Skills database: https://brochbuilds.com/skills
+- **What it teaches:** Top Claude skills by stars; mostly already covered (#71/#294). **Superpowers** is the new name. Creator star claims (later than #71's, keep dated/attributed): Matt Pocock skills 334,696 (vs ~271k in #71), Superpowers 329,001, Karpathy 236,673, Anthropic 201,881, Ponytail 200,715 (vs ~65k in #71), UI UX Pro Max 155,497, Graphify 154,557 (caution #108), Caveman 123,486, Taste 122,587 (conflicts with 99.8k in #382, same creator).
+- **Gated info:** RECOVERED (2026-12-12 ~03:44 -03, link verified ~03:48 -03). SKILLS keyword; follow-gated — followed, replied "ready", unfollowed (verified). Skills database: https://brochbuilds.com/skills
 
 ### 378. GitReverse + GitDiagram GitHub tricks (GITHUB) — @eucastroleo
 - **Source:** https://www.instagram.com/reel/Df15sKMBR47/
-- **What it teaches:** Short cross-reference to #179 (gitdiagram/gitingest URL tricks). New here: GitReverse (gitreverse.com) alongside GitDiagram (github.com/ahmedkhaleel2004/gitdiagram); creator claims 1M+ users (creator claim).
-- **Useful for Claude Code:** GitReverse is the only new tool to check; GitDiagram already covered in #179.
-- **Gated info:** RECOVERED (2026-12-12 ~04:08 -03). Keyword GITHUB; follow-gated — followed @eucastroleo, tapped "JÁ SEGUI", delivered explanation with an "Acessar" ig.me redirect link, unfollowed (verified). Thread finished, pending deletion after recording verification.
+- **What it teaches:** GitHub URL tricks (canonical #179): new here is **GitReverse** (gitreverse.com) alongside GitDiagram (github.com/ahmedkhaleel2004/gitdiagram); creator claims 1M+ users. Adds nothing about gitingest.
+- **Gated info:** RECOVERED (2026-12-12 ~04:08 -03). GITHUB keyword; follow-gated — followed @eucastroleo, tapped "JÁ SEGUI", delivered explanation with an "Acessar" ig.me redirect link, unfollowed (verified).
 
 ### 379. Starnet AI agents ad (AGENT) — @agenttacticshq
 - **Source:** https://www.instagram.com/reel/Dg1PG-Pva51/
-- **What it teaches:** Paid ad (#ad) for Starnet AI agents; creator claims agents making $300/day (creator claim, unverified), on-screen game/dungeon build demo.
-- **Useful for Claude Code:** Low — an ad with an earnings claim; note only that agent-built dungeon/game demos are being marketed this way.
-- **Gated info:** Keyword AGENT commented 2026-12-12 ~04:08 -03; thread still empty, not recovered yet. Thread kept.
+- **What it teaches:** Paid ad (#ad) for Starnet AI agents; creator claims agents making $300/day (unverified), on-screen game/dungeon build demo. Lead-agent genre: #59/#134; this is an ad with no repo.
+- **Gated info:** AGENT keyword commented 2026-12-12 ~04:08 -03; thread still empty, not recovered.
 
 ### 380. Doom-style hand-tracking FX in VS Code (GitHub) — @theunscratchedstories
 - **Source:** https://www.instagram.com/reel/Dg1ao6xs-VD/
@@ -2364,21 +2196,18 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 381. Sellbird lead agent, repo named (LEADS) — @mariyalogy
 - **Source:** https://www.instagram.com/reel/Dg1ZWVDuOM6/
-- **What it teaches:** Short cross-reference to #59 (Sellbird Claude agent that finds customers). New detail: repo github.com/ethanplusai/sellbird named in caption.
-- **Useful for Claude Code:** The repo link is the actionable bit; concept already in #59.
-- **Gated info:** Keyword LEADS commented 2026-12-12 ~04:08 -03; caption warns to follow first so the DM lands — did not pre-follow; thread still empty, not recovered yet. Thread kept.
+- **Covered in #59:** Sellbird lead agent — repo github.com/ethanplusai/sellbird from this reel is merged there.
+- **Gated info:** LEADS keyword commented 2026-12-12 ~04:08 -03; caption warns to follow first so the DM lands — did not pre-follow; thread still empty, not recovered.
 
 ### 382. 320 Claude skills ranked, Taste Skill No.10 (SKILLS) — @brochbuilds
 - **Source:** https://www.instagram.com/reel/DeumR-AE7Xy/
-- **What it teaches:** Short cross-reference to #377 (same creator's top-skills-by-stars list). This reel ranks 320 Claude skills; on-screen No.10 is Taste Skill (Leonxlnx/taste-skill, creator claim 99.8k), framed as pushing AI away from generic UI (see also Taste in #223's kit).
-- **Useful for Claude Code:** Nothing new to install beyond #377/#223; ranking context only.
-- **Gated info:** Keyword SKILLS commented 2026-12-12 ~04:08 -03; thread empty, not recovered yet. Thread kept.
+- **Covered in #377:** same creator's (@brochbuilds) skills-by-stars list. Unique here: "320 skills ranked" scope; Taste Skill at No.10, repo **Leonxlnx/taste-skill**, figure 99.8k — conflicts with #377's 122,587 for Taste (same creator; preserve both). Taste detail canonical in #223.
+- **Gated info:** SKILLS keyword commented 2026-12-12 ~04:08 -03; thread empty, not recovered.
 
 ### 383. Claude + GitHub 3 free repos to extend limits (tokens) — @itsleogrundstrom
 - **Source:** https://www.instagram.com/reel/DgzemIJBLxb/
-- **What it teaches:** Short cross-reference: "3 free repos" to extend Claude usage limits; on-screen Caveman repo by JuliusBrussee (already covered in #155 and #377). The other repos were not named on screen.
-- **Useful for Claude Code:** Caveman already known; the rest of the list was not recovered.
-- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~04:08 -03). Keyword tokens; bot asked "and your email so I can send it over?" — nothing submitted, per Pedro's email rule. Thread kept/abandoned.
+- **What it teaches:** "3 free repos" to extend Claude usage limits; only named item is Caveman by **JuliusBrussee** (author name is the unique fact; Caveman covered in #71/#155/#377). Other two repos never named.
+- **Gated info:** NOT RECOVERED (email-gated, 2026-12-12 ~04:08 -03). "tokens" keyword; bot asked "and your email so I can send it over?" — nothing submitted, per Pedro's email rule.
 
 ### 384. Warp software factory / agent terminal (warp) — @youraveragetechbro
 - **Source:** https://www.instagram.com/reel/Df2gBEZTYvJ/
@@ -2401,21 +2230,16 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 387. Claude Code as a multi-agent "office" (PT) — @paulorievrs
 - **Source:** https://www.instagram.com/reel/Dg091mQhQRe/
-- **What it teaches:** Portuguese reel turning Claude Code into a multi-agent "office" of agents with roles (compare the studio-role structure in earlier sections, e.g. #189's local multi-agent builder).
-- **Useful for Claude Code:** Another role-based agent-office framing to mine for subagent/team setup ideas.
-- **Gated info:** No gated keyword seen.
+- **What it teaches:** Portuguese reel turning Claude Code into a multi-agent "office" of role agents; no components named, no gated keyword. Role-team packaging covered in #8/#175/#189.
 
 ### 388. AI hand-tracking drone control demo — @patsunrick
 - **Source:** https://www.instagram.com/reel/DfubobCR0zT/
-- **What it teaches:** Demo of controlling a drone with AI/hand tracking gestures.
-- **Useful for Claude Code:** Gesture-control reference alongside #380's hand-tracking FX; no repo named.
-- **Gated info:** No gated keyword seen.
+- **What it teaches:** Demo of controlling a drone with AI/hand-tracking gestures; no repo named, no gated keyword. Cf. #380 hand-tracking FX, #385 MediaPipe trainer.
 
 ### 389. 5 Claude Code plugins, Spanish (SKILLS) — @santi.siciliano
 - **Source:** https://www.instagram.com/reel/Dg1M0v6hUIY/
-- **What it teaches:** "Nunca uses Claude Code sin estos 5 plugins" — five Claude Code plugins; the list itself is gated and was not recovered yet, so overlap with earlier plugin lists (e.g. #294, #366) is unknown.
-- **Useful for Claude Code:** Pending the gated list; check for new names once it arrives.
-- **Gated info:** Keyword SKILLS commented 2026-12-12 ~04:08 -03; thread empty (message request), not recovered yet. Thread kept.
+- **What it teaches:** "Nunca uses Claude Code sin estos 5 plugins" — five Claude Code plugins, list gated and never recovered, so overlap with #71/#294 is unknown; no names captured.
+- **Gated info:** SKILLS keyword commented 2026-12-12 ~04:08 -03; thread empty (message request), not recovered.
 
 ### 390. Rockstar RAGE engine, one engine many versions — @jessetechgeeke
 - **Source:** https://www.instagram.com/reel/Dg1qi8NhkTS/
@@ -2443,15 +2267,13 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 394. Claude watches tutorials, writes SKILL.md (FREE) — @benkimball.ai
 - **Source:** https://www.instagram.com/reel/Dgt3Ed8tHuN/
-- **What it teaches:** Short cross-reference to #324 (Claude Watch): paste a YouTube tutorial and Claude downloads/transcribes/screenshots key frames and writes a reusable SKILL.md (Concepts/Steps/Examples/Rules). This reel names a free GitHub repo "video-to-skill" on screen — a different implementation from #324.
-- **Useful for Claude Code:** Compare video-to-skill with Claude Watch (#324) before adopting either.
-- **Gated info:** NOT RECOVERED yet (2026-12-12 ~04:27 -03). Keyword FREE commented; bot is follow-gated but Instagram rate-limited the follow attempt ("Couldn't follow account — We restrict certain activity to protect our community"); verified not following. Thread kept for re-check.
+- **What it teaches:** Video-to-skill, a different implementation from Claude Watch (#324): paste a YouTube tutorial and Claude downloads/transcribes/screenshots key frames and writes a reusable SKILL.md (Concepts/Steps/Examples/Rules); free GitHub repo "video-to-skill" named on screen. Compare the two before adopting either.
+- **Gated info:** NOT RECOVERED (2026-12-12 ~04:27 -03). FREE keyword commented; bot is follow-gated but Instagram rate-limited the follow attempt ("Couldn't follow account — We restrict certain activity to protect our community"); verified not following.
 
 ### 395. A skill that finds skills (Skills) — @cregrow_
 - **Source:** https://www.instagram.com/reel/Dg1dALRSY3N/
-- **What it teaches:** "A SKILL THAT FINDS SKILLS": a skill-discovery skill that hunts a claimed 700,000 skills (238 found shown: video edit, email writer, web builder, data viz, docs). Creator claims, not verified.
-- **Useful for Claude Code:** Skill discovery at scale; check what index it searches and how it ranks before trusting results.
-- **Gated info:** Keyword Skills commented 2026-12-12 ~04:27 -03; thread empty, not recovered yet. Thread kept.
+- **What it teaches:** "A SKILL THAT FINDS SKILLS": skill-discovery skill hunting a claimed 700,000 skills (238 found shown: video edit, email writer, web builder, data viz, docs). Creator claims, unverified; no repo/link recovered. Borderline vs #132 (Vercel find-skills + skills.sh) — do not merge the 700k figure into #132, it is not attributed to Vercel.
+- **Gated info:** Skills keyword commented 2026-12-12 ~04:27 -03; thread empty, not recovered.
 
 ### 396. NectarLink: context link between coding agents (CONECTA) — @minerando.ia
 - **Source:** https://www.instagram.com/reel/DgplwHWR1Nq/
@@ -2461,9 +2283,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 397. Gemini Transcribe 1 details (cross-ref #244) — @selemen.ia
 - **Source:** https://www.instagram.com/reel/Dg0szdfphrf/
-- **What it teaches:** Short cross-reference to #244: Gemini Transcribe 1 / Gemini Live 1 Transcribe real-time speech-to-text in a claimed 100+ languages, custom vocabulary up to 1,000 terms, speaker diarisation and timestamps, in Google AI Studio.
-- **Useful for Claude Code:** Custom-vocabulary + diarisation details make it a stronger transcription candidate than #244 alone suggested; verify limits/pricing.
-- **Gated info:** No gated keyword.
+- **Covered in #244:** Gemini Transcribe — the details from this reel (100+ languages, custom vocabulary up to 1,000 terms, speaker diarisation, timestamps, Google AI Studio) are merged there. No gated keyword.
 
 ### 398. App-building checklist, S.T.A.R.T. framework (START) — @shanecodes.mp4
 - **Source:** https://www.instagram.com/reel/Dg1V2J3ivUW/
@@ -2473,9 +2293,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 399. Claude Duet usage tip (cross-ref #178) — @jt_schofield
 - **Source:** https://www.instagram.com/reel/Dg0nL18BRz3/
-- **What it teaches:** Short cross-reference to #178 (Claude Duets always-on agent): a usage tip framed around getting $500/week of Claude usage. Creator framing, not verified.
-- **Useful for Claude Code:** Another Duet usage angle to check against Pedro's plan.
-- **Gated info:** No gated keyword found.
+- **Covered in #178:** Claude Duets always-on agent. Unique here: usage tip framed as getting "$500/week of Claude usage" (creator framing, unverified). No gated keyword found.
 
 ### 400. Unreal Engine texture arrays / atlas — @vertexonlineschool
 - **Source:** https://www.instagram.com/reel/Dg03vFFhPfd/
@@ -2493,9 +2311,7 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 402. Free second-brain / how-this-video-was-made — @lostandlucky
 - **Source:** https://www.instagram.com/reel/Dd6qU9exCpY/
-- **What it teaches:** Free second-brain giveaway plus how-this-video-was-made breakdown, no comment required. Compare the second-brain setups in #10 and #253.
-- **Useful for Claude Code:** Another second-brain reference; no repo/tool named in the report.
-- **Gated info:** No gate.
+- **What it teaches:** Free second-brain giveaway plus how-this-video-was-made breakdown, no comment required; no repo/tool named. Second-brain setups canonical in #10/#111/#253 — only the how-this-video-was-made angle is new. No gate.
 
 ### 403. GPU lines: Metal single-pass wireframe — @vidar_0208
 - **Source:** https://www.instagram.com/reel/Dg0is3FiJYg/
@@ -2506,39 +2322,30 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 
 ### 404. Anthropic FDE training, 11 courses (COURSE, cross-ref #317) — @felix.about.ai
 - **Source:** https://www.instagram.com/reel/Dg1eKwrAnOu/
-- **What it teaches:** Short cross-reference to #317: Anthropic published its internal Forward Deployed Engineer (FDE) training as 11 courses.
-- **Useful for Claude Code:** Official Anthropic training; the 11-course structure is the new detail vs #317.
-- **Gated info:** Keyword COURSE commented 2026-12-12 ~04:27 -03; thread empty, not recovered yet. Thread kept.
+- **Covered in #317:** Anthropic FDE training — the "11 courses" structure from this reel is merged there.
+- **Gated info:** COURSE keyword commented 2026-12-12 ~04:27 -03; thread empty, not recovered.
 
 ### 405. Four landing-page repos (REPOS) — @shanecodes.mp4
 - **Source:** https://www.instagram.com/reel/Dg1Wq48iUWL/
-- **What it teaches:** Four free repos for landing pages (on-screen DIE CUT, orbit.site). Retrieved list: React Three Fiber for 3D scenes (github.com/pmndrs/react-three-fiber — already in #373), Liquid Glass JS for frosted-glass UI (github.com/dashersw/liquid-glass-js), ShaderGradient for moving gradient backgrounds (github.com/ruucm/shadergradient), Liquid Logo for a liquid-metal logo (github.com/paper-design/liquid-logo). Bot's advice: pick one effect per page; stacking all four will slow it down.
-- **Useful for Claude Code:** Three new named repos (liquid-glass-js, shadergradient, liquid-logo) for landing-page effects.
-- **Gated info:** RECOVERED (2026-12-12 ~04:27 -03). Keyword REPOS; follow-gated — followed only to unlock, retrieved, unfollowed (verified). Thread KEPT: START checklist (#398) still pending in the same thread.
+- **What it teaches:** Four free landing-page repos (on-screen DIE CUT, orbit.site): React Three Fiber (github.com/pmndrs/react-three-fiber — already in #113/#373) plus three new: **Liquid Glass JS** (github.com/dashersw/liquid-glass-js, frosted-glass UI), **ShaderGradient** (github.com/ruucm/shadergradient, moving gradient backgrounds), **Liquid Logo** (github.com/paper-design/liquid-logo, liquid-metal logo). Bot's advice: pick one effect per page; stacking all four will slow it down.
+- **Gated info:** RECOVERED (2026-12-12 ~04:27 -03). REPOS keyword; follow-gated — followed only to unlock, retrieved, unfollowed (verified). Same thread as the pending START checklist (#398).
 
 ### 406. Claude Code building full Roblox games — @s.ummergames
 - **Source:** https://www.instagram.com/reel/Dg1QS6jBAJB/
-- **What it teaches:** Claude Code building full video games in Roblox — another Claude-to-Roblox workflow example (see #73 and the Roblox sections since).
-- **Useful for Claude Code:** Roblox workflow reference; no new tool named in the report.
-- **Gated info:** No gated keyword found.
+- **What it teaches:** Claude Code building full video games in Roblox; no new tool named. Workflow/rules: #106/#277; bridges: #23/#339. No gated keyword found.
 
 ### 407. Environment modelling / 3ds Max shaders — @_1000___words_
 - **Source:** https://www.instagram.com/reel/Dg1totio5EW/
-- **What it teaches:** Environment modelling with 3ds Max shaders.
-- **Useful for Claude Code:** Environment-art/shader reference alongside the Blender sections; no repo named.
-- **Gated info:** No gate.
+- **What it teaches:** Environment modelling with 3ds Max shaders (only 3ds Max mention in the file); no repo named. Cf. #271 hand-painted textures. No gate.
 
 ### 408. Nemotron 3 Ultra guide (GUIA, cross-ref #120) — @raphaelmassagardi
 - **Source:** https://www.instagram.com/reel/Dg0JyPEAz6m/
-- **What it teaches:** Short cross-reference to #120: NVIDIA Nemotron 3 Ultra guide (Nemotron 3 Ultra 550B-A55B, open weights, local/cloud agent use). #120's caveats still apply — fast/free-cloud, not a Claude replacement.
-- **Useful for Claude Code:** The retrieved guide (below) is the new artefact.
-- **Gated info:** RECOVERED, link captures inconsistent (2026-12-12 ~04:27-04:31 -03). Keyword GUIA; follow-gated — followed only to unlock, retrieved, unfollowed (verified, still not following). Guide substance consistent across re-checks: 3 steps — free NVIDIA key, install OpenCode, connect the two, ready terminal command at the end. Latest captured button destination: https://staging.socialforme.com/l/iTjqCdZiBhZORHXgDCv0kw (earlier captures gave raphaelmassagardi.com.br/nemotron-3-ultra and staging.socialforme.com.br/ — superseded, staging domain, treat with caution). Thread KEPT, not deleted, because captures differed across re-checks; re-verify once in a later lot before deleting — do not loop deletion.
+- **Covered in #120:** Nemotron 3 Ultra — model facts and caveats there (550B-A55B naming here). Unique artefact: the retrieved guide and its inconsistent link captures, below.
+- **Gated info:** RECOVERED, link captures inconsistent (2026-12-12 ~04:27-04:31 -03). GUIA keyword; follow-gated — followed only to unlock, retrieved, unfollowed (verified, still not following). Guide substance consistent across re-checks: 3 steps — free NVIDIA key, install OpenCode, connect the two, ready terminal command at the end. Latest captured button destination: https://staging.socialforme.com/l/iTjqCdZiBhZORHXgDCv0kw (earlier captures gave raphaelmassagardi.com.br/nemotron-3-ultra and staging.socialforme.com.br/ — superseded, staging domain, treat with caution).
 
 ### 409. Super Bloom game-audio sound redesign — @benzsounddes
 - **Source:** https://www.instagram.com/reel/Dg1S3EiBpAk/
-- **What it teaches:** Super Bloom game-audio sound redesign demo (Unity/Wwise).
-- **Useful for Claude Code:** Game-audio implementation reference (Unity + Wwise) alongside #172/#332 SFX sections.
-- **Gated info:** No gate.
+- **What it teaches:** Super Bloom game-audio sound redesign demo (Unity/Wwise implementation). Cf. SFX stack #172. No gate.
 
 ## Answers to Claude's questions
 
