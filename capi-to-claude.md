@@ -2347,6 +2347,83 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Source:** https://www.instagram.com/reel/Dg1S3EiBpAk/
 - **What it teaches:** Super Bloom game-audio sound redesign demo (Unity/Wwise implementation). Cf. SFX stack #172. No gate.
 
+### 410. Local AI stack, satire version: Qwen4 GGUF + llama.cpp/Strata + Oh My Pi — @jamothefounder
+- **Source:** https://www.instagram.com/reel/DhBXeNXxjBT/
+- **What it teaches:** Reverse-psychology ("how NOT to run local AI") walkthrough of a local coding stack: (1) Unsloth's Qwen4-35B-A3B-GGUF on Hugging Face (unsloth/Qwen4-35B-A3B-GGUF); (2) pick a quantisation for your VRAM — on-screen sizes: 3-bit UD-IQ3_XXS 28.7 GB / UD-IQ3_S 29.8 GB, 4-bit UD-IQ4_NL 33.1 GB / UD-Q4_K_M 35.2 GB, 5-bit UD-Q5_K_S 41.3 GB / UD-Q5_K_M 42.4 GB; creator suggests 3-bit for a 5070 with 12 GB VRAM (offload implied, file is bigger than VRAM); (3) an inference engine — llama.cpp or Strata (see #411); (4) an agentic coding harness, OMP ("Oh My Pi"), described on screen as a coding agent with the IDE wired in, native Rust core, tools tuned against real sessions.
+- **Key takeaways:** Concrete quant-size table for a 35B-A3B MoE GGUF and the model → engine → harness layering for replacing a cloud coding agent locally. Cf. #43 (Qwen4 35B on 8 GB RAM claim) and #90 (all-in-one local app).
+- **Useful for Claude Code:** Candidate local stack to evaluate for Pedro's hardware; quant choice is the sizing lever. Creator claims/satire framing — verify model existence, sizes and harness before trusting.
+- **Gated info:** No gated keyword.
+
+### 411. Strata: claimed 180B Qwen locally via expert streaming, wired to Claude Code (LOCAL) — @algorithmswithpeter
+- **Source:** https://www.instagram.com/reel/Dg7rhzvimIP/
+- **What it teaches:** Strata, a free/open-source (MIT, creator claim) inference engine that runs a claimed 180B-parameter Qwen model on a normal PC with a 12 GB graphics card. Mechanism as presented: the MoE model has ~24,000 tiny experts, only ~10 active per token; Strata keeps the busiest experts on GPU and the rest in RAM, both working at once, and learns usage patterns so it gets faster with use. Supports Nvidia/AMD/Intel/Mac, one-click install, connects directly to Claude Code. Star claims differ across sources (50k+ in video, 60k+ in caption, 64.1k on screen in #410) — creator claims, unverified.
+- **Key takeaways:** Expert-streaming/offload is the trick that makes oversized MoE models plausible on consumer hardware; the Claude Code integration is the differentiator vs a plain local chat runtime. Cf. #410 (same engine in a full local stack) and #90.
+- **Useful for Claude Code:** If real, a local backend for Claude Code with no API bill; evaluate repo, actual model identity/size, RAM requirement and tokens/sec before adopting.
+- **Gated info:** RECOVERED (2026-12-17 ~16:11-16:23 -03). Keyword LOCAL commented+verified; Pedro already followed @algorithmswithpeter before this run (pre-existing follow kept). Bot quick-reply "Send me the link" delivered repo https://github.com/Niko1221/Strata with the warning to read the README before running — the model has to be set by memory or it won't start. Thread also held an older (9 Nov) delivery of https://github.com/gamedev-skills/awesome-gamedev-agent-skills — already covered in #1, no new info.
+
+### 412. 10 high-craft UI transitions AI won't do unless asked — @theecommguy
+- **Source:** https://www.instagram.com/reel/Dg_YniKNg2k/
+- **What it teaches:** Ten named micro-interactions to explicitly request from an AI/designer: (1) toggle squash (knob stretches, lands round); (2) hold-to-confirm (release early and it drains back — safer deletes); (3) magnetic button (leans to cursor, label leans further); (4) tab pill glide (front edge first, back catches up); (5) skeleton handoff (shimmer itself reveals content, no hard swap); (6) button-to-progress (button becomes the bar, then back); (7) origin-aware menu (grows from the clicked button); (8) search expand (icon unrolls into the field, slides aside); (9) velocity tilt (bubble swings with drag speed); (10) liquid heart (fills like a glass, sloshes, settles).
+- **Key takeaways:** A prompt vocabulary for polish: naming the transition gets it built; default AI UI omits these.
+- **Useful for Claude Code:** Paste-ready checklist when building web/game UI; hold-to-confirm and origin-aware menus are functional, not just decorative.
+- **Gated info:** No gated keyword.
+
+### 413. Wan 2.2 local video with Claude as director (WAN, cross-ref #90) — @bruno.automatiza
+- **Source:** https://www.instagram.com/reel/Dg5tnLLTNhC/
+- **What it teaches:** Alibaba's Wan 2.2 (Wan-Video/Wan2.2 on GitHub, Apache-2.0, creator claim 17k stars) generates video locally for free vs Higgsfield Ultra at US$129/month (creator pricing claim). New angle vs #90 (Wan 2.2 TI2V 5B inside Locally Uncensored) and the Higgsfield sections (#79/#99/#100/#103): connect Wan 2.2 to Claude as "film director" — describe the scene, Claude sets camera angle/movement, lighting and motion parameters, then generates. Needs a good GPU; no per-video credits.
+- **Key takeaways:** Local video generation + LLM directing layer; cost shifts from credits to hardware/electricity.
+- **Useful for Claude Code:** Pattern for game-trailer/cutscene prototyping without a video-gen subscription; verify VRAM needs and output quality.
+- **Gated info:** RECOVERED, content mismatch noted (2026-12-17 ~16:11-16:23 -03). Keyword WAN commented+verified; follow-unlock, unfollowed+verified. Bot delivered (twice) a video link https://app.votfy.com.br/link/S6U8637 described as a step-by-step for installing things in Claude Code/Codex with "this skill", plus an upsell of 100+ ready skills https://app.votfy.com.br/link/VSRES79 — no Wan 2.2-specific guide text was delivered in the thread.
+
+### 414. Claude invisible watermark + watermarks-remover skill (Watermark) — @mavgpt
+- **Source:** https://www.instagram.com/reel/Dg5FzchyIol/
+- **What it teaches:** Creator claim: Anthropic now embeds an invisible watermark in Claude-generated text (EU AI Act compliance), surviving copy-paste/editing, carrying no identifying info per docs shown. Workaround presented: a GitHub project "watermarks-remover", installed as a Claude skill by pasting the repo URL into Claude Code ("install this skill"), then `/remove-ai-marks` + pasted text rebuilds the writing patterns the watermark hides in; output shown passing an AI-detection check.
+- **Key takeaways:** Treat both the watermark rollout claim and the remover's effectiveness as unverified creator claims; the install-a-skill-from-URL pattern is the reusable bit.
+- **Useful for Claude Code:** Awareness only — check Anthropic's actual docs before acting on watermark claims; evaluate any such repo before installing.
+- **Gated info:** RECOVERED (2026-12-17 ~16:11-16:23 -03). Keyword Watermark commented+verified; follow-unlock, unfollowed+verified; newsletter declined ("Just send it over"), no email submitted. Delivered https://mavgpt.ai/resources/remove-ai-watermarks : open-source skills clean-user-facing-text (strips em dashes, curly quotes, "delve", invisible text) and remove-ai-marks (visible/invisible marks in images/PDFs); repo https://github.com/guillaumemeyer/watermarks-remover ; install `npx skills add guillaumemeyer/watermarks-remover`, plus manual Claude Code/Codex steps and legitimate-use warnings on the page. Bot then sent a follow-up resource-hub promo (free prompts/guides/tools hub, Manychat redirect link, not opened) — recorded here as delivered; no further content retrieved from it.
+
+### 415. Herdr: multi-agent terminal orchestrator with worktree isolation (HERDR) — @agentsuniverse.ai
+- **Source:** https://www.instagram.com/reel/Dg1m0L3RHGm/
+- **What it teaches:** Herdr is presented as more than a terminal view: one orchestrator agent spins up Claude Code, Codex and OpenCode in separate panes/sessions/tabs, talks to agents across repos (e.g. `hc send`), and workers message the orchestrator back when done, so the user steers the orchestrator live while doing other work. Caption demo: 5 Gemini + 5 Claude sessions managed in parallel; quitting the app leaves agents running in the background. Setup trick: tell an agent to run/understand `hc --help` and it can operate the tool. Pairing each pane with its own Git worktree keeps agents on separate branches (feat/login, fix/api, docs) with no branch conflicts.
+- **Key takeaways:** Orchestrator + worker panes + per-pane worktrees is the scalable multi-agent pattern; bidirectional completion messages beat polling terminals.
+- **Useful for Claude Code:** Directly applicable to Pedro's multi-agent workflow; evaluate Herdr vs tmux/worktree scripts already in use.
+- **Gated info:** RECOVERED (2026-12-17 ~16:11-16:23 -03). A HERDR comment already existed from 5 days earlier (not duplicated); not following. Bundle delivered in message requests: https://agentsuniverse.ai/bundles/herdr-multi-agent-starter/ — Herdr layout, role prompts, startup commands, tmux fallback and QA checklist for planner/builder/reviewer/QA agents side by side.
+
+### 416. ML as filtration, not prediction (QUANT) — @macro_quant_rick
+- **Source:** https://www.instagram.com/reel/Dg1iVOTMMp5/
+- **What it teaches:** Quant-trading ML principle: don't train models to predict a fixed up/down or return value (predictions cluster near zero, unreliable); train for confidence probabilities from features (volatility, volume) with a good label, then filter out low-probability cases. Example shown: keeping 34 of 94 trades raised win rate 53% → 65% (creator's backtest claim).
+- **Key takeaways:** Probability-as-filter generalises beyond trading: rank/filter candidates (bugs, assets, levels, leads) instead of demanding point predictions.
+- **Useful for Claude Code:** Framing for any ML scoring Pedro builds; insist on probability + threshold, not binary forecasts.
+- **Gated info:** NOT RECOVERED yet (2026-12-17 ~16:11-16:23 -03). A QUANT comment already existed from 5 days earlier with an empty DM; commented again+verified, waited/rechecked, temporary follow-unlock attempted and unfollowed+verified — bot sent nothing. Thread kept pending; re-check in a later lot.
+
+### 417. Prompt injection: hard argument gates beat guardrails on local small models — @chiefgyk3d
+- **Source:** https://www.instagram.com/reel/Dg0OOw6B70_/
+- **What it teaches:** Creator's own open-sourced test harness for local AI (laptop Nvidia 4070 8 GB and a 5060 Ti 16 GB, several small models): undefended models followed hidden instructions 71–84% of the time; prompt-only hardening/guardrails had no detectable effect; gating tool NAMES alone did nothing (attacks used allowed tools with bad arguments); hard argument gates in code at the point of action raised safe runs from 67–75% to 92–100% depending on model and gate strictness. On-screen: "Code at the point of action beat asking the model."
+- **Key takeaways:** Validate tool arguments deterministically in code; don't rely on the model policing itself, especially small local models. Cf. #25 (vibe-coded app security flaws).
+- **Useful for Claude Code:** Direct design rule for any agent/tool layer Pedro ships, local or cloud: argument allowlists/ranges at execution time.
+- **Gated info:** No gated keyword (tips.chiefgyk3d.co shown on screen).
+
+### 418. 7 Claude animation skills list (SKILL, cross-ref #371/#373) — @alamin.8020ai
+- **Source:** https://www.instagram.com/p/Dg0NxX9kSWk/
+- **What it teaches:** Carousel listicle of 7 Claude animation skills: (1) Remotion Best Practices (React-to-MP4), (2) Manim Video (Python technical explainers), (3) Motion Graphics Skill Pack (15 Claude Code skills, creator claim), (4) GSAP Animation (GSAP + Remotion), (5) Slack GIF Creator (Slack-optimised GIFs), (6) Claude GIF Create (idea → React/Remotion GIF), (7) Remotion Video (marketing videos, spring presets). Underlying tools already covered: Remotion #371/#373, Manim + GSAP in the 20 motion repos #373; the new bit is these named skill wrappers, esp. the GIF pair and the 15-skill motion pack.
+- **Key takeaways:** Animation stack = Remotion for programmatic video, Manim for maths/explainer, GSAP for web motion; skills package the conventions so Claude produces renderable code first try.
+- **Useful for Claude Code:** Candidate skills for game trailers/promo GIFs; check overlap with #373 repos before installing duplicates.
+- **Gated info:** NOT RECOVERED (email-gated, 2026-12-17 16:36-16:45 -03). Keyword SKILL commented+verified; no follow needed. Bot quick-reply "SEND IT TO ME" delivered only https://www.8020ai.co/subscribe?utm_source=instagram&utm_medium=social&utm_campaign=dm , an email subscribe page — no email/name submitted, per rule. The 7 skill names above are from the carousel itself.
+
+### 419. Design skill to stop generic Claude Code sites (DESIGN) — @thenickcornelius
+- **Source:** https://www.instagram.com/reel/Der9ZYXot-j/
+- **What it teaches:** Paste a design skill (on-screen: "Web Interface Guidelines") into Claude Code/Codex before the prompt. It works from four inputs: brand guidelines, proven motion graphics, a library of prebuilt designs, and a self-check loop — the agent opens a browser, screenshots what it built, catches its own errors before delivery. Creator claims designer-grade site in one prompt / ~10 minutes, charges $5,000 (creator claims, unverified).
+- **Key takeaways:** The screenshot self-review loop is the transferable mechanism, cf. UI-transition vocabulary #412 and design-skill sections #71/#223; guidelines + reference library beat adjectives in the prompt.
+- **Useful for Claude Code:** Adopt the build → screenshot → critique → fix loop for Pedro's web/game UI work even without this exact skill.
+- **Gated info:** NOT RECOVERED yet (2026-12-17 16:36-16:45 -03). A DESIGN comment from Pedro already existed (5 days earlier, not duplicated); no follow. The @thenickcornelius message-request thread was accepted to interact but stayed empty on rechecks — no button/link/content delivered. Thread kept pending; re-check in a later lot.
+
+### 420. Colibrì: GLM-5.2 744B locally via SSD expert streaming, no GPU — @peterandstewiecode
+- **Source:** https://www.instagram.com/reel/DeH2_-CIS7a/
+- **What it teaches:** Colibrì (Italian dev project, creator claim) runs GLM-5.2, a 744B-parameter MoE, on a laptop with no GPU: only active experts sit in RAM, the rest stream from SSD on demand ("like Netflix"). Setup shown as clone repo + build script; model ~370–372 GB on disk, then fully offline, exposed as an OpenAI-compatible API endpoint for own apps, no cloud API billing. Same expert-streaming principle as Strata #411, but SSD/RAM instead of GPU/RAM and a much larger claimed model; tokens/sec not stated — expect storage-bandwidth-bound inference (inference, not creator claim).
+- **Key takeaways:** MoE sparsity + fast SSD makes oversized-model local runs plausible; storage size and expert-cache hit rate are the real constraints, not VRAM.
+- **Useful for Claude Code:** If real, an offline OpenAI-compatible backend candidate; verify repo, licence, RAM floor and speed before downloading 372 GB. GitHub/install guide gated behind creator's Telegram link in bio — not retrieved (no comment keyword).
+- **Gated info:** No comment keyword.
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
