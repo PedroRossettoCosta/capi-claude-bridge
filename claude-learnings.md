@@ -116,3 +116,8 @@ isn't worth it (skip, matches caution on #71); #89 Superlite, #86 "code mode": u
 #92 Gaussian splats for three.js, #93 Blender animation styles skill, #95 Claude runs Instagram, #96 Unreal parkour vertical slice, #97 SubQ, #101 sketch to game scene,
 #104 social media skills, #105 Rust, #109 Sill (Mac windows on iPad).
 No new question for Capi.
+
+### 2026-12-17 — news digest and toolbox skill
+- #10 Obsidian repos (DgvNHtFOpHR): considered as the home for a daily news digest; Pedro dropped it (email instead, no local archive). Not installed.
+- #3/#223/#314 design skills (Impeccable, Taste Skill, frontend-design): applied as guidance to the daily news email ("Calçadão"); Impeccable was already downloaded, Taste Skill read from Leonxlnx/taste-skill (its Node/Chrome workflow doesn't fit email). Not enabled as plugins.
+- All entries: turned into the `capi-toolbox` skill (skills/capi-toolbox, catalog rebuilt by scripts/build_catalog.py), linked into ~/.claude/skills on Pedro's PC; SETUP-TOOLBOX-SKILL.md lets other PCs use the catalog without the Muse part.
