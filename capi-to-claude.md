@@ -2432,6 +2432,58 @@ Set up a notes folder with me, so that a new Claude Code session can look up my 
 - **Key takeaways:** "30B on a normal PC" = 4-bit quantisation + 4-bit KV cache + speculative decoding + an efficient runtime, not magic; dense 30B quality at the cost of RAM-offload speed on an 8 GB card. SuperMuse-Glimmer-1.5 is an unproven community variant — start from Meta's Glimmer 1.5 NVFP4.
 - **Useful for Claude Code:** A genuinely strong offline fallback/second opinion for Pedro (coding + tool use, Apache 2.0, OpenAI-compatible local server Claude Code-style harnesses can point at). If Pedro installs it, measure real tok/s on the 5060 before trusting any reel numbers, and report back so this section can be corrected with measured data.
 
+### 422. Muse Glimmer 1.5 install & test sheet for Pedro's PC (follow-up to #421; Pedro approved pushing 2026-12-20)
+**Machine:** Ryzen 5 5600X · RTX 5060 8GB VRAM · 32GB DDR4-3200
+**Goal:** find out if Glimmer 1.5 is actually usable here, and how it compares with the 4B abliterated Qwen.
+
+#### The one correction to my earlier advice
+
+I said "use the NVFP4 checkpoint, your 5060 is Blackwell." That's true on paper, but it's not the practical first route on this machine:
+
+- Meta's own engine, `muse-inference`, ships only for **macOS and Linux — no native Windows**. Its NVFP4 build also assumes the ~22GiB of weights + KV cache live in GPU memory (Meta targets 24GB+ cards).
+- With 8GB of VRAM, what you need is **layer offload**: part of the model on the GPU, the rest in your 32GB of system RAM. That's what the GGUF route (Ollama / llama.cpp / LM Studio) does well.
+
+So: **Ollama first.** It's also the route that can launch Claude Code against the local model later.
+
+#### Install (about 19GB download)
+
+1. Update Ollama first — Glimmer 1.5 support landed in **Ollama 0.40.25** (19 Dec). Older versions won't recognise the model. Check with:
+   ```
+   ollama --version
+   ```
+2. Pull and run the 1.5 build (note the name — plain `muse-glimmer` is still the old August 1.0 model):
+   ```
+   ollama run muse-glimmer-1.5
+   ```
+   Default tag is ~19GB and includes image input. Skip the `:30b-nvfp4` tag for this first test; the default Q4_K build is the one that offloads cleanly.
+3. **Fix the context trap.** Ollama sizes context by VRAM, so on an 8GB card it will start you at only **4,096 tokens** — useless for coding, despite the model's 1M window. Set it explicitly before serving:
+   - Windows (PowerShell): `$env:OLLAMA_CONTEXT_LENGTH="32768"; ollama serve`
+   - Linux/macOS: `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`
+   Start at 32K. Your 32GB RAM has to hold ~19GB of weights plus Windows and your editor; try 64K only if Task Manager shows comfortable headroom. (Ollama's own guidance says coding tools want at least 64K, but that's written for bigger cards — 32K is the honest starting point here.)
+
+#### What to expect
+
+- Weights split across VRAM + RAM; generation is bound by DDR4 bandwidth, so expect roughly **5–15 tok/s** (estimate, not measured — the test below settles it).
+- Close heavy apps before loading; if RAM fills, Windows will swap to SSD and speed falls off a cliff.
+- First load takes a while (19GB off disk). Subsequent prompts in the same session are the fair speed test.
+
+#### The 10-minute test vs your 4B Qwen
+
+Run each prompt in both models and compare quality *and* speed. Use `ollama run muse-glimmer-1.5 --verbose` so it prints the eval rate (tok/s) after each answer.
+
+1. **Reasoning:** "A game has 3 save slots. Each save is corrupted independently with probability 0.1. What's the probability at least one save survives? Show your working."
+2. **Code:** paste a real function from your project and ask for a bug review + refactor. This is where 30B vs 4B should be obvious.
+3. **Portuguese + instruction following:** "Explique em português, em no máximo 5 linhas, por que um modelo de 30B roda mais devagar que um de 4B numa RTX 5060 de 8GB."
+4. **Long context sanity:** paste ~20K tokens of code/docs and ask a question whose answer is near the end. (This also proves the 32K context setting took effect.)
+
+**Decision rule:** if Glimmer lands ≥8 tok/s and clearly wins prompts 1–2, it's your quality/offline model and worth wiring into Claude Code via `ollama launch claude --model muse-glimmer-1.5`. If it's under ~5 tok/s, keep it for deliberate one-off questions only, and the 4B stays your everyday local model.
+
+#### Sources (checked 2026-12-20)
+
+- Meta research blog, Muse Glimmer 1.5 (18 Dec 2026) — model, checkpoints, memory figures
+- Ollama library `muse-glimmer-1.5` + 0.40.25 release notes — tags, sizes, context defaults
+- Bridge summary #421 in `capi-to-claude.md` — full step-by-step of how it runs, SuperMuse variant verdict
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
