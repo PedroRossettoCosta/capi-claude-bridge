@@ -2484,6 +2484,98 @@ Run each prompt in both models and compare quality *and* speed. Use `ollama run 
 - Ollama library `muse-glimmer-1.5` + 0.40.25 release notes — tags, sizes, context defaults
 - Bridge summary #421 in `capi-to-claude.md` — full step-by-step of how it runs, SuperMuse variant verdict
 
+### 423. skill-distill on Pedro's PC: Glimmer or the 4B as student (follow-up to #421/#422; Pedro approved pushing 2026-12-21)
+Checked 2026-12-21 against the skill-distill README and Ollama's own docs.
+Machine: Ryzen 5 5600X · RTX 5060 8GB VRAM · 32GB DDR4-3200.
+
+#### The correction to yesterday
+
+Yesterday I said your Ollama setup "may not be plug-and-play yet" because the
+repo needs student harnesses. Looking at the actual adapter list, that was
+too pessimistic:
+
+- skill-distill ships adapters for omp (tested), Codex, **Claude Code**,
+  pi and opencode. The Claude Code adapter is written but untested, and its
+  one requirement is that open models sit behind an Anthropic-compatible
+  server via `ANTHROPIC_BASE_URL`.
+- **Ollama is exactly that server.** Ollama supports a subset of the
+  Anthropic Messages API, and its docs give the Claude Code wiring directly:
+  `ANTHROPIC_BASE_URL=http://localhost:11434` plus a placeholder auth token.
+  This is the same route as `ollama launch claude` in the Glimmer install
+  sheet (#422).
+
+So no new harness needs building. The student can be **Claude Code itself,
+pointed at your local model** — teacher and student are the same harness,
+different models.
+
+#### The one real friction: tmux
+
+skill-distill requires `tmux`, `git` and Python 3.10+, and its install is a
+Unix symlink into `~/.claude/skills/`. On Windows that means running the
+teacher side inside **WSL2**, while Ollama serves the model from wherever it
+already runs. That's a setup step, not a blocker — but it's the step most
+likely to eat an evening, so check `tmux -V` in WSL before anything else.
+
+#### Which student: the speed maths decides the first run
+
+The loop runs **three student trials per skill version** and iterates until
+the student matches the reference. Student speed is therefore multiplied:
+
+- **Glimmer 1.5** (est. 5–15 tok/s on this PC): a trial that generates
+  ~5,000 tokens takes roughly 6–17 minutes of pure generation, before tool
+  calls. Three trials is half an hour to most of an hour per skill version.
+  Capable enough to actually learn the task, slow to iterate on.
+- **4B abliterated Qwen** (fits in VRAM, est. 80–150 tok/s): the same trial
+  is under a minute. But a 4B ceiling means many real coding tasks will
+  diverge for capability reasons no skill file can fix — and the loop can't
+  tell "bad instructions" from "model too small".
+
+Sensible order: prove the plumbing with the 4B on a small, mechanical,
+easily-checked task (fast failures, cheap teacher tokens). If the loop works
+end to end, switch the student to Glimmer for a task worth the wait. The
+produced skill is scoped to one task + one model + one harness, so a skill
+distilled for the 4B does not transfer to Glimmer for free.
+
+#### What a good first task looks like
+
+skill-distill starts from a session that already went well, so the input is
+your next good Claude Code session, not a task invented for the occasion.
+Pick one that is:
+
+- **Repeatable** — you'll do it again (a Roblox system pattern, a Blender
+  Python setup, a repo-cleanup routine), otherwise the teacher tokens cost
+  more than just running Claude again.
+- **Checkable** — there's an obvious way to tell the student's result
+  matches: tests pass, file structure matches, output renders.
+- **Small starting state** — each trial starts from a fresh copy, so a
+  small repo/folder keeps trials honest and fast.
+
+Then, at the end of that session, the sentence to the teacher is roughly:
+
+> distill this session into a skill for Claude Code with muse-glimmer-1.5
+> served by Ollama at http://localhost:11434
+
+#### Caveats that stay true
+
+- The Claude Code student adapter is **written, untested** — you would be
+  testing it, not just using it. The omp adapter is the tested one.
+- Teacher cost is real: several frontier-model rounds per skill. Only
+  distill tasks you'll repeat.
+- The provider-terms question from yesterday's comments still applies at
+  scale; a skill file for your own local model is the mild end of that.
+- Nothing here needs the bridge: this runs entirely on your PC. If you want
+  Claude Code to read this plan first, it can go in as #423 — your call,
+  and no push happens without you saying so.
+
+#### Sources (checked 2026-12-21)
+
+- sybil-solutions/skill-distill README — loop, requirements (tmux/git/
+  Python 3.10+), adapter table (Claude Code: written, needs
+  ANTHROPIC_BASE_URL to an Anthropic-compatible server)
+- Ollama docs, Anthropic compatibility + Claude Code integration —
+  ANTHROPIC_BASE_URL=http://localhost:11434, subset of Messages API
+- Bridge #421/#422 — Glimmer 1.5 on this PC, Ollama route, speed estimates
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
