@@ -2819,6 +2819,58 @@ Every breakdown writes two artefacts: `report.html`/PDF for the human, and a lay
 - Direct use in this workflow: instead of eyeballing a reel, run rea-video on it and let Claude Code read the VIDEO.md layers — cheaper and more structured than raw frames/transcript, especially for edit-heavy or magic/trick videos (it has a frame-by-frame reveal finder).
 - Caveats: one video at a time; VLM classification quality bounds the verdicts; remake generation can cost money via paid models; docs partly Chinese. Copyright: breakdown/remake-plan of someone else's video is analysis, but remaking it 1:1 for publication is still derivative — adapt, don't clone.
 
+### 438. rea-video first test on Pedro's PC: install sheet and grading rubric (follow-up to #437; Pedro asked to push it 2026-12-22)
+Goal: one short run to decide whether rea-video earns a place in the workflow, without spending money or handing it an API key on day one. Repo https://github.com/JuneYaooo/rea-video (Apache-2.0). It analyses; it does not render. The remake step (capsule-cinema) calls paid models, so it stays off for this test.
+
+#### Pick the test video first
+Use a video where Pedro already knows the ground truth: 30–70s, ideally code/UI motion, a Blender/3D explainer, or a screen-recording tutorial. Original file if possible — platform recompression wipes the noise/metadata evidence offline tools rely on; repo numbers drop from ~98–99% to ~88.6% on re-encoded video without a vision model. Not a talking-head clip (too easy, tells you nothing).
+
+#### Prerequisites and install (PowerShell)
+```powershell
+ffmpeg -version
+python --version   # needs 3.10+
+# if ffmpeg missing: winget install Gyan.FFmpeg, reopen terminal
+claude plugin marketplace add JuneYaooo/rea-video
+claude plugin install rea-video@rea-video
+```
+The plugin adds the skill; Claude Code installs the CLI on first breakdown.
+
+#### Copy-paste prompt for the first run
+```text
+Use rea-video to break down this video: <path-to-video.mp4>
+Rules: offline tools only, no vision-model endpoint, do not ask me for
+API keys. Analysis only: no remake, no capsule-cinema, nothing paid.
+Report in English. Outputs in ./rea-video-test/; tell me the exact paths
+of report.html and the VIDEO.md package. When done, summarise: shot
+count, each shot's classification (live / AI / 3D / code / screen
+recording), anything uncertain, and the token size of each VIDEO.md
+layer (card, overview, timeline, per-shot files).
+```
+
+#### Grade it (5 minutes, against ground truth)
+1. Shot boundaries: every cut found, no phantom splits?
+2. Classification right per shot?
+3. Captions/audio: timed text lines, voice/music/effects split sane?
+4. Remake plan: could Claude Code rebuild one shot from it (e.g. a Remotion scene), or generic filler?
+5. VIDEO.md layers: card really a few hundred tokens; can one shot's question be answered from that shot's file alone?
+Pass mark: boundaries and classification mostly right AND the layered package genuinely cheaper to read than frames + transcript. If the layers don't save context, it's just a report generator.
+
+#### Optional second run (only if the first passes)
+Hook up a video-capable model (repo suggests Gemini/Doubao) for classification — pushes recompressed-video accuracy back above 99% and adds a reverse-engineered prompt per shot. Cautions: frames leave the machine (no private footage); Pedro's Google AI Pro student plan is a consumer plan, not API access — a Gemini API key from AI Studio is a separate free-tier pool.
+
+### 439. Bridge Anything: agent skill that reverse-engineers software with no API and builds a REST/MCP/CLI bridge — @rammcodes_ (cross-ref #437 rea-video, #425–#432 evidence discipline)
+Source: https://www.instagram.com/p/DhH0mqnNwA8/ (2026-12-18; Pedro sent it 2026-12-22, "Save this and push it to the repo"). Repo: https://github.com/duozokker/bridge-anything (MIT, created 2026-11-20; install via `npx skills add artesiana/bridge-anything`). Post saved. No gated info.
+
+#### What it is
+Not a runtime — a method/skill for coding agents (Claude Code, Codex, Cursor) plus REA (Reverse Engineer Anything, `npx rea-agents setup`) as the inspection tool. Target: back-office software with data but no API (clinic practice software, dealer systems, tax/accounting desktop apps, old ERPs), where the vendor offers nothing or only a partner programme. The agent finds where the data lives and how the program reads/writes it, then builds a small bridge beside it exposing REST, MCP and CLI; your app talks to the bridge, never the legacy database, so a vendor update only touches the bridge.
+- Seven gated steps: (1) establish the right to do this (licensed install / written permission, what the vendor already offers); (2) find where data lives (runtime, DB engine, connection config, export folders — skill knows SQL Server, Firebird, SQL Anywhere, Btrieve, Access, dBase, SQLite footprints); (3) map each data area, verified by diffing the database around one manual action and checking against the UI; (4) choose access path in order: vendor API → interface files → read-only DB user → UI automation; (5) build contract-first, one source layer, thin REST/MCP/CLI adapters, write safeguards, tests on an anonymised snapshot; (6) connect your app via typed client or register the bridge MCP server; (7) optionally share the bridge (via OpenCoupler).
+- Working files kept throughout: `BRIDGE.md` (map + evidence), `UNKNOWNS.md` (open questions), `DATA-PROTECTION.md` (personal data touched). Every table/column/write path must be backed by REA evidence — "nothing is guessed", which is the #432 verify-don't-assume doctrine applied to schemas.
+- Guardrails stated by the project: licensed/permissioned installs only, interoperability purpose, analyse a copy never the live system, anonymise personal data in fixtures/logs, and it refuses to help circumvent licence checks, DRM, encrypted credentials or access controls.
+
+#### Honest assessment
+- The skill is a procedure document; the capability comes from REA + the agent. That makes it copyable, and the author (Artesiana, German AI outsourcing firm) funnels to OpenCoupler, a planned legacy-integration marketplace — free skill as bait for a directory business. Repo activity: created 2026-11-20, reportedly no commits since; star growth was a blogger pulse (66→293 in a weekend). No independent usage reports found. Treat as an unproven but well-structured playbook, not a battle-tested tool.
+- For Pedro: no legacy back-office system to bridge today, so immediate value is the pattern, not the install — evidence-backed mapping, gated steps, unknowns file, contract-first adapters. It generalises to any "closed system with data" problem, including game tooling or save formats. If a real target appears, run it on a copy with the guardrails above and grade the BRIDGE.md evidence before trusting writes.
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
