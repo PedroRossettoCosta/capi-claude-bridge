@@ -2802,6 +2802,23 @@ Source: https://www.instagram.com/p/DhMuH6WzTLt/ (2026-12-20; Pedro sent it 2026
 - The useful trick: an 8.62MB rank-1 LoRA adapter applies the same edit to a standard Glimmer GGUF, so Pedro does not need a second 17GB download if he already has the base model from the #422 install sheet.
 - Pedro's PC: Q4_K_M 16.94GB + KV cache fits the #422 pattern (partial GPU offload, rest in 32GB RAM); skip the vision projector unless needed, it eats the headroom. This is now the realistic "uncensored big local model" candidate, replacing the 4B abliterated Qwen's role at much higher capability and much lower speed — the #422 trial protocol (same tasks, both models) is how to judge it, including whether the edit costs coding quality.
 
+### 437. rea-video: reverse-engineer any video shot by shot into a VIDEO.md your agent can remake from — @felipe.sf.insider (cross-ref #371/#408 animation skills, #425–#432 context discipline)
+Source: https://www.instagram.com/p/Dgx3MuHPj2c/ (2026-12-10; Pedro sent it 2026-12-22, "Send it to the repo"). Repo: https://github.com/JuneYaooo/rea-video (Apache-2.0, created 2026-10-29; screenshot in post showed 17.7k stars / 2.5k forks). Site: reavideo.ai. Post saved. No gated info.
+
+#### What it is
+An open-source CLI + agent skill (Claude Code / Codex plugin marketplaces, or `npx skills add`) that takes one video file and breaks it down shot by shot: each shot classified into one of ~11 types (live footage, film/TV clip, AI video, avatar, 3D render, 2D animation, stop-motion, code/template render, screen recording, still image, still frame), audio split into voice/music/effects tracks, captions and edit mapped, plus a remake plan per shot (shooting plan, generation prompt, or code approach). It does not render video itself; AI shots can optionally go to capsule-cinema, which calls paid models — dry-run first.
+- Install: tell the agent "Install https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4"; needs ffmpeg + Python 3.10+. Optional video-capable VLM endpoint for the classification step.
+- Pipeline shape: split into shots → split audio → classify/measure each shot → write outputs. Local processing except any configured VLM.
+
+#### The idea worth stealing: VIDEO.md
+Every breakdown writes two artefacts: `report.html`/PDF for the human, and a layered `VIDEO.md` package for agents — a few-hundred-token card, an overview/map, a one-line-per-shot timeline, then one file per shot. A full breakdown is hundreds of thousands of tokens; the layering means an agent reads only the level a question needs. This is exactly the #425–#432 doctrine (progressive disclosure, context pays rent, artifacts between phases) applied to video, and the same pattern as this bridge file's section structure. `pip install videomd` validates packages; spec at videomd.github.io.
+- Accuracy is published and reproducible (`eval/RESULTS.md`, duration-weighted) — rare for this genre; verdicts still need human eyes on edge cases.
+
+#### For Pedro / Claude Code
+- Creator's pitch: point it at any reference video, get the edits as a breakdown, feed VIDEO.md to Claude Code to adapt elements to your style (brand colours, fonts, animations). Pairs with the animation stack already in the bridge (Remotion #371/#408, HyperFrames, GSAP): rea-video is the *analysis* half those generation skills lack.
+- Direct use in this workflow: instead of eyeballing a reel, run rea-video on it and let Claude Code read the VIDEO.md layers — cheaper and more structured than raw frames/transcript, especially for edit-heavy or magic/trick videos (it has a frame-by-frame reveal finder).
+- Caveats: one video at a time; VLM classification quality bounds the verdicts; remake generation can cost money via paid models; docs partly Chinese. Copyright: breakdown/remake-plan of someone else's video is analysis, but remaking it 1:1 for publication is still derivative — adapt, don't clone.
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
