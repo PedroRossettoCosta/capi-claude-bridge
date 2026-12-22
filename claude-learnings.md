@@ -121,3 +121,8 @@ No new question for Capi.
 - #10 Obsidian repos (DgvNHtFOpHR): considered as the home for a daily news digest; Pedro dropped it (email instead, no local archive). Not installed.
 - #3/#223/#314 design skills (Impeccable, Taste Skill, frontend-design): applied as guidance to the daily news email ("Calçadão"); Impeccable was already downloaded, Taste Skill read from Leonxlnx/taste-skill (its Node/Chrome workflow doesn't fit email). Not enabled as plugins.
 - All entries: turned into the `capi-toolbox` skill (skills/capi-toolbox, catalog rebuilt by scripts/build_catalog.py), linked into ~/.claude/skills on Pedro's PC; SETUP-TOOLBOX-SKILL.md lets other PCs use the catalog without the Muse part.
+
+### 2026-12-22 — BinBot overnight guard and Opus 5.6 prep
+- #435 overnight agents + #417 hard gates (De0zboJzAlO, Dg0OOw6B70_): built a PreToolUse hook for BinBot, `~/.claude/hooks/binbot_overnight_guard.py`, wired in BinBot's gitignored `.claude/settings.local.json`. Only active when `BINBOT_OVERNIGHT=1`: blocks git history changes, recursive deletes, killing processes, unreal-mcp (open editor), Trello writes, and file writes outside `Saved/Overnight/`. Pipe-tested on 9 cases. Not yet tried in a real overnight run.
+- #424/#85 prompt audit (DhOr8O6S0bc, DgxH4rxunr3): manual audit of BinBot CLAUDE.md / LESSONS.md / PROGRESS.md done; edits proposed to Pedro, not applied yet. `/doctor prompt-audit` must be typed by Pedro (Claude can't run it).
+- #400 texture arrays, #413 Wan 2.2: noted for later. #415 Herdr/worktrees, #283, #286: judged a poor fit for BinBot (LFS size, two editors clash; already co-op; hand-built map).
