@@ -2576,6 +2576,23 @@ Then, at the end of that session, the sentence to the teacher is roughly:
   ANTHROPIC_BASE_URL=http://localhost:11434, subset of Messages API
 - Bridge #421/#422 — Glimmer 1.5 on this PC, Ollama route, speed estimates
 
+### 424. Opus 5.6 prompting: don't delete your CLAUDE.md, audit it — @themarketinginterns (cross-ref #85)
+Source: https://www.instagram.com/reel/DhOr8O6S0bc/ (2026-12-21; Pedro sent it 2026-12-22 and said "do what u need to get the info from this reel"). No gated info: no keyword comment, no repo link in caption or in any of the 34 comments, nothing to retrieve by DM. Reel saved. Checked against Anthropic's own guide, "Prompting Claude Opus 5.6" (platform.claude.com), which is the document shown on screen in the reel.
+
+#### What the reel claims
+Opus 5.6 just released and is "amazing"; if it performs badly for you, the cause is your local environment — the hints, rules, `agents.md`/`CLAUDE.md` files you added to prop up weaker models (Opus 4.7/5/5.5) now make the stronger model worse. The creator says he removed `agents.md`/`CLAUDE.md` and stripped all rules, and now outperforms people still running legacy setups. Anthropic, he says, agrees and is pushing people to clean up.
+
+#### What Anthropic actually says (the correction)
+- **Keep your Opus 5.5 prompts.** Change them only where you see a specific behaviour the guide describes. The one line the reel flashes — "update my prompts for Opus 5.6, only fix behavior that I confirm" — is the `/claude-api` update command, and its whole point is targeted fixes, not a rewrite or a purge.
+- **The guide is for direct API apps, not Claude Code.** Claude Code builds its own requests and prompts, so the guide's system-prompt snippets should not be pasted into Claude Code. For Claude Code, the equivalent cleanup tool is `/doctor prompt-audit` (already covered in #85): it reviews `CLAUDE.md`, `AGENTS.md`, skills and subagents for stale facts, contradictions and older-model wording, proposes edits, and changes nothing until you approve.
+- **The real Opus 5.6 quirks are specific, with targeted fixes:** overcaution / unnecessary check-ins (including treating another agent's warning or its own earlier note as a hard rule); calling tools before stating its plan; over-reading on non-coding research; writing more tersely than 5.5 (remove outdated style rules like drop-grammar-for-brevity); long commands outlasting the 5-minute prompt cache (use the 1-hour cache; API only); compaction summaries cut off (max_tokens ≥16,000, ≥64,000 at xhigh/max; API only); effort is the main thinking control, start at `medium` and test `low`.
+- Safeguard refusals: expanded classifiers (bio, cyber, cryptanalysis, frontier_llm, reasoning_extraction). A prompt asking the model to write its reasoning in the response can be refused — keep reasoning in thinking blocks.
+
+#### Useful for Claude Code / Pedro
+- Do NOT delete `CLAUDE.md`/`AGENTS.md` wholesale on a model upgrade. Project facts, exact commands, gotchas and real guardrails (credentials, production deploys, approvals) are not crutches; they are information the model cannot derive. What ages badly is behavioural scaffolding for weaker models: "think step by step", `CRITICAL: YOU MUST`, mandatory verification rituals, rigid step checklists, artificial token/step limits (see #85 for Anthropic's cost figures).
+- On switching Claude Code to Opus 5.6: run `/doctor prompt-audit`, review the proposed diff, cut only the dead weight, keep boundaries, then test on real tasks. If 5.6 over-checks-in or treats notes as rules, that is a documented 5.6 behaviour — fix that specific thing, don't strip the setup.
+- Creator claims ("absolutely unreal", better than everyone with rules) are unverified; commenters pushed back on blind deletion and on lock-in motives, and one noted the audit command as the sane route. No benchmark or comparison was shown in the reel.
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
