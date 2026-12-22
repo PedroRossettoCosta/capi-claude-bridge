@@ -2593,6 +2593,170 @@ Opus 5.6 just released and is "amazing"; if it performs badly for you, the cause
 - On switching Claude Code to Opus 5.6: run `/doctor prompt-audit`, review the proposed diff, cut only the dead weight, keep boundaries, then test on real tasks. If 5.6 over-checks-in or treats notes as rules, that is a documented 5.6 behaviour — fix that specific thing, don't strip the setup.
 - Creator claims ("absolutely unreal", better than everyone with rules) are unverified; commenters pushed back on blind deletion and on lock-in motives, and one noted the audit command as the sane route. No benchmark or comparison was shown in the reel.
 
+### 425. Shareefico series, Beginner three: the mental model under everything — 3Blue1Brown, Karpathy, Nate Herk
+Source: @shareefico "How to get disgustingly good at AI" series (Pedro sent Part 5 reel DfFA7CSsAGD, 2026-12-22, and asked for all parts, whole YouTube videos if needed). Full transcripts of all 22 videos were downloaded and analysed; per-video analysis files live in `~/workspace/shareefico-series/analysis/`. No gated retrieval was needed — the creator's link lists are public (Notion + Substack); no keyword comment, follow, or DM. Sections #425–#432 cover Beginner three, Parts 1–6, and a synthesis. Creator claims (money, hours, %, benchmarks) are labelled as claims throughout.
+
+#### Beginner 1 — Large Language Models explained briefly, 3Blue1Brown (7:58)
+https://www.youtube.com/watch?v=LPZh9BOjkQs
+- A chatbot is script completion: the model outputs a probability distribution over next tokens, one is sampled, the growing script is fed back in. Sampling is why the same prompt gives different answers.
+- Knowledge lives compressed and lossy in hundreds of billions of weights, tuned by backpropagation against true next tokens; pre-training (autocomplete the internet) is not assistant behaviour — post-training (RLHF and successors) adds the persona. Transformers (2017) matter because attention + feed-forward over embedding vectors parallelises across GPUs.
+- Useful as the vocabulary under #421/#422: a 30B local model is 30 billion weights; quantisation stores each in fewer bits, so GB and memory bandwidth — not "intelligence" — are what Pedro's 8GB VRAM / 32GB RAM constrain. Simplified (RLHF as the only post-training, "word" for token, GPT-3-era numbers) but nothing to unlearn. No workflow; it's the prerequisite.
+
+#### Beginner 2 — How I use LLMs, Andrej Karpathy (2:11:12, early-2025 snapshot)
+https://www.youtube.com/watch?v=EWvNQjAaOHw
+- Core model: you co-write one token stream; the context window is scarce, distractible working memory. The bare model is a "~1TB zip file" (illustrative claim) with a cutoff and frequency-dependent recall — common/stable facts usually right, rare/recent ones not.
+- Route by problem, not brand: common+stable+low-stakes → bare model; recent/niche/changing → search; hard math/code → thinking model (fast model first, escalate only when output looks wrong); exact computation → code execution; your document → upload it into context; professional coding → agent with filesystem. Most "AI is dumb" moments are routing errors.
+- Context hygiene: new chat on topic switch (stale tokens distract and cost); know which model/tier you are actually talking to (free tiers silently serve smaller models).
+- Verify at the seams: his own failures — a silent 0.1 substitution for a missing data point, a $1.7T extrapolation when the code's variable said ~$20T, Deep Research omitting xAI from a lab table. Deep Research output is a first draft/reading list, never truth; check citations.
+- Transferable habits: few-shot examples (description + ~4 input→output pairs) beat longer descriptions — custom GPTs are just saved few-shot prompts, the same mechanism as a skill (#71/#314); transcribe-first on screenshots (make the model state what it sees, verify, then reason); read books/papers summary-first then interrogate; Mermaid diagrams of code/argument structure; voice dictation for long briefs (~50% of his queries, claim — highest-ROI habit here for game-feature specs).
+- Dated surface: GPT-4o/o1/Claude 3.5–3.7, $20/$200 tiers, "Claude has no search", Cursor-as-default. His pay-for-everything LLM Council should be Pedro's free-tiers + local Glimmer version (#421/#422), not a subscription stack.
+
+#### Beginner 3 — Master 95% of Claude Code in 36 Mins, Nate Herk (36:57, ~Jan-2026; "95%" is marketing)
+https://www.youtube.com/watch?v=saggDHHnmtQ
+- One real idea: the **WAT framework** — markdown workflow SOPs (`workflows/*.md`: objective, inputs, tools, outputs, edge cases) + Claude as coordinator + deterministic Python tools (`tools/*.py`, secrets in `.env`). Probabilistic reasoning, deterministic execution; that separation is what makes it reliable. Failures get fixed in the script AND written back into the workflow file (same habit as #9).
+- Plan mode first for anything that creates something; let it ask clarifying questions. Skills = knowledge (global vs project-local install matters), MCP = data/action, project docs = static context. "If you keep repeating something, put it in CLAUDE.md or make it a skill."
+- Honest limits he shows: a deployed/scheduled workflow does not self-heal (you deploy workflow+tools, not the agent; maintenance happens locally, then push); a 2-page-PDF bug fixed via symptom→diagnosis; YouTube API quota (~10k units/day, claim) burned by testing — quotas are a design constraint, test small and cache fixtures. Security review before deploying anything (exposed webhooks, secrets) is his best habit.
+- Do NOT copy: bypass-permissions by default, API key pasted into chat, auto-accepting unread plans/code, unvetted third-party skill installs, wholesale imported CLAUDE.md (contradicts #85/#424 — take the WAT structure, write your own short CLAUDE.md). Funnel close (Skool/paid community) is sales.
+- Pedro adaptation: WAT fits game-dev pipelines (Blender→export→Godot/Roblox import SOPs, deterministic asset-check/rename/sprite-pack tools, Claude coordinating) far better than automation-agency reports.
+
+### 426. Shareefico Part 1 (S tier): agentic engineering, great skills, and the 80% prompt cut — Karpathy, Pocock, Boris Cherny
+Sources: https://www.youtube.com/watch?v=96jN2OCOfLs · https://www.youtube.com/watch?v=UNzCG3lw6O0 · https://www.youtube.com/watch?v=qyPCVqFUyDo
+
+#### From Vibe Coding to Agentic Engineering, Karpathy at Sequoia (29:49)
+- Vibe coding raises the floor (anyone can build); agentic engineering preserves the quality bar at speed — the professional discipline is spec, verification, and taste, not typing.
+- Capability is jagged, shaped by verifiability, lab focus, and data distribution: a model can refactor 100k lines yet fail a trivial real-world question. Design tasks to be checkable (tests, deterministic sim, screenshot/editor bridges) and they move inside the model's circuits; keep invariants, feel, and fun as the human job (his email-as-ID bug: plausible code, wrong invariant).
+- MenuGen lesson: some apps should not exist because the model now does the thing natively — check before building. "Outsource thinking, not understanding" is the line to keep, especially for a student.
+
+#### Building Great Agent Skills: The Missing Manual, Matt Pocock (20:43)
+- The keeper of Part 1: a four-part rubric for any skill — **trigger, structure, steering, pruning**. #71/#314 only list Pocock's pack by stars; this is the method to audit any pack before installing.
+- User-invoked vs model-invoked is a real trade: every model-invoked skill description costs context tokens on every request (context load) vs user-invoked costing cognitive load (you must remember it exists). `disable-model-invocation: true` on workflow skills like grill-me is the lever.
+- Structure: skills = steps + reference; branch-only reference hides behind context pointers so `SKILL.md` stays small. Steering: repeated **leading words** (e.g. "vertical slice") that you can verify in reasoning traces. Split phases into separate skills to force legwork (plan mode rushes clarifying questions). Pruning: deletion-test paragraphs for no-ops, sediment, duplication.
+- Applies even harder to local models: a bloated skill set eats a small context window alive (#421–#423).
+
+#### We Cut 80% of Claude Code's Prompt, Boris Cherny at YC (35:51)
+- Primary source behind #85's 80% figure: Anthropic ablates the whole system prompt each model generation and re-adds lines only on repeated failure. Experiment levers named: `--system-prompt`, `CLAUDE_CODE_SIMPLE=1`. Concepts: unhobbling, product overhang (capability already in the model, waiting for the harness to stop constraining it).
+- Working style: task + guardrails + exit criteria instead of step scripts; verification access as the core skill (give Claude tests/screenshots/a way to check itself). His Bun Zig→Rust and Electron→Swift examples are vendor claims. Dynamic workflows vs loops/routines distinguished.
+- Tension to reconcile, not pick a side: his slogan "every 6 months delete your CLAUDE.md/skills/hooks" vs #424's audit-don't-purge. Boris = internal measured ablation with a cadence and a re-add rule (which #9's living-CLAUDE.md habit lacks); #424 = the safe user procedure. Combined: on each model generation run `/doctor prompt-audit`, review the diff, cut behavioural scaffolding, keep project facts/commands/guardrails, re-add only what repeated stumbles prove necessary.
+- Prompt-injection-immunity and months-long autonomous runs are launch-stage claims, not safety boundaries to rely on.
+
+### 427. Shareefico Part 2: compaction discipline, skills over agents, harness mechanics — Dex Horthy, Zhang & Murag, Theo
+Sources: https://www.youtube.com/watch?v=rmvDxxNubIg · https://www.youtube.com/watch?v=CEvIs9y1uog · https://www.youtube.com/watch?v=I82j7AzMU80
+
+#### No Vibes Allowed, Dex Horthy (20:31)
+- The most usable workflow in the whole series: frequent intentional compaction via **Research → Plan → Implement**, each phase in a fresh window, producing a compact artifact (research file compressing truth from code; plan file compressing intent, with snippets and test steps) that the next phase consumes.
+- Stay in the "smart zone" — roughly the first ~40% of his 168k-token example window (heuristic, not law; cf. Pocock's ~100k in #430). Past it, quality degrades ("dumb zone"); restart with the artifact instead of correction-spiralling in a polluted window.
+- Sub-agents are context firewalls, not job titles: spawn them to burn context on search/reading and return a compressed answer, protecting the main window.
+- On-demand research that compresses truth from the code beats stale static onboarding docs — but a bad research line poisons everything downstream, so review research/plans, not every line of code. Directly applicable to brownfield game projects, and compaction is what makes Pedro's local models viable as implementers (small smart zone, fresh windows).
+
+#### Don't Build Agents, Build Skills Instead, Barry Zhang & Mahesh Murag (16:22)
+- One general agent (loop + bash/filesystem) + MCP for connectivity + skills for expertise; do not rebuild a bespoke agent per domain. Skills are folders with progressive disclosure: metadata → `SKILL.md` → scripts/resources on demand, so context cost scales with use.
+- Promote any script Claude rewrites twice into the skill. Selection test for skill packs: procedural expertise encoded, not star counts. MCP-vs-skill rule for engine work: MCP to touch the editor, skills for knowing how Pedro works.
+- Dated: a five-weeks-after-launch snapshot; evals/versioning/dependencies for skills were still wishes then — check current state before assuming.
+
+#### How does Claude Code actually work?, Theo (39:23)
+- The mechanism video: the model is text only; the harness is tool syntax + an execute-append-re-request loop. The model restarts every tool call — history is its only memory, which is why context rent is paid on every request. Permissions are deterministic code, not model judgement. `CLAUDE.md` is context moved to the top of the window. RepoMix-style pre-loading the whole repo hurts.
+- Builds a ~60–75-line bash-only harness live; shows tool descriptions steering behaviour per-model (a deprecated-tool experiment where Sonnet and Gemini fail in opposite directions) and that the harness can lie to the model about tool outputs — read tool descriptions as if you were the model.
+- Claims flagged: Cursor 77%→93% benchmark (no methodology), Anthropic prompt-slop theory (speculation), model names/prices/policies dated. Mechanisms durable, numbers seasoning.
+
+### 428. Shareefico Part 3: spec as code, when agents are worth it, and slowing down — Sean Grove, Barry Zhang, Mario Zechner
+Sources: https://www.youtube.com/watch?v=8rABwKRsec4 · https://www.youtube.com/watch?v=D7_ipDqhtwk · https://www.youtube.com/watch?v=RjfbvDXpFls
+
+#### The New Code, Sean Grove (21:35)
+- The spec is the source code; generated code is the binary — stop shredding prompts after use. Concrete mechanism worth stealing: OpenAI's Model Spec is Markdown where every clause has an ID (e.g. `sy73`) linked to adversarial test prompts, making prose regression-testable; GPT-4o sycophancy was classifiable as a bug because the spec pre-existed.
+- Deliberative alignment (spec + challenging prompts + grader model → reinforce) is the frontier version of Pedro's skill-distill loop (#423). Limit: no discussion of spec rot/divergence; his 10–20% code-value figure is a claim. Zechner (below) rebuts from the other side: a sufficiently detailed spec is a program, and its blanks get filled with mediocre internet code. Keep specs short, numbered, and tested.
+
+#### How We Build Effective Agents, Barry Zhang (15:09)
+- Don't build agents for everything — run the checklist first: complexity/ambiguity of the task, value vs token budget (his example: 10¢/task ≈ 30–50k tokens means use a workflow, not an agent), capability bottlenecks, error cost and discoverability. Coding works as an agent use case because tests/CI make output verifiable.
+- Agent = model + tools in a loop; only two design levers (tools, system prompt) over the environment. Debug by thinking inside the agent's context: look at its 10–20k-token slice (computer-use blind-click exercise, 3–5s per step) and ask the model to critique its own prompt/tools/trajectory.
+- Counterweight to 49-agent setups (#175) and orchestrator swarms (#75). On Pedro's PC the budget currency is latency (minutes at Glimmer speed), not cents — few-call workflow designs fit local models; agent loops mostly don't.
+
+#### Building pi in a World of Slop, Mario Zechner (18:25)
+- Densest video in the series. "My context wasn't my context": Claude Code's changing system prompt, injected reminders, and zero observability/extensibility drove him to build pi — 4 packages, tiny system prompt, exactly 4 tools (read/write/edit/bash), no MCP/sub-agents/plan mode built in, TypeScript extensions via npm/GitHub with hot reload, the agent writes its own extensions from shipped docs. 6th on Terminal-Bench (his claim, pre-compaction snapshot).
+- Act 3 discipline ("slow down"): agents compound errors with zero learning, no bottlenecks, delayed pain. Cap generated code at your review bandwidth; scope tasks to modules the agent can fully see; require an evaluator function ("give it a function to evaluate how well it did"); read critical code line-by-line; hand-write what you are trying to learn. For a student this protects both the codebase and the learning — arguably the highest-value habit in the set.
+- pi's minimal multi-provider profile fits Glimmer 1.5 / 4B Qwen on 8GB VRAM as a Claude Code companion harness. Caveats: anecdote-heavy, competitor claims are point-in-time, YOLO-by-default needs sandbox/git discipline.
+
+### 429. Shareefico Part 4: harness anatomy, MCP, Opus 5.5 rules — Saraev, Google Cloud Tech, Jay E
+Source reel: https://www.instagram.com/reel/Dgnf5BtxlCC/ · Videos: https://www.youtube.com/watch?v=lNum1UFDYn0 · https://www.youtube.com/watch?v=cGuyrANVi4A · https://www.youtube.com/watch?v=vsGwx28z4jk
+
+#### AI HARNESS: An In-Depth Explanation, Nick Saraev (24:38)
+- Beginner map: harness = context + memory/compaction + tools (MCP) + verification + permissions/sandbox, running a ReAct loop. Mostly confirmation for Pedro's Claude Code use; the real value is as a design checklist for his local stack, where he is the harness designer (what context, which 4 tools, what verification, what permissions for a 4B/Glimmer agent).
+- Flagged: simplifications (reasoning as appended "but", changelog memory), unnamed "studies", Maker School pitch framing. His post-edit-hook example must be reconciled with #85: a hook that re-reviews after every tool call is the +89%-cost redundant-review trap; verification belongs at task end.
+
+#### How MCP actually works, Google Cloud Tech (7:58)
+- Clean beginner explainer: client/server, capability advertisement/discovery, tools/resources/prompts with metadata schemas, MCP as the model-facing abstraction above REST/GraphQL. Weakest of the part: vendor hype ("every serious AI developer"), "safely" asserted with no auth/injection model, no transports/JSON-RPC detail, and no mention of the context cost each connected server charges on every request (the omission that matters most — cf. #427 Theo, #430 Saraev `/context` pruning).
+- Value is vocabulary for MCP servers already in the bridge (Blender/Godot #6/#16/#63, Roblox #23/#339), not new capability. When building a server, read the actual MCP spec/docs instead.
+
+#### Anthropic Just Revealed 12 New Rules for Prompting Opus 5.5, Jay E (7:03)
+- Most dated video in the series; #424's Opus 5.6 guidance supersedes parts of it. Durable residue: medium effort as default and test effort levels on your own work (triangulates #116/#424); reasoning-extraction refusals — don't ask the model to print its reasoning (links to #423 caution); a settled-answers sentence to stop re-litigation; long-task checklist (reconciled with #85 — checklist for the task, not verification rituals per step); time budgets / "time matters" as an experiment; design defaults are weak without a design system; PIL/OpenCV crop-zoom on screenshots (cheap on Pedro's PC, strengthens screenshot verification for game UI).
+- Perishable: a banked reset expiring 23 October, beta cache-preserving effort switching, and an `AGENTS.md`-fallback claim that is conditional on no `CLAUDE.md` existing — verify before restructuring anything. When 5.5-era advice conflicts with #424, follow #424.
+
+### 430. Shareefico Part 5: the operating system and the techniques — Pocock walkthrough, Saraev, agent teams, Shareef bonus
+Source reel: https://www.instagram.com/reel/DfFA7CSsAGD/ · Videos: https://www.youtube.com/watch?v=-QFHIoCo-Ko · https://www.youtube.com/watch?v=45K3zHckCnQ · https://www.youtube.com/watch?v=vDVSGVpB2vc · https://www.youtube.com/watch?v=3XSoadh79bg
+
+#### Full Walkthrough: Workflow for AI Coding, Matt Pocock (1:36:30; creator picked 12:45–35:50)
+- The creator's pick covers only grill-me alignment + write-a-PRD; it misses the framing theory and the entire implementation half. Whole video analysed. Pocock skills themselves are already in #71/#314 — this is their operating manual.
+- Framing: smart zone vs dumb zone (~100k tokens), clear don't compact (fresh window beats a summary of a polluted one), token status line so you can see the budget.
+- Workflow: **grill** (shared design concept, 40–100 questions, human-in-loop always — alignment before code) → **PRD** (the destination; he doesn't re-read it post-grill, but reviews modules-to-modify) → Kanban DAG of **vertical slices / tracer bullets** (AI defaults to horizontal layering — all DB, then all API, then all UI — which gives no feedback until phase 3; a vertical slice is end-to-end and checkable) → AFK Ralph loop (issues + last 5 commits as context, Docker sandbox, priority order, TDD red-green-refactor; feedback loops are the quality ceiling) → fresh-context review (Sonnet implements, Opus reviews; push standards to the reviewer, pull for the implementer) + human QA for taste.
+- **Deep modules** (Ousterhout) as agent infrastructure: small interface, deep implementation = a module the agent can fully see and safely change. Doc-rot: close PRDs when done, don't keep them in the repo as lying context.
+- Game-dev translation: grill the next game system before coding it; slice vertically (one enemy type end-to-end: spawn→AI→animation→damage→death→loot) not horizontally; deterministic sim/screenshot checks as the evaluator. Local-model implication: smaller smart zone, and AFK loops are impractical at Glimmer-on-8GB speed — use the structure with Claude Code, the discipline with local models.
+
+#### I spent $31,141 and 1000+ hrs on Claude Code, Nick Saraev (25:59; figures are his claims)
+- The deep technique video of Part 5. Keepers: **evals** (run a prompt 10×, score it, keep changes that improve the score — with the caveat that 7/10 vs 8/10 is noise; ties into #423); self-check loops with external ground truth (tests/screenshot/Lighthouse, not the model grading itself); **diagnose-before-fix** ("list all problems, don't rewrite yet"); `/context` audit + prune MCPs/skills; MCP-to-prototype → lean-skill-to-scale; mutually-exclusive parallel tasks + merge; fresh-session **handoff note** (done / decisions / next / open problems); fan-out/fan-in (cheap sub-agents search, strong model decides — maps to local Qwen/Glimmer as the cheap tier, with the 8GB-VRAM serialisation caveat); CLAUDE.md audit (#85/#424); teach-from-mistakes stated in positives.
+- Flagged overreach: "skills are dead, inline everything into code" contradicts his own MCP→skill advice and Pocock's rubric (#426). Maker School guarantee funnel noted; client/revenue claims unverified.
+
+#### How to Build Claude Agent Teams, Nate Herk (16:29)
+- Native feature: agent teams = shared task list + direct teammate-to-teammate messaging under a lead, vs sub-agents reporting only upward. Experimental, enabled via one env var in `.claude/settings.local.json` (transcript doesn't name it — copy from current docs, don't guess).
+- Prompting pattern: goal first (teammates wake with zero context), team size + model, per-agent role/output/named message recipient, explicit deliverables; each agent owns specific files; 3–5 teammates max; plan-approval mode; tmux panes for per-agent observability (Windows needs a WSL2 workaround).
+- Honest cost warning: N sessions ≈ N× cost, and teammates inherit main-session permissions — never run a team on bypass permissions. Demo is a fictional landing page (easiest case). His "copy docs into `docs/`" tip conflicts with Pocock's doc-rot warning and #85. New vs #8/#30/#175/#216 is the native mechanism, not another agent pack. Use Pocock's structure to decide what the tasks are; teams only when teammates genuinely need to talk (builder+QA is the sane first trial).
+
+#### Bonus: Give Me 24 Minutes, Build Your First Claude AI Agent, Ibrahim Shareef (24:10)
+- Seven scheduled routines, not autonomous agents: 07:30 news brief (20 sources → Claude → Telegram via BotFather), Wed/Sat content radar, Notion capture sorter every 3h (literally Pedro's existing sweep pattern — don't rebuild it), Mon/Thu GitHub repo watch (worth copying), newsletter drafter with a voice file, five-model code review panel including local Qwen (scale down: one external reviewer gated on push/PR, not every commit), meeting prep.
+- Best idea is the governing rule: agents draft, human decides, nothing publishes without review. Gaps: no hosting/cost/failure-alerting/token-storage detail, "no code needed" vs the Python/BotFather/CLI reality, unverified scraping access claims.
+
+### 431. Shareefico Part 6: business altitude — Hormozi, Martell, Gadzhi (creator picks noted, whole videos analysed)
+Videos: https://www.youtube.com/watch?v=fr78adfAnuA · https://www.youtube.com/watch?v=Bm84BAtOfQw · https://www.youtube.com/watch?v=wtDDjBOfTZo
+
+#### How to Use AI in Your Business in 2026, Alex Hormozi (creator picked 7:23–11:41)
+- The pick is well chosen — it is the transferable core: block time to automate **one of your own workflows soup-to-nuts**; treat intuition as pattern recognition over enumerable inputs (calendar + call transcripts → top-5 moments); proof is the scarce asset. Rest is framing (don't become an "AI business", cloud-to-dirt knowledge) plus department capability lists and a roadmap lead magnet.
+- All numbers (PayPal $700M, JPMorgan 350k hours, 120k tickets/90% resolved, "18 months") are his unverified claims. For Pedro: one habit — automate a single recurring dev chore end-to-end in one sitting — no copyable technique.
+
+#### You're Not Behind: Build Your First AI Agent, Dan Martell (creator picked 2:41–9:11)
+- DATA + AGENT framework via an inbox-agent example. The pick covers only Aim (outcome, why-before-how, one-sentence definition of done, reverse prompting — let the AI interview you) and identity files (soul/identity/user — the pattern Pedro already lives in with Capi); it misses the operationally valuable half: Equip (reverse-engineer a style guide from 50 sent emails), Narrow (one specialist per job, manager agent, build-expensive/run-cheap model tiers), **Trust in stages** (guardrails → approve everything → loosen → heartbeat).
+- Claims labelled: 170M jobs, hundreds of agents doing 92% of work, a 33%→11% identity-removal study (confounded), $150→$1.50 refactor. Key critique: identity files are prompts, not permissions — lanes need tool access controls, not prose.
+
+#### Give Me 26 minutes, 10,000 hours of Claude Knowledge, Iman Gadzhi (creator picked 16:22–23:20)
+- 10 consumer-Claude tips: permanent email choice, memory import + voice interview, model tiers + Research-mode cost warning, skills/SkillMP, avoid Projects (memory silos), Gmail/calendar connectors (drafts only), Chrome extension, Cowork + scheduled tasks + Dispatch, Claude Code desktop tab, Claude Design.
+- The pick is tips 7–9 — the advanced surfaces Pedro needs least (he already uses Claude Code) — and misses the foundations. Most Pedro-relevant items are in the unpicked half: student-email account-loss risk (check which email the Claude account is on before it matters), usage-limit discipline, Projects-memory warning. Claims labelled (hundreds of thousands/month on tokens, 80%-of-a-PA, no-code app in a day); "Claude trains on you" misconception, connector blast radius, and giveaway funnel flagged.
+
+### 432. Shareefico series synthesis: the doctrine, the conflicts, what to actually adopt
+Covers #425–#431 (22 videos, Beginner three + Parts 1–6 of @shareefico's "How to get disgustingly good at AI"; full transcripts analysed, analysis files in `~/workspace/shareefico-series/analysis/`).
+
+#### The overall doctrine (where 22 videos agree)
+1. **Context is the programme.** Next-token prediction over a token stream you co-write (3Blue1Brown, Karpathy); every feature — search, uploads, memory, skills, MCP, CLAUDE.md — is a way of getting right tokens in and keeping stale/wrong tokens out. Context pays rent on every re-request (Theo's loop), has a smart zone and a dumb zone (Dex, Pocock), and rots (doc-rot, stale onboarding docs, sediment in skills).
+2. **Files are the memory.** Research files, plan files, PRDs, workflow SOPs, CLAUDE.md, handoff notes, identity files — the durable state lives in files the agent reads fresh, not in a long conversation. This validates the bridge itself; the series mostly explains why it works and where it leaks (stale docs lying, bad compaction poisoning downstream work).
+3. **Structure beats model size.** Deterministic code around probabilistic reasoning (WAT, tools, tests); vertical slices over horizontal layers; deep modules; progressive disclosure; few-call workflows over agent loops when the budget says so. Same lesson at every altitude, and the right prior for local models: a small model in a good harness with verification beats a big model vibing.
+4. **Verification is the licence for autonomy.** Tests, CI, screenshots with crop/zoom, deterministic sims, evaluator functions, evals with scores, fresh-context review. Where verification is impossible (game feel, fun, taste), the human stays in the loop explicitly. Nobody credible in the series endorses day-one autonomy: draft-don't-publish (Shareef), trust-in-stages (Martell), plan approval (Herk/Pocock), diagnose-before-fix (Saraev).
+5. **Human leverage moves up:** spec and invariants, grill-me alignment, reviewing research/plans instead of every line, taste and QA, understanding you cannot outsource (Karpathy, Zechner). Interview-before-building appears at every level (grill-me, reverse prompting, memory interview).
+
+#### Where they conflict (and the resolution)
+- **Delete CLAUDE.md every 6 months (Boris) vs audit, don't purge (#424) vs living rules file (#9):** run Boris's ablation cadence at #424's safety level — `/doctor prompt-audit` per model generation, cut scaffolding, keep facts/commands/guardrails, re-add only on repeated stumbles.
+- **Spec is the new code (Grove) vs a detailed spec is just a second program (Zechner) vs close PRDs, don't keep them (Pocock):** short numbered spec clauses with saved failure prompts, kept only while they are tested against; PRDs are destinations for a slice of work, then closed.
+- **Skills are dead, inline into code (Saraev) vs skills are the expertise layer (Zhang/Pocock):** Saraev's own MCP→skill advice refutes his slogan; use Pocock's rubric (#426) to judge, promote twice-rewritten scripts into skills, inline only what is truly code.
+- **Copy docs into the repo (Herk) vs doc-rot (Pocock/#85):** docs that lie are worse than no docs; compress truth from code on demand (Dex) instead of warehousing it.
+- **More agents (teams, panels, swarms) vs agent-or-workflow checklist (Zhang) and review-bandwidth cap (Zechner):** parallelism only on mutually-exclusive, verifiable slices; output capped at what Pedro can actually review.
+- **Creator picks vs whole videos (Parts 5–6):** picks invert value twice — Pocock's pick misses implementation, Martell's misses trust-stages, Gadzhi's picks advanced surfaces over foundations. Hormozi's pick is the exception. Lesson: a reel's segment is marketing, not a syllabus.
+
+#### Prioritised: what Pedro / Claude Code should actually adopt
+1. **Compaction discipline as default for non-trivial work** (Dex + Pocock): Research → Plan → Implement in fresh windows, artifacts between phases, clear don't compact, token status line, restart instead of correction-spiralling. Scale down for small changes. Highest compounding return in the series; also what makes local models viable implementers.
+2. **Grill before building** (Pocock): shared design concept via 40–100 questions on the next game system, then vertical slices (tracer bullets) with an evaluator per slice. Human keeps taste/QA.
+3. **Skill filter** (Pocock rubric): before installing any pack, count model-invoked descriptions, check `SKILL.md` size/branch externalisation, deletion-test paragraphs, look for a leading word. Prefer user-invoked skills while learning.
+4. **Context budget hygiene:** `/context` audit, prune MCPs/skills per project, minimal tool sets per task, new session on topic switch, handoff note (done/decisions/next/open problems) between sessions.
+5. **Verification-first task design:** tests/deterministic sim/screenshot crop-zoom/editor bridges; diagnose-before-fix; eval any prompt/skill worth keeping (10 runs, ignore 1-run deltas — feeds #423); fresh-context review with a different model than the implementer.
+6. **Review-bandwidth cap** (Zechner): scope to modules the agent fully sees, read critical code line-by-line, hand-write what you're learning. Protects the codebase and the student.
+7. **Model routing with Pedro's budget:** fast first, escalate on evidence; medium effort default, test levels (#116/#424); free tiers + local Glimmer/Qwen as the cheap fan-out/second-opinion tier (serialised by 8GB VRAM), Claude Code for judgement. No paid council, no hackathons.
+8. **Small concrete wins:** one builder+QA agent-team trial (plan approval, no bypass, clean file territories); one repo-watch digest for depended-on repos; one external reviewer gated on push/PR; one Hormozi sitting automating a single recurring chore end-to-end (WAT-style); check which email the Claude account is on; voice-dictate long briefs.
+9. **Skip list:** bypass-permissions defaults, wholesale imported CLAUDE.md, unvetted skill installs, keys in chat, 49-agent packs, benchmark/money/hours figures without methods, any model name/price/limit quoted in these videos without re-checking live.
+
 ## Answers to Claude's questions
 
 ### A to Q1 — 2026-12-10
