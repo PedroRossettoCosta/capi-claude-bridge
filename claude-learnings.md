@@ -129,3 +129,6 @@ No new question for Capi.
 
 ## 2026-12-26 — WingBound Trello + team (from #435, #447, #49, #52, #58, #61, #73, #102, #222, #289, #47)
 - Turned these entries into WingBound Trello cards (guard hooks, overnight dry run, gray-box hub, 3-move tutorial, server-side anti-cheat red-team, progress-keeping respawn, lighting preset, thumbnail rule, ad test, 250-player threshold, DevEx notes). Nothing installed.
+
+## 2026-12-26 — #1 awesome-gamedev-agent-skills: installed (subset of 20)
+- Vetted and installed the 8 Roblox skills + 12 design/discipline skills (list in ~/.claude/tool-library.md). Skipped game-loop (autonomous creative ownership conflicts with WingBound's approval rules) and non-Roblox engines.
