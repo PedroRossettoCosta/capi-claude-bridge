@@ -126,3 +126,6 @@ No new question for Capi.
 - #435 overnight agents + #417 hard gates (De0zboJzAlO, Dg0OOw6B70_): built a PreToolUse hook for BinBot, `~/.claude/hooks/binbot_overnight_guard.py`, wired in BinBot's gitignored `.claude/settings.local.json`. Only active when `BINBOT_OVERNIGHT=1`: blocks git history changes, recursive deletes, killing processes, unreal-mcp (open editor), Trello writes, and file writes outside `Saved/Overnight/`. Pipe-tested on 9 cases. Not yet tried in a real overnight run.
 - #424/#85 prompt audit (DhOr8O6S0bc, DgxH4rxunr3): manual audit of BinBot CLAUDE.md / LESSONS.md / PROGRESS.md done; edits proposed to Pedro, not applied yet. `/doctor prompt-audit` must be typed by Pedro (Claude can't run it).
 - #400 texture arrays, #413 Wan 2.2: noted for later. #415 Herdr/worktrees, #283, #286: judged a poor fit for BinBot (LFS size, two editors clash; already co-op; hand-built map).
+
+## 2026-12-26 — WingBound Trello + team (from #435, #447, #49, #52, #58, #61, #73, #102, #222, #289, #47)
+- Turned these entries into WingBound Trello cards (guard hooks, overnight dry run, gray-box hub, 3-move tutorial, server-side anti-cheat red-team, progress-keeping respawn, lighting preset, thumbnail rule, ad test, 250-player threshold, DevEx notes). Nothing installed.
